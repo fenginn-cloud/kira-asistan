@@ -1,0 +1,129 @@
+{
+  "slug": "kiraci-cikisi-kontrol-listesi",
+  "date": "2026-11-30",
+  "title": "Kiracı Çıkışı Kontrol Listesi: Daire Teslimi ve Depozito",
+  "description": "Kiracı çıkışı kontrol listesi: çıkış öncesi hazırlık, teslim günü yapılacaklar, depozito, borç kontrolü ve kayıtların kapatılması için adım adım rehber.",
+  "h1": "Kiracı Çıkışında Yapılacaklar: Daire Teslimi ve Depozito İçin Kontrol Listesi",
+  "intro": "Kiracınız çıkacağını bildirdi. Önünüzde birkaç hafta var ve yapılacak iş sandığınızdan fazla: son kira, faturalar, aidat, anahtarlar, dairenin kontrolü, depozito ve yeni kiracı arayışı. Bu adımlardan biri atlandığında sorun genellikle kiracı gittikten sonra ortaya çıkar ve o noktada çözmek zorlaşır. Bu yazıda **kiracı çıkışı** sürecini üç aşamaya bölüp her aşama için bir kontrol listesi veriyoruz: çıkış öncesi, teslim günü ve çıkıştan sonra. Hukuki konulara değinen kısımlar genel bilgidir; kendi durumunuz için bir avukata danışın.",
+  "sections": [
+    {
+      "h2": "Çıkış bildirimini netleştirin",
+      "paragraphs": [
+        "Her şey çıkış tarihinin kesinleşmesiyle başlar. Kiracı çıkacağını telefonda ya da sözlü olarak söylediyse bunu yazılı hale getirmesini isteyin. Mesaj, e-posta ya da imzalı bir dilekçe olabilir; önemli olan tarihin ve tarafların açıkça görünmesidir.",
+        "Bildirimin sözleşmenizdeki süre ve şartlara uygun olup olmadığını kontrol edin. Kiracı sözleşme bitmeden çıkıyorsa ya da bildirim geç geldiyse kalan dönemin kirası gibi konular gündeme gelebilir. Bu durumların nasıl değerlendirileceği sözleşmeye ve somut olaya göre değişir; emin değilseniz bir avukattan görüş alın. Sözleşme bitişiyle ilgili genel kurallar için [kira sözleşmesi süresi dolunca ne olur](/blog/kira-sozlesmesi-suresi-dolunca-ne-olur) yazımıza bakabilirsiniz.",
+        "Çıkış tarihi belli olduktan sonra kiracıyla şu konuları baştan konuşun:"
+      ],
+      "list": [
+        "Dairenin hangi gün ve saatte birlikte kontrol edileceği",
+        "Son ayın kirasının nasıl ve ne zaman ödeneceği",
+        "Faturaların ve aboneliklerin nasıl kapatılacağı",
+        "Depozitonun hangi şartlarla ve nasıl iade edileceği",
+        "Daireyi yeni kiracı adaylarına gösterme düzeni"
+      ]
+    },
+    {
+      "h2": "Çıkıştan önce: hazırlık listesi",
+      "paragraphs": [
+        "Teslim gününe hazırlıksız gitmek, eksik kontrol ve sonradan tartışma demektir. Çıkıştan birkaç gün önce kendi kayıtlarınızı toparlayın.",
+        "Hazırlık için şunları yapın:"
+      ],
+      "list": [
+        "Kira sözleşmesini ve varsa ek protokolleri yeniden okuyun",
+        "Kiracı girerken tutulan tutanağı, eşya listesini ve fotoğrafları bulun",
+        "Alınan depozito tutarını ve alındığı tarihi kayıtlarınızdan kontrol edin",
+        "Kiracının açık bir kira borcu ya da kısmi ödemeden kalan bakiyesi olup olmadığına bakın",
+        "Aidat borcu olup olmadığını site ya da apartman yönetiminden öğrenin",
+        "Faturalar kiracı adınaysa abonelik kapatma ya da devir işlemlerini hatırlatın",
+        "Teslim günü kullanacağınız bir [daire teslim tutanağı](/sablonlar/daire-teslim-tutanagi) hazırlayın"
+      ]
+    },
+    {
+      "h2": "Kiracı otururken daireyi göstermek",
+      "paragraphs": [
+        "Boş kalan her ay gelir kaybı demektir. Bu yüzden birçok ev sahibi, kiracı henüz çıkmadan yeni kiracı aramaya başlar. Bu mümkündür, ama kiracının evinde yaşamaya devam ettiğini unutmayın.",
+        "Daireyi göstermeden önce kiracıdan izin alın ve uygun gün ve saatleri birlikte belirleyin. Habersiz ziyaretler ve sık randevular, çıkış dönemindeki iyi ilişkiyi bozabilir. Kiracının bu konudaki yükümlülükleri ve sınırları sözleşmenize göre değişebilir; tartışma çıkarsa bir avukata danışın.",
+        "Gösterim sırasında dairenin mevcut durumunu adaylara olduğu gibi anlatın. Teslimden sonra yapılacak boya ya da onarım varsa bunu belirtin ve gerçekçi bir tarih verin. Böylece yeni kiracıyla da baştan açık bir ilişki kurarsınız."
+      ]
+    },
+    {
+      "h2": "Teslim günü: daireyi birlikte kontrol edin",
+      "paragraphs": [
+        "Teslimi kiracıyla birlikte yapın. Tek taraflı yapılan bir kontrol, sonradan itiraza açık olur. Daireyi oda oda gezin ve her bölümü giriş kayıtlarıyla karşılaştırın.",
+        "Teslim günü kontrol edilecekler:"
+      ],
+      "list": [
+        "Duvarlar, zemin, kapılar, pencereler ve camlar",
+        "Mutfak dolapları, tezgâh ve banyo armatürleri",
+        "Daireyle birlikte verilen beyaz eşya ve mobilyalar",
+        "Elektrik, su ve doğalgaz sayaç değerleri (fotoğrafla birlikte)",
+        "Kombi, musluklar ve prizlerin çalışıp çalışmadığı",
+        "Daire, bina girişi, posta kutusu ve otopark gibi tüm anahtarlar"
+      ]
+    },
+    {
+      "h2": "Tespitleri tutanağa yazın",
+      "paragraphs": [
+        "Kontrol bittiğinde gördüklerinizi teslim tutanağına yazın ve iki taraf da imzalasın. Sorun yoksa bunu da yazın; \"daire eksiksiz teslim alınmıştır\" gibi bir ifade ileride iki tarafı da korur.",
+        "Bir hasar ya da eksik eşya varsa açıkça tarif edin ve fotoğrafını çekin. Olağan kullanımdan kaynaklanan yıpranma ile hasar arasındaki fark her zaman net değildir; bu ayrımı ve kesinti konusunu [depozito iadesi nasıl yapılır](/blog/depozito-iadesi-nasil-yapilir) yazımızda ayrıntılı anlattık.",
+        "Tutanakta anahtar sayısını ve sayaç değerlerini de belirtin. Kiracının anahtarları teslim ettiği tarih, dairenin fiilen ne zaman size döndüğünü gösteren en önemli kayıtlardan biridir."
+      ]
+    },
+    {
+      "h2": "Depozito ve son hesaplaşma",
+      "paragraphs": [
+        "Daire teslim alındıktan sonra kiracıyla hesabı kapatın. Ödenmemiş kira, aidat ya da fatura kalıp kalmadığını kayıtlarınızdan kontrol edin ve sonucu kiracıyla paylaşın.",
+        "Açık bir alacak ya da belgelenebilir bir hasar yoksa depozitoyu gecikmeden iade edin. Kesinti yapacaksanız her kalemi tutarı ve dayanağıyla birlikte yazılı bildirin. İadeyi banka havalesiyle yapmak, tarih ve tutarı kayda geçirdiği için elden iadeye göre daha kolay ispatlanır. Alınan, kesilen ve iade edilen tutarları bir [depozito tutanağı](/sablonlar/depozito-teslim-iade-tutanagi) üzerinde gösterebilirsiniz.",
+        "Kiracının kalan bir borcu varsa ve ödemiyorsa nasıl ilerleyeceğinize aceleyle karar vermeyin. Önce yazılı olarak hatırlatın, gerekiyorsa bir avukatla birlikte sonraki adımı belirleyin."
+      ]
+    },
+    {
+      "h2": "Çıkıştan sonra: kayıtları kapatın, yeni döneme hazırlanın",
+      "paragraphs": [
+        "Kiracı gittikten sonra yapılacak son iş, kayıtlarınızı düzene sokmaktır. Birkaç ay sonra \"bu kiracının depozitosu iade edildi mi\" diye düşünmek istemezsiniz. Dosya ne kadar eksiksiz kapanırsa, ileride çıkabilecek bir soruya cevap vermek de o kadar kolaylaşır.",
+        "Çıkıştan sonraki listeniz:"
+      ],
+      "list": [
+        "Teslim tutanağını, fotoğrafları ve depozito belgesini kiracının dosyasına ekleyin",
+        "Kira kaydını kapatın ve kiracının cari hesabında açık bakiye kalmadığından emin olun",
+        "Daireyi kayıtlarınızda boş olarak işaretleyin",
+        "Gerekli bakım ve onarımları listeleyip önceliklendirin",
+        "Yeni kiracı için sözleşmeyi hazırlayın; bir [kira sözleşmesi örneği](/sablonlar/kira-sozlesmesi-ornegi) başlangıç noktası olabilir",
+        "Yeni kiracı girerken giriş tutanağını ve fotoğrafları eksiksiz tutun"
+      ]
+    },
+    {
+      "h2": "Süreci tek bir yerde takip edin",
+      "paragraphs": [
+        "Tek dairede bu listeyi bir defterle yürütmek mümkündür. Birden fazla daireniz varsa ya da bir emlak ofisinde çalışıyorsanız, hangi kiracının çıktığını, kimin depozitosunun iade edildiğini ve hangi dairenin boş kaldığını akılda tutmak zorlaşır.",
+        "Kira Asistan'da kiracı çıkışını ve depozito kaydını sözleşmeyle birlikte tutabilir, kalan borçları cari hesaptan, bina ve daire doluluğunu da takip edebilirsiniz. Genel kayıt düzeni için [kira takibi nasıl yapılır](/blog/kira-takibi-nasil-yapilir) rehberimize de göz atabilirsiniz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kiracı çıkışında ilk ne yapmalıyım?",
+      "a": "Çıkış tarihini yazılı hale getirin. Ardından teslim gününü, son kiranın ödenmesini ve depozito iadesinin nasıl yapılacağını kiracıyla baştan konuşun."
+    },
+    {
+      "q": "Daire teslimini kiracı olmadan yapabilir miyim?",
+      "a": "Mümkünse yapmayın. Birlikte yapılan ve iki tarafın imzaladığı bir teslim tutanağı, sonradan çıkabilecek tartışmaları büyük ölçüde önler. Kiracı gelmiyorsa nasıl ilerleyeceğinizi bir avukata danışın."
+    },
+    {
+      "q": "Teslim tutanağına neler yazılmalı?",
+      "a": "Teslim tarihi, dairenin durumu, varsa hasar ve eksik eşyalar, sayaç değerleri ve teslim edilen anahtar sayısı. Sorun yoksa dairenin eksiksiz teslim alındığını da yazın ve iki taraf imzalasın."
+    },
+    {
+      "q": "Kiracının aidat ve fatura borcunu nasıl kontrol ederim?",
+      "a": "Aidat için site ya da apartman yönetiminden bilgi alın. Faturalar kiracı adınaysa kapatma ya da devir işlemlerini kiracıya hatırlatın ve son durumu teslim gününden önce konuşun."
+    },
+    {
+      "q": "Depozitoyu teslim günü hemen iade etmeli miyim?",
+      "a": "Kontrol tamamlandıysa ve açık bir borç ya da hasar yoksa iadeyi geciktirmemek en sağlıklısıdır. Bekletmek için bir gerekçeniz varsa bunu kiracıya yazılı ve açıkça söyleyin. İade süresine dair sözleşmenizdeki hükmü de kontrol edin."
+    },
+    {
+      "q": "Kiracı sözleşme bitmeden çıkarsa ne olur?",
+      "a": "Bu durumda kalan dönemin kirası gibi konular gündeme gelebilir; nasıl değerlendirileceği sözleşmenize ve somut duruma bağlıdır. Kiracıyla yazılı bir anlaşma yapmaya çalışın, emin olmadığınız noktalarda bir avukata danışın."
+    }
+  ],
+  "legal": true
+}

@@ -11,7 +11,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kira sözleşmesi süresi dolunca ne olur: uzama, yenileme ve kira artışı (kira-sozlesmesi-suresi-dolunca-ne-olur)
 - [x] Emlak ofisleri için kira tahsilat takibi: ekip içinde iş bölümü (emlak-ofisi-kira-tahsilat-takibi)
 - [x] Kiracıya kira hatırlatma mesajı nasıl yazılır: örnek metinler (kira-hatirlatma-mesaji-ornekleri)
-- [ ] Kiracı çıkışında yapılacaklar kontrol listesi: daire teslimi ve depozito
+- [x] Kiracı çıkışında yapılacaklar kontrol listesi: daire teslimi ve depozito (kiraci-cikisi-kontrol-listesi)
 - [ ] Birden fazla dairesi olan ev sahipleri için kira geliri takibi
 - [ ] Kira ödemesi banka havalesiyle mi elden mi alınmalı: kayıt ve ispat
 - [ ] Aidat ve kira ayrı ayrı nasıl takip edilir
