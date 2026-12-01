@@ -1,0 +1,101 @@
+{
+  "slug": "birden-fazla-daire-kira-geliri-takibi",
+  "date": "2026-12-01",
+  "title": "Birden Fazla Daire: Kira Geliri Takibi Nasıl Yapılır?",
+  "description": "Birden fazla daireniz varsa kira gelirini daire daire nasıl takip edeceğinizi, tahsilatı ve boş dönemleri nasıl izleyeceğinizi adım adım anlatıyoruz.",
+  "h1": "Birden Fazla Daire Varsa Kira Geliri Nasıl Takip Edilir?",
+  "intro": "Tek bir daireyi kiraya verdiğinizde gelir de tek bir kişiden gelir ve takibi kolaydır. Daire sayısı ikiye, üçe çıktığında ise tablo değişir: farklı günlerde ödeme yapan kiracılar, farklı sözleşme tarihleri ve bir süre boş kalan daireler aynı anda akla gelir. Bu yazıda **kira geliri takibini** daire bazında nasıl kuracağınızı, hangi bilgileri ayrı tutmanız gerektiğini ve ay sonunda neye bakmanız gerektiğini anlatıyoruz.",
+  "sections": [
+    {
+      "h2": "Önce her daireyi ayrı bir birim olarak düşünün",
+      "paragraphs": [
+        "Birden fazla dairede en sık yapılan hata, gelirin tek bir toplam rakam olarak tutulmasıdır. Ay sonunda ‘bu ay ne kadar kira geldi’ sorusunun cevabı bir toplam olsa da, hangi dairenin ödediğini, hangisinin geciktiğini ya da hangisinin boş kaldığını bu toplam size söylemez.",
+        "Bu yüzden her daireyi kendi başına bir birim gibi kaydedin. Daire bazında tutulan bir kayıt, bir sorun olduğunda hangi dairede ne olduğunu hemen gösterir. Bina içindeyseniz daire numarası ve kat bilgisini, sitede ya da farklı adreslerdeyseniz adres bilgisini de ekleyin."
+      ],
+      "list": [
+        "Daire adı ya da numarası (ör. A Blok 3. kat daire 6)",
+        "Kiracının adı ve iletişim bilgisi",
+        "Sözleşme başlangıç ve bitiş tarihi",
+        "Aylık kira tutarı ve ödeme günü",
+        "Alınan depozito ve teslim tarihi",
+        "Her ayın ödeme kaydı ve kalan borç"
+      ]
+    },
+    {
+      "h2": "Aylık tahsilat tablosunu daire bazında kurmak",
+      "paragraphs": [
+        "Ay başında her daire için beklenen kira tutarını bir satıra yazın. Ardından ay içinde gelen her ödemeyi o dairenin satırına işleyin. Bu düzen, toplam tahsilatı beklenenle karşılaştırmayı kolaylaştırır.",
+        "Fark çıktığında önce hangi satırda olduğuna bakın. Tek bir dairede eksik ödeme varsa sorun o kiracıyla ilgilidir. Birden fazla dairede aynı anda eksik ödeme varsa ise ödeme yöntemini, banka hesabını ya da hatırlatma sürecinizi gözden geçirmeniz gerekebilir.",
+        "Tablonun sütunlarını da sade tutun. Pratik bir düzen şöyle olabilir: daire adı, kiracı, aylık kira, ödeme günü, ödenen tutar, kalan borç ve not. Not sütunu özellikle işe yarar; ‘kısmi ödeme’, ‘tarih sonrası ödeme’ ya da ‘kiracı tatildeymiş, ödeme sonraki hafta yapılacak’ gibi kısa bir açıklama, ay sonunda o satırı yeniden açtığınızda neler olduğunu hatırlamanızı sağlar.",
+        "Kayıtları ödeme geldiği gün girmek, tabloyu güvenilir kılan en önemli alışkanlıktır. Ödemeyi birkaç gün sonra işlerseniz, tahsilat toplamı ile banka hesabınızdaki hareketler arasında farklar oluşur ve bu farkları sonradan ayıklamak zaman alır. Telefonunuzda banka bildirimi geldiğinde ya da elden bir ödeme aldığınızda, kaydı o an girmek bu sorunu büyük ölçüde ortadan kaldırır."
+      ]
+    },
+    {
+      "h2": "Boş daireleri ayrı göstermek",
+      "paragraphs": [
+        "Kiracı çıktıktan sonra yeni kiracı bulunana kadar geçen süre, kira geliri takibinin en çok unutulan kısmıdır. Boş daire için ayrı bir durum tanımlamak, bu dönemi görünür kılar. Hangi dairenin ne zamandır boş olduğunu bilmek, ilan ve gösterim planını da daha net yapmanızı sağlar.",
+        "Boş dönemi kayda almak için daire durumunu ‘dolu’ ya da ‘boş’ olarak işaretleyebilirsiniz. Böylece ay sonunda beklenen gelir ile gerçekleşen gelir arasındaki farkın nedenini de yazabilirsiniz.",
+        "Boş dönemin tek bir nedeni olmak zorunda değildir. Bazen daire tadilat nedeniyle boşalır, bazen de kiracı çıkıp yeni kiracı için görüşmeler sürer. Nedeni kısa bir notla kaydederseniz, bir sonraki boşlukta ne yapacağınıza daha kolay karar verirsiniz."
+      ]
+    },
+    {
+      "h2": "Her ay bakılacak üç şey",
+      "paragraphs": [
+        "Birden fazla daire için ay sonu kontrolü uzun sürmek zorunda değildir. Şu üç noktaya bakmak çoğu sorunu ortaya çıkarır:"
+      ],
+      "list": [
+        "Geciken ödemeler: Ödeme günü geçmiş, tahsil edilmemiş daireler hangileri?",
+        "Yaklaşan sözleşme tarihleri: Önümüzdeki bir-iki ay içinde yenilenecek ya da sona erecek sözleşmeler var mı?",
+        "Boş daireler: Hangi daire ne kadar süredir boş ve yeni kiracı için bir plan var mı?"
+      ]
+    },
+    {
+      "h2": "Kiracı bazlı cari hesap ile daire bazlı görünüm",
+      "paragraphs": [
+        "Gelir takibinde iki ayrı bakış açısı işinize yarar. Kiracı bazında cari hesap, bir kişinin geçmiş ödemelerini ve kalan borcunu gösterir. Daire bazında görünüm ise bir binadaki ya da bir sitedeki tüm dairelerin doluluğunu ve tahsilatını tek ekranda toplar.",
+        "Örneğin [kira takibi nasıl yapılır](/blog/kira-takibi-nasil-yapilir) yazısında anlatılan düzenin üzerine daire bazlı bir görünüm eklediğinizde, hangi binada ya da hangi katta sorun olduğunu hızlıca görebilirsiniz. Kira Asistan ile bina ve daire doluluğunu, her kiracının cari hesabını ve tahsilatları aynı yerden izleyebilirsiniz. Birden fazla kişi takibe katılıyorsa, Business planındaki personel hesaplarıyla her kişinin kendi işini görmesini de sağlayabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Dönem dönem karşılaştırma yapmak",
+      "paragraphs": [
+        "Tek bir ayın tablosu o ayın durumunu gösterir; asıl bilgi ise aylar arasındaki değişimdedir. Bir daire üst üste iki ay gecikiyorsa bu bir alışkanlığa dönüşmeye başlamış olabilir. Bir daire art arda boş görünüyorsa ilan ya da kiracı seçim sürecinde bir sorun olabilir. Bu tür örüntüleri görmek için son birkaç ayın kayıtlarını yan yana okumanız yeterlidir.",
+        "Karşılaştırma yaparken sözleşme dönemlerini de hesaba katın. Kira artışının uygulandığı ay ile önceki aylar arasındaki fark normaldir ve gecikme olarak yorumlanmamalıdır. Artış tutarını hesaplamak için [Kira Artış Hesaplama](/kira-artis-hesaplama) sayfasını kullanabilir, sözleşmenizdeki yeni dönemi kayda geçirebilirsiniz.",
+        "Bu karşılaştırmayı yıllık bir kayıtla da sürdürebilirsiniz. Her yılın sonunda hangi dairenin kaç ay dolu kaldığını ve hangisinin ne kadar tahsilat getirdiğini not ederseniz, önümüzdeki yılın planını daha gerçekçi yapabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Yıl sonunda gelir kaydını toparlamak",
+      "paragraphs": [
+        "Yıl boyunca her ay düzenli tuttuğunuz kayıtlar, yıl sonunda toplamak için ayrı bir çaba gerektirmez. Her dairenin yıllık tahsilatını, boş kalan ayları ve depozito hareketlerini daire bazında görebildiğinizde, gelirinizin hangi kısmının hangi daireden geldiğini de net biçimde bilirsiniz.",
+        "Gelir beyanı ya da vergi yükümlülükleri konusunda ise kişisel durumunuza göre bir mali müşavire danışmanızı öneririz. Bu yazı yalnızca kayıt düzeni hakkında genel bir çerçeve sunar. Burada anlatılan düzenle tutulmuş bir kayıt, danışmanlık görüşmesinde hazır bir döküm olarak size zaman kazandırabilir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Birden fazla dairem varsa kira gelirini nasıl kaydetmeliyim?",
+      "a": "Her daireyi ayrı bir birim olarak kaydedin. Daire adı, kiracı, kira tutarı, ödeme günü ve aylık ödemeleri her daire için ayrı tutun. Böylece toplam gelirin hangi daireden geldiğini görebilirsiniz."
+    },
+    {
+      "q": "Boş daireyi kira geliri takibinde nasıl göstermeliyim?",
+      "a": "Daire durumunu boş olarak işaretleyin ve boşluk başladığı tarihi not edin. Ay sonunda beklenen gelir ile gerçekleşen gelir arasındaki farkın nedenini bu kayıttan görebilirsiniz."
+    },
+    {
+      "q": "Birden fazla dairede aynı anda gecikme olursa ne yapmalıyım?",
+      "a": "Önce ortak bir nedenin olup olmadığına bakın; örneğin ödeme yöntemi, banka hesabı ya da hatırlatma gününüz sorun olabilir. Her kiracıya ayrı ayrı yazılı ve nazik bir hatırlatma yapın. Gecikme sürerse daha resmi adımlar için bir avukata danışın."
+    },
+    {
+      "q": "Her daire için ayrı bir Excel dosyası açmalı mıyım?",
+      "a": "Daire sayısı azken bu yöntem çalışabilir. Ancak dosyalar çoğaldıkça toplam görünümü almak ve güncel tutmak zorlaşır. Tek bir kayıt düzeni içinde daire bazlı görünüm çoğu zaman daha pratiktir."
+    },
+    {
+      "q": "Kira Asistan birden fazla daireyi takip etmeme yardımcı olur mu?",
+      "a": "Evet. Bina ve daire doluluğunu, kiracıların cari hesaplarını ve tahsilatları tek yerden izleyebilirsiniz. Birden fazla kişi takibe katılacaksa Business planındaki personel hesapları kullanılabilir."
+    },
+    {
+      "q": "Kira gelirimin vergisini nasıl hesaplarım?",
+      "a": "Bu yazı vergi hesabı için bir rehber değildir. Kira gelirinizin beyanı ve yükümlülükleri konusunda kişisel durumunuza göre bir mali müşavire danışmanızı öneririz."
+    }
+  ]
+}
