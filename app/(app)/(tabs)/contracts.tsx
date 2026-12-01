@@ -250,7 +250,9 @@ export default function ContractsScreen() {
         case 'conflicts':
           return conflictIds.has(c.id);
         default:
-          return true;
+          // "Tümü": çıkışı yapılmış (sonlandırılmış) sözleşmeler arşivde durur,
+          // ana listeyi kalabalıklaştırmaz. Arşiv filtresinden görülür/silinir.
+          return c.status !== 'terminated';
       }
     });
 
