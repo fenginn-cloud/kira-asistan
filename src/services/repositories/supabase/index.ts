@@ -151,8 +151,19 @@ export const supabaseRepositories: Repositories = {
       return toContract(data);
     },
     async remove(id) {
-      const { error } = await db().from('contracts').delete().eq('id', id);
-      if (error) throw error;
+      // .select() ile silinen satırı geri iste: RLS sessizce 0 satır silerse
+      // (yetki yok) bunu hata olarak göster, "silindi" deyip kaydı bırakma.
+      const { data, error } = await db().from('contracts').delete().eq('id', id).select('id');
+      if (error) {
+        throw new Error(
+          error.code === '23503'
+            ? 'Sözleşmeye bağlı kayıtlar olduğu için silinemedi. Destekle iletişime geçin.'
+            : `Sözleşme silinemedi: ${error.message}`
+        );
+      }
+      if (!data || data.length === 0) {
+        throw new Error('Sözleşme silinemedi: bu işlem için yönetici yetkisi gerekiyor.');
+      }
     },
     async getPublicToken(id) {
       // Defensive: the column may not exist until migration 0007 is applied.

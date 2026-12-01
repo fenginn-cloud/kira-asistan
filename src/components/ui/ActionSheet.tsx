@@ -1,4 +1,13 @@
-import { Modal, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native';
+import { useEffect, useRef } from 'react';
+import {
+  Modal,
+  Platform,
+  Pressable,
+  ScrollView,
+  Text,
+  useWindowDimensions,
+  View,
+} from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { LucideIcon } from 'lucide-react-native';
 import { palette } from '@/lib/theme/colors';
@@ -22,8 +31,35 @@ export function ActionSheet({ visible, title, items, onClose }: ActionSheetProps
   const insets = useSafeAreaInsets();
   // Uzun listelerde tabaka ekranı taşmasın; içerik kayabilsin.
   const maxListHeight = Math.max(height * 0.6, 240);
+
+  // iOS bir Modal kapanırken ikinci bir Modal (ör. "Emin misiniz?") açamaz;
+  // açılmak istenen pencere hiç görünmez. Bu yüzden seçilen işlem, tabaka
+  // tamamen kapandıktan SONRA çalıştırılır (iOS: onDismiss; diğerleri: kısa gecikme).
+  const pending = useRef<(() => void) | null>(null);
+  const fallback = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const runPending = () => {
+    if (fallback.current) clearTimeout(fallback.current);
+    fallback.current = null;
+    const fn = pending.current;
+    pending.current = null;
+    fn?.();
+  };
+  useEffect(() => {
+    if (visible || !pending.current) return;
+    // onDismiss gelmezse (Android/web ya da beklenmedik durum) yine de çalıştır.
+    fallback.current = setTimeout(runPending, Platform.OS === 'ios' ? 700 : 50);
+    return () => {
+      if (fallback.current) clearTimeout(fallback.current);
+    };
+  }, [visible]);
   return (
-    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
+    <Modal
+      visible={visible}
+      transparent
+      animationType="slide"
+      onRequestClose={onClose}
+      onDismiss={runPending}
+    >
       <Pressable onPress={onClose} className="flex-1 justify-end bg-black/40">
         <Pressable
           onPress={(e) => e.stopPropagation()}
@@ -49,8 +85,8 @@ export function ActionSheet({ visible, title, items, onClose }: ActionSheetProps
                   <Pressable
                     key={`${item.label}-${idx}`}
                     onPress={() => {
+                      pending.current = item.onPress;
                       onClose();
-                      item.onPress();
                     }}
                     className={`flex-row items-center gap-3 px-5 py-4 active:bg-background ${
                       idx > 0 ? 'border-t border-border/60' : ''

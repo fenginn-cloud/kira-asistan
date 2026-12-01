@@ -1202,6 +1202,10 @@ export default function ContractDetailScreen() {
               toast.success('Sözleşme silindi');
               router.back();
             },
+            onError: (e) => {
+              setConfirmDelete(false);
+              toast.error(e instanceof Error ? e.message : 'Sözleşme silinemedi.');
+            },
           })
         }
       />
