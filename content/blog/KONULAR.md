@@ -13,7 +13,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kiracıya kira hatırlatma mesajı nasıl yazılır: örnek metinler (kira-hatirlatma-mesaji-ornekleri)
 - [x] Kiracı çıkışında yapılacaklar kontrol listesi: daire teslimi ve depozito (kiraci-cikisi-kontrol-listesi)
 - [x] Birden fazla dairesi olan ev sahipleri için kira geliri takibi (birden-fazla-daire-kira-geliri-takibi)
-- [ ] Kira ödemesi banka havalesiyle mi elden mi alınmalı: kayıt ve ispat
+- [x] Kira ödemesi banka havalesiyle mi elden mi alınmalı: kayıt ve ispat (kira-odemesi-havale-mi-elden-mi-kayit-ve-ispat)
 - [ ] Aidat ve kira ayrı ayrı nasıl takip edilir
 - [ ] Boş daire süresini kısaltmanın yolları: ev sahipleri için pratik öneriler
 - [ ] Kiracı seçerken nelere dikkat edilmeli: belge ve referans kontrolü
