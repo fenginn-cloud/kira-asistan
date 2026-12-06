@@ -16,7 +16,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kira ödemesi banka havalesiyle mi elden mi alınmalı: kayıt ve ispat (kira-odemesi-havale-mi-elden-mi-kayit-ve-ispat)
 - [x] Aidat ve kira ayrı ayrı nasıl takip edilir (aidat-ve-kira-ayri-ayri-nasil-takip-edilir)
 - [x] Boş daire süresini kısaltmanın yolları: ev sahipleri için pratik öneriler (bos-daire-suresini-kisaltmanin-yollari)
-- [ ] Kiracı seçerken nelere dikkat edilmeli: belge ve referans kontrolü
+- [x] Kiracı seçerken nelere dikkat edilmeli: belge ve referans kontrolü (kiraci-secerken-nelere-dikkat-edilmeli)
 - [ ] Kira ödeme ihtarnamesi nedir, ne zaman gönderilir
 - [ ] Mülk sahibine aylık kira raporu nasıl hazırlanır (emlak ofisleri için)
 - [ ] Kira gelirinin vergi beyanı için kayıt tutma: ev sahipleri için genel bilgiler
