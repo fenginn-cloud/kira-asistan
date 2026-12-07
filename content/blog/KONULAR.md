@@ -17,7 +17,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Aidat ve kira ayrı ayrı nasıl takip edilir (aidat-ve-kira-ayri-ayri-nasil-takip-edilir)
 - [x] Boş daire süresini kısaltmanın yolları: ev sahipleri için pratik öneriler (bos-daire-suresini-kisaltmanin-yollari)
 - [x] Kiracı seçerken nelere dikkat edilmeli: belge ve referans kontrolü (kiraci-secerken-nelere-dikkat-edilmeli)
-- [ ] Kira ödeme ihtarnamesi nedir, ne zaman gönderilir
+- [x] Kira ödeme ihtarnamesi nedir, ne zaman gönderilir (kira-odeme-ihtarnamesi-nedir-ne-zaman-gonderilir)
 - [ ] Mülk sahibine aylık kira raporu nasıl hazırlanır (emlak ofisleri için)
 - [ ] Kira gelirinin vergi beyanı için kayıt tutma: ev sahipleri için genel bilgiler
 - [ ] Site yöneticileri için kira ve doluluk takibi
