@@ -18,8 +18,11 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Boş daire süresini kısaltmanın yolları: ev sahipleri için pratik öneriler (bos-daire-suresini-kisaltmanin-yollari)
 - [x] Kiracı seçerken nelere dikkat edilmeli: belge ve referans kontrolü (kiraci-secerken-nelere-dikkat-edilmeli)
 - [x] Kira ödeme ihtarnamesi nedir, ne zaman gönderilir (kira-odeme-ihtarnamesi-nedir-ne-zaman-gonderilir)
-- [ ] Mülk sahibine aylık kira raporu nasıl hazırlanır (emlak ofisleri için)
+- [x] Mülk sahibine aylık kira raporu nasıl hazırlanır (emlak ofisleri için) (mulk-sahibine-aylik-kira-raporu-nasil-hazirlanir)
 - [ ] Kira gelirinin vergi beyanı için kayıt tutma: ev sahipleri için genel bilgiler
 - [ ] Site yöneticileri için kira ve doluluk takibi
 - [ ] Yeni kiracıyla başlarken: ilk ay tahsilat, depozito ve sözleşme düzeni
 - [ ] Kira takibinde en sık yapılan 7 hata
+- [ ] Kiracıyla ödeme planı yapmak: birikmiş kira borcu nasıl taksitlendirilir ve takip edilir
+- [ ] Kira sözleşmesi yenilenirken ev sahibinin kontrol etmesi gerekenler
+- [ ] Kiracı değişiminde cari hesap ve borç kapanışı nasıl yapılır
