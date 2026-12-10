@@ -1,0 +1,116 @@
+{
+  "slug": "site-yoneticileri-icin-kira-ve-doluluk-takibi",
+  "date": "2026-12-10",
+  "title": "Site Yöneticileri İçin Kira ve Doluluk Takibi",
+  "description": "Site ve apartman yöneticileri için kira ve doluluk takibi: blok ve daire bazında kayıt, giriş-çıkış takibi, ev sahibi ile kiracı bilgisi ve aylık kontrol.",
+  "h1": "Site Yöneticileri İçin Kira ve Doluluk Takibi: Blok Blok Düzenli Kayıt",
+  "intro": "Bir sitede ya da büyük bir apartmanda yöneticilik yapıyorsanız, hangi dairede kimin oturduğunu bilmek işin temelidir. Ev sahiplerinin bir kısmı dairesinde oturur, bir kısmı kiraya verir; bazı ev sahipleri de kira tahsilatını ve kiracı işlerini size bırakır. Daire sayısı arttıkça kimin taşındığı, hangi dairenin boş kaldığı ve hangi kiranın geciktiği kolayca karışır. Bu yazıda **site yöneticileri için kira ve doluluk takibini** blok ve daire bazında nasıl kurabileceğinizi adım adım anlatıyoruz.",
+  "sections": [
+    {
+      "h2": "Önce site yapısını kayda geçirin",
+      "paragraphs": [
+        "Düzenli bir takibin ilk adımı, sitenin fiziksel yapısını eksiksiz bir liste halinde çıkarmaktır. Blokları, her bloktaki daireleri ve daire numaralarını tek bir yerde tanımlayın. Bu liste sonraki bütün kayıtların iskeleti olur.",
+        "Her daire için en azından şu bilgileri tutmanız işinizi kolaylaştırır:"
+      ],
+      "list": [
+        "Blok adı ve daire numarası",
+        "Ev sahibinin adı ve iletişim bilgisi",
+        "Dairenin durumu: ev sahibi oturuyor, kirada ya da boş",
+        "Kiradaysa kiracının adı ve iletişim bilgisi",
+        "Kira tahsilatı sizde mi, yoksa ev sahibi kendisi mi takip ediyor"
+      ]
+    },
+    {
+      "h2": "Doluluk durumunu tek bakışta görün",
+      "paragraphs": [
+        "Site yöneticisinin en sık duyduğu sorulardan biri \"hangi daireler boş?\" sorusudur. Yeni kiracı arayan ev sahipleri, güvenlik görevlileri ya da taşınma planlayan sakinler bu bilgiye ihtiyaç duyar. Doluluk listesi güncel değilse yanlış bilgi vermek kaçınılmaz olur.",
+        "Doluluğu blok bazında görmek, büyük sitelerde özellikle işe yarar. Her blokta kaç dairenin dolu, kaçının boş olduğunu bilmek hem planlamayı hem de ev sahipleriyle iletişimi kolaylaştırır. Boş dairelerin ne zamandan beri boş olduğunu da not edin; uzun süre boş kalan daireler için ev sahibine haber vermek isteyebilirsiniz.",
+        "Doluluk listesini yalnızca dolu ya da boş olarak değil, dairenin gerçek durumuna göre tutmak daha faydalıdır. Örneğin tadilatta olan, satılık olan ya da kiracısı çıkış bildirmiş daireler ayrı not edilirse, ay içinde hangi dairelerin boşalacağını önceden görürsünüz.",
+        "Boş kalan dairelerde süreyi kısaltmak için ev sahiplerine iletebileceğiniz önerileri [boş daire süresini kısaltmanın yolları](/blog/bos-daire-suresini-kisaltmanin-yollari) yazımızda topladık."
+      ]
+    },
+    {
+      "h2": "Taşınma giriş ve çıkışlarını kaydedin",
+      "paragraphs": [
+        "Doluluk bilgisini güncel tutmanın yolu, her taşınmayı olduğu gün kayda geçirmektir. Kiracı çıktığında daireyi boş olarak işaretleyin, yeni kiracı geldiğinde de bilgilerini ve giriş tarihini ekleyin. Bu işi aylık toplu güncellemeye bırakmak, aradaki haftalarda yanlış liste kullanmanıza yol açar.",
+        "Taşınma sırasında kontrol edilecek birkaç adım şöyle sıralanabilir:"
+      ],
+      "list": [
+        "Çıkış yapan kiracının ayrılış tarihini ve varsa açık borcunu not edin.",
+        "Daire teslimi yapıldıysa teslim tarihini kaydedin; tutanak için [daire teslim tutanağı](/sablonlar/daire-teslim-tutanagi) şablonunu kullanabilirsiniz.",
+        "Depozito sizde duruyorsa iade ya da kesinti durumunu ayrıca kaydedin.",
+        "Yeni kiracının adını, iletişim bilgisini ve sözleşme başlangıç tarihini girin.",
+        "Ev sahibine değişikliği kısa bir mesajla bildirin."
+      ]
+    },
+    {
+      "h2": "Kira tahsilatı size bırakılan daireleri ayırın",
+      "paragraphs": [
+        "Bazı ev sahipleri kirayı doğrudan kiracıdan alır, bazıları ise tahsilatı site yönetimine ya da yöneticiye bırakır. Bu iki grubu karıştırmamak önemlidir. Tahsilatını sizin yaptığınız daireler için her ayın ödemesini tarih, tutar ve ödeme şekliyle kaydedin.",
+        "Eksik gelen ödemelerde ayı kapatmayın; kalan tutarı ayrıca gösterin. Kısmi ödemelerde kalan borcun nasıl izleneceğini [kısmi kira ödemesi](/blog/kismi-kira-odemesi-kalan-borc-takibi) yazımızda anlattık. Kiracıların aidat ve kirayı tek seferde ödediği durumlarda iki kalemi ayırmak da ayrı bir düzen ister; bunu [aidat ve kira ayrı ayrı nasıl takip edilir](/blog/aidat-ve-kira-ayri-ayri-nasil-takip-edilir) yazısında ele aldık.",
+        "Her ev sahibine ay sonunda dairesiyle ilgili kısa bir özet iletmek güveni artırır. Bu özetin nasıl hazırlanacağına [mülk sahibine aylık kira raporu](/blog/mulk-sahibine-aylik-kira-raporu-nasil-hazirlanir) yazımızda örnek verdik."
+      ]
+    },
+    {
+      "h2": "Geciken ödemeler ve hatırlatmalar",
+      "paragraphs": [
+        "Tahsilatını yaptığınız dairelerde vadesi geçen ödemeleri düzenli olarak gözden geçirin. Haftada bir yapılan kısa bir kontrol, gecikmelerin birikmeden fark edilmesini sağlar.",
+        "Hatırlatma mesajlarında kibar ve net bir dil kullanın; hangi ayın kirası olduğunu ve tutarı açıkça yazın. Hazır metin örnekleri için [kira hatırlatma mesajı örnekleri](/blog/kira-hatirlatma-mesaji-ornekleri) yazımıza bakabilirsiniz. Gecikme uzarsa izlenecek yol konusunda ev sahibiyle birlikte karar verin; adımları [kiracı kirayı geç ödüyor](/blog/kiraci-kirayi-gec-oduyor-ne-yapmali) yazımızda bulabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Ekip ile çalışıyorsanız sorumlulukları paylaştırın",
+      "paragraphs": [
+        "Büyük sitelerde yönetici tek başına çalışmaz; muhasebe, güvenlik ya da yönetim ofisindeki personel de kayıtlara dokunur. Bu durumda her bloğun ya da her daire grubunun bir sorumlusu olması, aynı işin iki kez yapılmasını ya da hiç yapılmamasını önler.",
+        "Herkesin aynı kayıt kurallarını kullanması da önemlidir: ödeme geldiği gün girilir, yanlış kayıt silinmez, düzeltilir. Ortak bir tablo küçük ekipler için başlangıçta yeterli olabilir; ancak birden fazla kişi aynı dosyayı düzenlediğinde hangi değişikliği kimin yaptığı karışabilir.",
+        "Ev sahipleriyle iletişimde de tek bir kanal belirleyin. Bir ev sahibi dairesiyle ilgili bilgiyi her seferinde farklı bir kişiden alırsa, verilen bilgiler arasında fark oluşabilir. Hangi dairenin hangi personelde olduğunu yazılı bir liste halinde tutmak, hem ekip içinde hem de ev sahipleri için işi netleştirir. Personel değiştiğinde ya da izne çıktığında bu liste, devrin sorunsuz olmasını da sağlar."
+      ]
+    },
+    {
+      "h2": "Bir takip uygulamasıyla düzeni kurmak",
+      "paragraphs": [
+        "Defter ya da tabloyla başladıysanız, daire sayısı arttıkça bina ve daire bazında çalışan bir kira takip uygulamasına geçmek işinizi hafifletir. Örneğin Kira Asistan'da binaları ve daireleri tanımlayıp doluluğu görebilir, tahsilatları ve kısmi ödemeleri kaydedebilir, geciken ve yaklaşan ödemeleri tek listede izleyebilirsiniz. Mevcut Excel listenizi Pro planında içe aktarabilir, ekip ile çalışıyorsanız Business planında personel hesapları açabilirsiniz.",
+        "Kiracıya gidecek hatırlatma mesajları uygulamada hazır metin olarak oluşturulur ve WhatsApp üzerinden sizin göndermeniz için hazırlanır; mesajlar otomatik gönderilmez. Hangi yöntemi seçerseniz seçin, temel düzen aynıdır: güncel bir daire listesi, olduğu gün kaydedilen taşınmalar ve düzenli bir aylık kontrol."
+      ]
+    },
+    {
+      "h2": "Ay sonu kontrol listesi",
+      "paragraphs": [
+        "Her ayın sonunda birkaç dakika ayırıp aşağıdaki soruları gözden geçirmek, kayıtlarınızı güncel tutmanın en kolay yoludur:"
+      ],
+      "list": [
+        "Bu ay taşınan ya da çıkan herkes kayda geçti mi?",
+        "Boş daire listesi güncel mi, uzun süredir boş kalan daire var mı?",
+        "Tahsilatı sizde olan dairelerin bu ayki ödemeleri tamamlandı mı?",
+        "Kısmi ödeme ya da birikmiş borcu olan kiracı var mı?",
+        "Süresi dolmak üzere olan sözleşmeler için ev sahiplerine haber verildi mi?"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Site yöneticisi kira takibi yapmak zorunda mı?",
+      "a": "Bu, ev sahipleriyle yaptığınız anlaşmaya bağlıdır. Bazı ev sahipleri kira tahsilatını yönetime bırakır, bazıları kendisi takip eder. Tahsilatı size bırakılan daireleri diğerlerinden ayrı işaretlemeniz karışıklığı önler."
+    },
+    {
+      "q": "Doluluk listesini ne sıklıkla güncellemeliyim?",
+      "a": "En doğrusu her taşınmayı olduğu gün kaydetmektir. Ayrıca ay sonunda kısa bir kontrol yaparak listenin gerçek durumla örtüştüğünden emin olabilirsiniz."
+    },
+    {
+      "q": "Her daire için hangi bilgileri tutmalıyım?",
+      "a": "Blok ve daire numarası, ev sahibinin bilgileri, dairenin durumu (ev sahibi oturuyor, kirada ya da boş), kiradaysa kiracı bilgileri ve kira tahsilatının kimde olduğu temel bilgilerdir."
+    },
+    {
+      "q": "Boş daireleri nasıl takip edebilirim?",
+      "a": "Boş daireleri ayrı işaretleyin ve ne zamandan beri boş olduklarını not edin. Blok bazında dolu ve boş daire sayısını görmek, büyük sitelerde planlamayı kolaylaştırır."
+    },
+    {
+      "q": "Aidat ve kira aynı kayıtta tutulabilir mi?",
+      "a": "Tutulabilir ama iki kalemi ayrı göstermek daha sağlıklıdır. Aksi halde kira tam gelmiş gibi görünürken aidat eksik kalabilir. Ayrıntılar için aidat ve kira takibi yazımıza bakabilirsiniz."
+    },
+    {
+      "q": "Kiracı bilgilerini ev sahibinden mi almalıyım?",
+      "a": "Kiracıyı genellikle ev sahibi belirlediği için ilk bilgi ondan gelir. Yeni kiracı taşındığında bilgilerin doğru ve güncel olduğunu kiracıyla da teyit etmek, sonradan oluşabilecek karışıklıkları önler."
+    }
+  ]
+}
