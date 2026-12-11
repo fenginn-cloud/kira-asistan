@@ -21,8 +21,11 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Mülk sahibine aylık kira raporu nasıl hazırlanır (emlak ofisleri için) (mulk-sahibine-aylik-kira-raporu-nasil-hazirlanir)
 - [x] Kira gelirinin vergi beyanı için kayıt tutma: ev sahipleri için genel bilgiler (kira-geliri-vergi-beyani-icin-kayit-tutma)
 - [x] Site yöneticileri için kira ve doluluk takibi (site-yoneticileri-icin-kira-ve-doluluk-takibi)
-- [ ] Yeni kiracıyla başlarken: ilk ay tahsilat, depozito ve sözleşme düzeni
+- [x] Yeni kiracıyla başlarken: ilk ay tahsilat, depozito ve sözleşme düzeni (yeni-kiraciyla-baslarken-ilk-ay-duzeni)
 - [ ] Kira takibinde en sık yapılan 7 hata
 - [ ] Kiracıyla ödeme planı yapmak: birikmiş kira borcu nasıl taksitlendirilir ve takip edilir
 - [ ] Kira sözleşmesi yenilenirken ev sahibinin kontrol etmesi gerekenler
 - [ ] Kiracı değişiminde cari hesap ve borç kapanışı nasıl yapılır
+- [ ] Kira tahsilatında yıl sonu kontrolü: bakiyeler, açık borçlar ve kayıt düzeni
+- [ ] Kiracıdan gelen arıza ve tamir taleplerini kayıt altına almak
+- [ ] Kira takibini Excel'den bir uygulamaya taşımak: adım adım geçiş
