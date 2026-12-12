@@ -22,7 +22,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kira gelirinin vergi beyanı için kayıt tutma: ev sahipleri için genel bilgiler (kira-geliri-vergi-beyani-icin-kayit-tutma)
 - [x] Site yöneticileri için kira ve doluluk takibi (site-yoneticileri-icin-kira-ve-doluluk-takibi)
 - [x] Yeni kiracıyla başlarken: ilk ay tahsilat, depozito ve sözleşme düzeni (yeni-kiraciyla-baslarken-ilk-ay-duzeni)
-- [ ] Kira takibinde en sık yapılan 7 hata
+- [x] Kira takibinde en sık yapılan 7 hata (kira-takibinde-en-sik-yapilan-hatalar)
 - [ ] Kiracıyla ödeme planı yapmak: birikmiş kira borcu nasıl taksitlendirilir ve takip edilir
 - [ ] Kira sözleşmesi yenilenirken ev sahibinin kontrol etmesi gerekenler
 - [ ] Kiracı değişiminde cari hesap ve borç kapanışı nasıl yapılır
