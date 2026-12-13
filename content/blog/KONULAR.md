@@ -23,7 +23,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Site yöneticileri için kira ve doluluk takibi (site-yoneticileri-icin-kira-ve-doluluk-takibi)
 - [x] Yeni kiracıyla başlarken: ilk ay tahsilat, depozito ve sözleşme düzeni (yeni-kiraciyla-baslarken-ilk-ay-duzeni)
 - [x] Kira takibinde en sık yapılan 7 hata (kira-takibinde-en-sik-yapilan-hatalar)
-- [ ] Kiracıyla ödeme planı yapmak: birikmiş kira borcu nasıl taksitlendirilir ve takip edilir
+- [x] Kiracıyla ödeme planı yapmak: birikmiş kira borcu nasıl taksitlendirilir ve takip edilir (kira-borcu-odeme-plani-nasil-yapilir)
 - [ ] Kira sözleşmesi yenilenirken ev sahibinin kontrol etmesi gerekenler
 - [ ] Kiracı değişiminde cari hesap ve borç kapanışı nasıl yapılır
 - [ ] Kira tahsilatında yıl sonu kontrolü: bakiyeler, açık borçlar ve kayıt düzeni
