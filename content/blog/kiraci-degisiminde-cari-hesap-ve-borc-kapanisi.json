@@ -1,0 +1,117 @@
+{
+  "slug": "kiraci-degisiminde-cari-hesap-ve-borc-kapanisi",
+  "date": "2026-12-14",
+  "title": "Kiracı Değişiminde Cari Hesap ve Borç Kapanışı",
+  "description": "Kiracı değişiminde cari hesap nasıl kapatılır? Son ay kirası, açık borç, depozito mahsubu ve yeni kiracının hesabını temiz başlatmak için adım adım rehber.",
+  "h1": "Kiracı Değişiminde Cari Hesap ve Borç Kapanışı Nasıl Yapılır?",
+  "intro": "Kiracı çıktı, anahtarlar teslim alındı, yeni kiracı da kapıda. Bu geçiş sırasında en kolay karışan şey hesaplardır. Eski kiracının son ay kirası, birikmiş küçük borçlar, depozito ve yeni kiracının ilk ödemesi aynı haftaya denk gelir. Bu rehberde **kiracı değişiminde cari hesabın nasıl kapatılacağını** ve yeni kiracının hesabının nasıl temiz başlatılacağını adım adım anlatıyoruz. Daire teslimi ve tutanak tarafını [kiracı çıkışı kontrol listesi](/blog/kiraci-cikisi-kontrol-listesi) yazımızda ele aldık; burada yalnızca hesap tarafına odaklanıyoruz.",
+  "sections": [
+    {
+      "h2": "Cari hesap kapanışı neden ayrı bir iş?",
+      "paragraphs": [
+        "Cari hesap, bir kiracıdan beklenen tutarlar ile ondan alınan ödemelerin yan yana tutulduğu kayıttır. Kiracı otururken bu hesap her ay kendiliğinden ilerler. Kiracı çıktığında ise hesabın bir noktada sıfırlanması, yani kapanması gerekir.",
+        "Kapanış yapılmazsa iki sorun çıkar. Birincisi, eski kiracının küçük bir borcu ya da fazla ödemesi aylarca kayıtlarda asılı kalır. İkincisi, yeni kiracının ödemeleri yanlışlıkla eski kiracının hesabına işlenir ve kimin ne kadar ödediği belirsizleşir.",
+        "Kapanışın amacı basittir: eski kiracıyla hesabı tek bir rakamda netleştirmek, bu rakamı iki tarafın da gördüğü bir şekilde kayda geçirmek ve yeni kiracıyı sıfırdan başlatmak."
+      ]
+    },
+    {
+      "h2": "Adım 1: Son kira döneminin tutarını netleştirin",
+      "paragraphs": [
+        "İlk iş, eski kiracının hangi tarihe kadar kira ödeyeceğini belirlemektir. Bu tarih çoğu zaman çıkış bildiriminde ya da sözleşmede yazar. Kiracı ay ortasında çıkıyorsa son ayın nasıl hesaplanacağını önceden konuşmanız gerekir; tam ay mı, kalınan gün kadar mı ödeneceği tarafların anlaşmasına ve sözleşmeye bağlıdır.",
+        "Anlaştığınız tutarı yazılı hale getirin. Kısa bir mesaj bile yeterlidir: hangi ay, hangi tutar, hangi tarihe kadar ödenecek. Bu, kapanış sırasında \"son ayı ödemiştim\" ya da \"yarım ay konuşmuştuk\" gibi tartışmaları önler."
+      ]
+    },
+    {
+      "h2": "Adım 2: Açık kalemlerin listesini çıkarın",
+      "paragraphs": [
+        "Çıkıştan önce cari hesabı baştan sona gözden geçirin. Uzun süredir oturan bir kiracıda, unutulmuş küçük farklar sık görülür. Özellikle kira artışından sonraki aylarda eski tutarın gönderilmesi ya da yarım kalan bir kısmi ödeme, hesabın kapanmamasının en yaygın nedenidir. Kısmi ödemelerin nasıl izleneceğini [kısmi kira ödemesi](/blog/kismi-kira-odemesi-kalan-borc-takibi) yazımızda anlattık.",
+        "Bu kontrolü kiracı çıkmadan, birkaç hafta önceden yapmak işinizi kolaylaştırır. Kiracı hâlâ dairedeyken bir farkı konuşmak, anahtarları teslim ettikten sonra konuşmaktan çok daha kolaydır.",
+        "Kontrol ederken şu kalemlere bakın:"
+      ],
+      "list": [
+        "Ödenmemiş ya da eksik ödenmiş kira ayları",
+        "Artış sonrası eski tutarla yapılmış ödemelerden kalan farklar",
+        "Kiracıdan alınması kararlaştırılmış aidat veya ortak gider payı",
+        "Varsa daha önce anlaşılmış bir ödeme planının kalan taksitleri",
+        "Kiracının fazla ödediği ya da peşin ödediği tutarlar"
+      ]
+    },
+    {
+      "h2": "Adım 3: Depozitoyu hesaba nasıl yansıtacağınıza karar verin",
+      "paragraphs": [
+        "Depozito, kiracının borcu değil, size emanet bıraktığı bir tutardır. Bu yüzden cari hesapta kira tahsilatıyla karıştırılmamalıdır. Kapanış sırasında depozitonun ne kadarının iade edileceği, ne kadarının bir alacağa karşılık tutulacağı ayrıca belirlenir.",
+        "Kiracının son ayı depozitodan düşmesini istemesi sık rastlanan bir taleptir. Bunu kabul edip etmemek sizin ve sözleşmenin konusudur; kabul ederseniz bunu yazılı olarak kayda geçirin ve hesapta \"depozitodan mahsup\" diye ayrı gösterin. Böylece hem kira hem depozito kaydı doğru kalır.",
+        "Dairede hasar tespit edildiyse kesinti konusu ayrı bir değerlendirme gerektirir. Hangi durumlarda kesinti gündeme gelebileceğini [depozito iadesi](/blog/depozito-iadesi-nasil-yapilir) yazımızda anlattık. İade ya da kesinti tutarını [depozito tutanağı](/sablonlar/depozito-teslim-iade-tutanagi) ile belgelemek, ileride çıkabilecek soruların cevabını hazır tutar. Kesinti konusunda anlaşmazlık varsa bir avukata danışın."
+      ]
+    },
+    {
+      "h2": "Adım 4: Kapanış bakiyesini hesaplayın ve kiracıyla paylaşın",
+      "paragraphs": [
+        "Açık kalemler ve depozito netleştikten sonra tek bir kapanış bakiyesi çıkarın. Hesap şu sırayla yapılabilir:",
+        "Özeti gönderirken her kalemin hangi aya ait olduğunu da yazın. \"Toplam şu kadar borcunuz var\" demek yerine kalemleri tek tek göstermek, kiracının kendi kayıtlarıyla karşılaştırmasını kolaylaştırır. Kiracı bir kaleme itiraz ederse yalnızca o kalemi konuşursunuz; tüm hesabı baştan tartışmak zorunda kalmazsınız."
+      ],
+      "list": [
+        "Kiracıdan beklenen toplam tutarı yazın (açık kira, farklar, anlaşılan diğer kalemler).",
+        "Kiracının yaptığı ama henüz işlenmemiş ödemeleri düşün.",
+        "Depozitodan mahsup edilecek tutar varsa ayrı satırda gösterin.",
+        "Sonuç pozitifse kiracının ödemesi gereken tutar, negatifse ona iade edilecek tutar çıkar.",
+        "Bu özeti kalem kalem kiracıya gönderin ve yazılı teyidini alın."
+      ]
+    },
+    {
+      "h2": "Adım 5: Hesabı kapatın, geçmişi silmeyin",
+      "paragraphs": [
+        "Kapanış ödemesi ya da iadesi yapıldığında hesabı \"kapandı\" olarak işaretleyin. Ancak eski kiracının kayıtlarını silmeyin. Tahsilat geçmişi, depozito kaydı ve kapanış özeti, ileride bir soru geldiğinde ya da yıl sonunda kira gelirinizi toparlarken işinize yarar. Kayıtların vergi beyanı açısından neden önemli olduğunu [kira geliri kayıt tutma](/blog/kira-geliri-vergi-beyani-icin-kayit-tutma) yazımızda bulabilirsiniz.",
+        "Kapanıştan sonra kiracıdan hâlâ alacağınız varsa bunu açıkça not edin. Tutarı, vadesini ve kiracının yeni iletişim bilgisini kaydedin. Kiracı ödemiyorsa hangi yolların açık olduğu somut duruma göre değişir; bu konuda bir avukata danışmanız en doğrusudur."
+      ]
+    },
+    {
+      "h2": "Adım 6: Yeni kiracının hesabını sıfırdan başlatın",
+      "paragraphs": [
+        "Yeni kiracıyı eski kiracının hesabının devamı gibi açmayın. Yeni kiracı için ayrı bir kayıt oluşturun: sözleşme başlangıç tarihi, aylık kira, ödeme günü ve alınan depozito bu kaydın ilk satırları olsun. İlk ay düzenini nasıl kuracağınızı [yeni kiracıyla başlarken](/blog/yeni-kiraciyla-baslarken-ilk-ay-duzeni) yazımızda anlattık.",
+        "İki kiracının aynı haftaya denk gelen ödemelerini karıştırmamak için her ödemeyi, gönderenin adına bakarak doğru kişiye işleyin. Havale açıklamasında ad ve daire bilgisinin yazılmasını rica etmek bu işi kolaylaştırır.",
+        "Kira Asistan'da kiracı çıkışını ve depozito kaydını eski kiracının kaydı üzerinden yapabilir, yeni kiracıyı aynı daireye ayrı bir kayıt olarak ekleyebilirsiniz. Böylece her iki kiracının cari hesabı ve tahsilat geçmişi birbirine karışmadan ayrı ayrı görünür."
+      ]
+    },
+    {
+      "h2": "Sık yapılan hatalar",
+      "paragraphs": [
+        "Kiracı değişiminde hesapla ilgili sorunların çoğu birkaç tekrarlanan hatadan doğar. Kapanıştan önce aşağıdaki listeyi bir kez gözden geçirmeniz yeterlidir:"
+      ],
+      "list": [
+        "Depozitoyu kira tahsilatı gibi işlemek ve son ayı \"ödendi\" görünür hale getirmek",
+        "Kapanış bakiyesini sözlü konuşup yazılı teyit almamak",
+        "Eski kiracının küçük borcunu \"sonra bakarız\" diyerek kayıtsız bırakmak",
+        "Yeni kiracının ilk ödemesini eski kiracının hesabına işlemek",
+        "Kapanıştan sonra eski kayıtları silmek"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kiracı çıkarken cari hesap ne zaman kapatılmalı?",
+      "a": "Daire teslim alındıktan, son kira dönemi ve depozito durumu netleştikten sonra kapatılması en sağlıklısıdır. Teslimden önce kapatırsanız sonradan ortaya çıkan bir kalem hesabı yeniden açmanızı gerektirebilir."
+    },
+    {
+      "q": "Kiracı son ayın kirasını depozitodan düşebilir mi?",
+      "a": "Bu, tarafların anlaşmasına ve sözleşmeye bağlıdır. Kabul ederseniz bunu yazılı olarak kayda geçirin ve hesapta depozitodan mahsup diye ayrı gösterin. Anlaşmazlık varsa bir avukata danışın."
+    },
+    {
+      "q": "Eski kiracının küçük bir borcu kaldıysa ne yapmalıyım?",
+      "a": "Tutarı, vadesini ve kiracının iletişim bilgilerini kayda geçirin ve hesabı açık alacak olarak işaretleyin. Ödeme gelmezse hangi yolların açık olduğunu bir avukata danışın."
+    },
+    {
+      "q": "Kiracı fazla ödeme yaptıysa ne olur?",
+      "a": "Kapanış bakiyesi kiracı lehine çıkıyorsa bu tutar iade edilecek tutardır. İadeyi yaptığınızda tarih ve tutarı kayda geçirin, kiracıdan teyit alın."
+    },
+    {
+      "q": "Yeni kiracıyı eski kiracının kaydına ekleyebilir miyim?",
+      "a": "Önerilmez. Her kiracı için ayrı bir kayıt açmak, tahsilat geçmişinin, depozitonun ve borçların karışmasını önler. Daire aynı kalır, kiracı kaydı değişir."
+    },
+    {
+      "q": "Eski kiracının kayıtlarını ne kadar saklamalıyım?",
+      "a": "Kesin bir süre için kendi durumunuza göre bir mali müşavire ya da avukata danışın. Pratikte kayıtları silmemek ve arşivde tutmak, ileride gelebilecek sorular için en güvenli yoldur."
+    }
+  ],
+  "legal": true
+}
