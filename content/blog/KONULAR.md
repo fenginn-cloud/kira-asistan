@@ -24,8 +24,11 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Yeni kiracıyla başlarken: ilk ay tahsilat, depozito ve sözleşme düzeni (yeni-kiraciyla-baslarken-ilk-ay-duzeni)
 - [x] Kira takibinde en sık yapılan 7 hata (kira-takibinde-en-sik-yapilan-hatalar)
 - [x] Kiracıyla ödeme planı yapmak: birikmiş kira borcu nasıl taksitlendirilir ve takip edilir (kira-borcu-odeme-plani-nasil-yapilir)
-- [ ] Kira sözleşmesi yenilenirken ev sahibinin kontrol etmesi gerekenler
-- [ ] Kiracı değişiminde cari hesap ve borç kapanışı nasıl yapılır
+- [x] Kira sözleşmesi yenilenirken ev sahibinin kontrol etmesi gerekenler (kira-sozlesmesi-suresi-dolunca-ne-olur)
+- [x] Kiracı değişiminde cari hesap ve borç kapanışı nasıl yapılır (kiraci-degisiminde-cari-hesap-ve-borc-kapanisi)
 - [ ] Kira tahsilatında yıl sonu kontrolü: bakiyeler, açık borçlar ve kayıt düzeni
 - [ ] Kiracıdan gelen arıza ve tamir taleplerini kayıt altına almak
 - [ ] Kira takibini Excel'den bir uygulamaya taşımak: adım adım geçiş
+- [ ] Kiracıya yazılı bildirim nasıl yapılır: kira artışı, ödeme günü ve diğer değişiklikler
+- [ ] Kira tahsilatında ödeme gününe göre düzen: ay başı, ay ortası ve farklı ödeme günleri
+- [ ] Emlak ofislerinde portföy büyürken kira takibini düzenli tutmak
