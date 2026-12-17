@@ -28,7 +28,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kiracı değişiminde cari hesap ve borç kapanışı nasıl yapılır (kiraci-degisiminde-cari-hesap-ve-borc-kapanisi)
 - [x] Kira tahsilatında yıl sonu kontrolü: bakiyeler, açık borçlar ve kayıt düzeni (kira-tahsilatinda-yil-sonu-kontrolu)
 - [x] Kiracıdan gelen arıza ve tamir taleplerini kayıt altına almak (kiraci-ariza-ve-tamir-taleplerini-kayit-altina-almak)
-- [ ] Kira takibini Excel'den bir uygulamaya taşımak: adım adım geçiş
+- [x] Kira takibini Excel'den bir uygulamaya taşımak: adım adım geçiş (kira-takibini-excelden-uygulamaya-tasimak)
 - [ ] Kiracıya yazılı bildirim nasıl yapılır: kira artışı, ödeme günü ve diğer değişiklikler
 - [ ] Kira tahsilatında ödeme gününe göre düzen: ay başı, ay ortası ve farklı ödeme günleri
 - [ ] Emlak ofislerinde portföy büyürken kira takibini düzenli tutmak
