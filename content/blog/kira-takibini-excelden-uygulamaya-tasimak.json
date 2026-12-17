@@ -1,0 +1,116 @@
+{
+  "slug": "kira-takibini-excelden-uygulamaya-tasimak",
+  "date": "2026-12-17",
+  "title": "Kira Takibini Excel'den Uygulamaya Taşımak: Adım Adım",
+  "description": "Kira takibini Excel'den bir uygulamaya taşımak için adım adım geçiş planı: dosyayı temizleme, aktarım, kontrol ve ilk ayı iki sistemle doğrulama.",
+  "h1": "Kira Takibini Excel'den Bir Uygulamaya Taşımak: Adım Adım Geçiş",
+  "intro": "Yıllardır kira takibini Excel'de yapıyorsanız, o dosya artık sizin için bir alışkanlık ve bir arşivdir. Uygulamaya geçmek istediğinizde en büyük çekince genellikle aynıdır: \"Bu kadar bilgiyi baştan girmem gerekir mi, bir şey kaybolur mu?\" Doğru sırayla ilerlediğinizde geçiş birkaç oturumda tamamlanabilir ve geçmiş kayıtlarınız da güvende kalır. Bu rehberde Excel'den bir kira takip uygulamasına **adım adım geçişi**, hazırlıktan ilk ayın kontrolüne kadar anlatıyoruz. Excel mi uygulama mı kararını henüz vermediyseniz önce [kira takibi nasıl yapılır](/blog/kira-takibi-nasil-yapilir) yazımıza göz atabilirsiniz.",
+  "sections": [
+    {
+      "h2": "Geçişe başlamadan önce: Excel dosyanızı tanıyın",
+      "paragraphs": [
+        "Aktarım yapmadan önce dosyanıza bir dışarıdan bakan gözüyle bakın. Çoğu kira dosyası yıllar içinde büyür: yeni sayfalar eklenir, sütunların sırası değişir, bazı satırlar renklerle işaretlenir. Bu karmaşa uygulamaya da taşınırsa yeni sistemde de aynı sorunları yaşarsınız.",
+        "İlk iş olarak dosyanın bir **yedeğini** alın ve orijinali hiç değiştirmeyin. Temizlik ve düzenlemeyi kopya üzerinde yapın. Böylece bir şey ters giderse her zaman geri dönebileceğiniz bir kaynak olur.",
+        "Ardından dosyada hangi bilgilerin gerçekten bulunduğunu not edin. Aşağıdaki sorular size yol gösterir:"
+      ],
+      "list": [
+        "Her kiracı ve daire için ayrı bir satır var mı, yoksa bazı bilgiler not hücrelerine mi sıkışmış?",
+        "Mülk, blok ve daire numarası ayrı sütunlarda mı, tek hücrede mi yazılmış?",
+        "Kira tutarları güncel mi, yoksa son artış bazı satırlara işlenmemiş mi?",
+        "Sözleşme başlangıç ve bitiş tarihleri her satırda dolu mu?",
+        "Depozito tutarları kayıtlı mı, kira gelirinden ayrı mı tutulmuş?",
+        "Aylık ödemeler nasıl işaretlenmiş: tutar yazılarak mı, renkle mi, \"ödendi\" notuyla mı?"
+      ]
+    },
+    {
+      "h2": "Adım adım geçiş planı",
+      "paragraphs": [
+        "**1. Boş ve eski satırları ayırın.** Artık sizinle çalışmayan kiracıların, satılmış mülklerin ve boş dairelerin satırlarını ayrı bir sayfaya taşıyın. Uygulamaya önce yalnızca **aktif sözleşmeleri** aktarmak, kontrolü kolaylaştırır.",
+        "**2. Her satırı tek bir sözleşme haline getirin.** Bir satırda bir kiracı, bir daire ve bir kira tutarı olsun. Aynı dairede yıl içinde kiracı değiştiyse, güncel kiracıyı aktif satırda bırakın; eski kiracının bilgisini arşiv sayfasında tutun.",
+        "**3. Tarih ve tutar biçimlerini düzeltin.** Tarihlerin gerçekten tarih olarak girildiğinden, tutarların sayı olarak durduğundan emin olun. \"15 bin\", \"15.000 TL + aidat\" gibi serbest metinler aktarımda sorun çıkarabilir; aidatı ayrı tutuyorsanız onu ayrı sütuna alın.",
+        "**4. Telefon numaralarını tamamlayın.** Kiracıya hatırlatma göndermek için en çok ihtiyaç duyacağınız bilgi telefondur. Eksik ya da eski numaraları bu aşamada güncelleyin.",
+        "**5. Güncel kira tutarlarını teyit edin.** Son artışın her satıra işlendiğini kontrol edin. Emin olmadığınız bir tutar varsa sözleşmeye ya da son banka hareketine bakın. Artış tutarını yeniden hesaplamanız gerekirse [Kira Artış Hesaplama](/kira-artis-hesaplama) aracını kullanabilirsiniz.",
+        "**6. Aktarımı yapın.** Az sayıda daireniz varsa bilgileri uygulamaya elle girmek de pratik olabilir. Daire sayısı fazlaysa toplu aktarım zaman kazandırır. Örneğin Kira Asistan'da Excel'den aktarma Pro planda bulunur: dosyayı yüklediğinizde yeni eklenecek, değişecek ve incelenmesi gereken satırları uygulamadan önce görürsünüz; mevcut kayıtlar silinmez.",
+        "**7. İncelenmesi gereken satırları tek tek çözün.** Kiracı adı eksik, tarihi okunamayan ya da hangi daireye ait olduğu belirsiz satırlar olabilir. Bunları Excel'de düzeltip yeniden yükleyebilir ya da uygulamada elle tamamlayabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Aktarımdan sonra mutlaka kontrol edin",
+      "paragraphs": [
+        "Aktarım bitti diye işin bittiğini düşünmeyin. İlk kontrol, ileride çıkacak tutarsızlıkların çoğunu baştan yakalar. Bu kontrolü sakin bir zamanda, Excel dosyanız ve uygulama yan yana açıkken yapın.",
+        "Şu noktaları tek tek gözden geçirin:"
+      ],
+      "list": [
+        "Uygulamadaki aktif sözleşme sayısı, Excel'deki aktif satır sayısıyla aynı mı?",
+        "Toplam aylık kira tutarı iki tarafta da aynı çıkıyor mu?",
+        "Rastgele seçtiğiniz birkaç kiracının kira tutarı, ödeme günü ve sözleşme tarihleri doğru mu?",
+        "Depozito tutarları kira gelirine karışmadan ayrı kaydedilmiş mi?",
+        "Borcu olan kiracıların açık bakiyesi uygulamada doğru görünüyor mu?",
+        "Bina ve daire eşleşmeleri doğru mu; aynı daireye iki kiracı düşmemiş mi?"
+      ]
+    },
+    {
+      "h2": "İlk ay: iki sistemi kısa süre birlikte tutun",
+      "paragraphs": [
+        "Geçişin en güvenli yolu, ilk ayı kısa bir deneme dönemi olarak görmektir. Bu ay boyunca gelen ödemeleri hem uygulamaya hem de Excel'e işleyebilirsiniz. Ay sonunda iki taraftaki tahsilat toplamları tutuyorsa yeni sisteme güvenmeye başlayabilirsiniz.",
+        "Bu dönemi uzatmamaya dikkat edin. İki kayıt yeri uzun süre birlikte tutulursa hangisinin doğru olduğu yeniden karışır; geçişin asıl amacı tek bir doğru kaynağa sahip olmaktı. Genellikle bir tahsilat dönemi, alışmak ve farkları görmek için yeterlidir.",
+        "Deneme dönemi bittiğinde Excel dosyasını silmeyin; **arşiv** olarak saklayın ve adını buna göre değiştirin. Geçmiş yıllara ait bir ödemeyi ya da eski bir kiracının bilgisini aramanız gerektiğinde bu dosya işinize yarar."
+      ]
+    },
+    {
+      "h2": "Geçmiş ödemeleri ne kadar geriye taşımalı?",
+      "paragraphs": [
+        "Herkesin aklındaki sorulardan biri, yıllara yayılan ödeme geçmişinin de uygulamaya taşınıp taşınmayacağıdır. Pratik bir yaklaşım, ayrıntılı geçmişi arşiv dosyasında bırakmak ve uygulamaya en çok **güncel bakiyeleri** taşımaktır.",
+        "Önemli olan, her kiracının bugün itibarıyla ne kadar borcu olduğu ve hangi aylarının açık kaldığıdır. Kısmi ödeme yapmış ya da birikmiş borcu olan kiracılar için kalan tutarı doğru girmek, eski yılların tek tek ödemelerini girmekten daha değerlidir. Kısmi ödemelerin nasıl izleneceğini [kısmi kira ödemesi ve kalan borç takibi](/blog/kismi-kira-odemesi-kalan-borc-takibi) yazımızda ayrıntılı anlattık.",
+        "Yıl ortasında geçiş yapıyorsanız, yılın başından itibaren olan ödemeleri de aktarmak yıl sonu toparlamasını kolaylaştırabilir. Böylece tüm yılın tahsilatını tek yerden görebilirsiniz."
+      ]
+    },
+    {
+      "h2": "Geçişte sık yapılan hatalar",
+      "paragraphs": [
+        "Aşağıdaki hatalar, geçişi uzatan ve yeni sisteme güveni azaltan en yaygın sebeplerdir. Bunlardan kaçınmak için acele etmeyin ve her adımın kontrolünü yapın."
+      ],
+      "list": [
+        "Orijinal Excel dosyasının yedeğini almadan düzenlemeye başlamak",
+        "Eski ve boş daire satırlarını aktif sözleşmelerle birlikte aktarmak",
+        "Son kira artışını işlemeden eski tutarları taşımak",
+        "Depozitoyu kira ödemesi gibi kaydetmek",
+        "Aktarımdan sonra toplamları karşılaştırmadan Excel'i bırakmak",
+        "İki sistemi aylarca paralel tutup hangisinin doğru olduğunu karıştırmak"
+      ]
+    },
+    {
+      "h2": "Ekiple çalışıyorsanız",
+      "paragraphs": [
+        "Emlak ofislerinde ve site yönetimlerinde Excel dosyası genellikle birden fazla kişinin elinden geçer. Geçiş sırasında kimin hangi kaydı güncelleyeceğini baştan belirleyin; aksi halde aynı ödeme iki kez işlenebilir ya da hiç işlenmeyebilir.",
+        "Geçiş tamamlandıktan sonra Excel dosyasını salt okunur bir arşive dönüştürmek, ekipten birinin alışkanlıkla eski dosyaya kayıt girmesini önler. Ekip içi iş bölümü için [emlak ofisi kira tahsilat takibi](/blog/emlak-ofisi-kira-tahsilat-takibi) yazımız da fikir verebilir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Excel'den uygulamaya geçiş ne kadar sürer?",
+      "a": "Bu, daire sayısına ve Excel dosyanızın ne kadar düzenli olduğuna bağlıdır. Dosya temizse aktarım ve kontrol birkaç oturumda bitebilir; asıl zaman alan kısım genellikle eksik bilgileri tamamlamaktır."
+    },
+    {
+      "q": "Excel dosyamı uygulamaya aktardıktan sonra silmeli miyim?",
+      "a": "Hayır. Geçiş tamamlandıktan sonra dosyayı arşiv olarak saklamanızı öneririz. Geçmiş yıllara ait bir ödemeyi ya da eski bir kiracının bilgisini ararken işinize yarar."
+    },
+    {
+      "q": "Tüm ödeme geçmişini uygulamaya girmem gerekir mi?",
+      "a": "Gerekmez. Çoğu durumda her kiracının güncel bakiyesini ve açık aylarını doğru girmek yeterlidir. Ayrıntılı eski geçmişi arşiv Excel dosyasında tutabilirsiniz."
+    },
+    {
+      "q": "Kira Asistan'a Excel dosyamı aktarabilir miyim?",
+      "a": "Evet, Excel'den aktarma Pro planda bulunur. Dosyayı yüklediğinizde yeni, değişen ve incelenmesi gereken satırları görürsünüz; güncellemeyi siz onayladıktan sonra uygulanır ve mevcut kayıtlar silinmez."
+    },
+    {
+      "q": "Aktarımdan sonra neyi kontrol etmeliyim?",
+      "a": "Aktif sözleşme sayısını, toplam aylık kira tutarını, birkaç kiracının tarih ve tutar bilgilerini, depozitoları ve açık bakiyeleri Excel ile karşılaştırın."
+    },
+    {
+      "q": "Excel ve uygulamayı ne kadar süre birlikte kullanmalıyım?",
+      "a": "Kısa bir süre, genellikle bir tahsilat dönemi yeterlidir. Ay sonunda iki taraftaki toplamlar tutuyorsa tek kayıt yeri olarak uygulamayı kullanmaya geçebilirsiniz."
+    }
+  ]
+}
