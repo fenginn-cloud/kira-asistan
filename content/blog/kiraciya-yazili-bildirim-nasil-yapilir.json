@@ -1,0 +1,120 @@
+{
+  "slug": "kiraciya-yazili-bildirim-nasil-yapilir",
+  "date": "2026-12-18",
+  "title": "Kiracıya Yazılı Bildirim Nasıl Yapılır? Pratik Rehber",
+  "description": "Kiracıya yazılı bildirim nasıl yapılır? Kira artışı, ödeme günü ve hesap değişikliği gibi konularda net metin, uygun gönderim yolu ve kayıt düzeni.",
+  "h1": "Kiracıya Yazılı Bildirim Nasıl Yapılır?",
+  "intro": "Kira artışı, yeni banka hesabı, ödeme gününde değişiklik ya da daireye yapılacak bir bakım... Ev sahibi olarak kiracınıza zaman zaman bir şey bildirmeniz gerekir. Telefonda söylenen bilgi kolayca unutulur ya da farklı hatırlanır; yazılı bildirim ise iki tarafın da aynı bilgiye sahip olmasını sağlar. Bu rehberde **kiracıya yazılı bildirimi** nasıl hazırlayacağınızı, hangi yolla göndereceğinizi ve nasıl kayıt altında tutacağınızı anlatıyoruz. Yazı genel bilgi niteliğindedir; hukuki sonuç doğurabilecek bildirimlerde (sözleşmenin sona erdirilmesi, tahliye, ödeme ihtarı gibi) göndermeden önce bir avukata danışın.",
+  "sections": [
+    {
+      "h2": "Hangi durumlarda yazılı bildirim yapılmalı?",
+      "paragraphs": [
+        "Kiracıyla iyi bir ilişkiniz olsa bile, kirayı, ödemeyi ya da sözleşme şartlarını etkileyen her konuyu yazıya dökmek iyi bir alışkanlıktır. Böylece aylar sonra \"Bana öyle söylenmemişti\" gibi bir anlaşmazlık çıktığında elinizde tarihli bir kayıt olur.",
+        "Yazılı bildirim gerektiren tipik durumlar şunlardır:"
+      ],
+      "list": [
+        "Sözleşme yenilenirken uygulanacak kira artışı ve yeni kira tutarı",
+        "Kiranın yatırılacağı banka hesabının ya da alıcı adının değişmesi",
+        "Ödeme gününde iki tarafın anlaştığı bir değişiklik",
+        "Daireye bakım, tamir ya da kontrol için girilmesi gereken tarih",
+        "Aidat, depozito veya ek ödemelerle ilgili bir düzenleme",
+        "Sözleşme süresinin sonuna yaklaşılması ve tarafların niyeti"
+      ]
+    },
+    {
+      "h2": "Bildirim metni nasıl yazılır?",
+      "paragraphs": [
+        "İyi bir bildirim kısa, net ve tek konuludur. Birden fazla konuyu aynı metne sıkıştırmak, kiracının önemli bir ayrıntıyı gözden kaçırmasına yol açabilir. Her değişiklik için ayrı bir mesaj ya da yazı hazırlamak hem okumayı hem de sonradan aramayı kolaylaştırır.",
+        "Metinde en az şu bilgilerin bulunması işinizi kolaylaştırır:"
+      ],
+      "list": [
+        "Kiracının adı ve dairenin açık adresi (birden fazla daireniz varsa özellikle önemli)",
+        "Bildirimin tarihi",
+        "Değişikliğin ne olduğu, sade bir cümleyle",
+        "Değişikliğin hangi tarihten itibaren geçerli olacağı",
+        "Tutar varsa eski ve yeni tutar, hesap değişiyorsa yeni hesap bilgileri",
+        "Sorusu olursa size nasıl ulaşabileceği",
+        "Adınız ve imzanız (kâğıt bildirimde)"
+      ]
+    },
+    {
+      "h2": "Örnek: kira artışı bildirimi",
+      "paragraphs": [
+        "Kira artışı, en sık yapılan bildirimlerden biridir. Yeni tutarı yazmadan önce hesabı doğru yaptığınızdan emin olun; yasal üst sınır ve güncel oran için [kira artış hesaplama](/kira-artis-hesaplama) sayfasını kullanabilirsiniz. Hesabın mantığını [kira artışı nasıl hesaplanır](/blog/kira-artisi-nasil-hesaplanir) yazımızda örneklerle anlattık.",
+        "Örnek metin: \"Sayın [Kiracı Adı], [adres] adresindeki dairenin kira sözleşmesi [tarih] tarihinde yenilenmektedir. Yenilenen dönem için aylık kira bedeli [eski tutar] TL'den [yeni tutar] TL'ye güncellenecektir. Yeni tutar [ay] ayı kirasından itibaren geçerlidir. Ödeme hesabında değişiklik yoktur. Sorunuz olursa bana [telefon] numarasından ulaşabilirsiniz. Saygılarımla, [Adınız]\"",
+        "Artış oranı konusunda kiracıyla görüş ayrılığı varsa ya da sözleşmenizde özel bir artış hükmü bulunuyorsa, bildirimi göndermeden önce bir avukattan görüş almanız yerinde olur."
+      ]
+    },
+    {
+      "h2": "Örnek: ödeme günü ve hesap değişikliği",
+      "paragraphs": [
+        "Ödeme günü değişikliği genellikle iki tarafın anlaşmasıyla olur; örneğin kiracının maaş günü değiştiğinde. Bu durumda yazılı bildirim, aslında sözlü olarak varılan anlaşmanın kaydıdır. Kiracıdan \"okudum, onaylıyorum\" gibi kısa bir yanıt istemek, anlaşmanın karşılıklı olduğunu gösterir.",
+        "Örnek metin: \"Sayın [Kiracı Adı], görüşmemizde anlaştığımız üzere [adres] adresindeki dairenin kira ödeme günü, [ay] ayından itibaren her ayın [gün]. günü olarak değişmiştir. Kira tutarı ve hesap bilgileri aynıdır. Bu mesajı aldığınızı kısaca yanıtlayarak onaylamanızı rica ederim.\"",
+        "Hesap değişikliğinde ise dikkatli olmak gerekir. Kiracınız eski hesaba ödeme yapmaya devam ederse ödeme sizin kontrolünüz dışında bir yere gidebilir. Yeni hesap bilgisini yazılı verin, IBAN'ı ve alıcı adını açıkça yazın ve geçiş ayından sonraki ilk ödemenin doğru hesaba geldiğini kontrol edin. Ödeme kayıtlarının neden önemli olduğunu [havale mi elden mi](/blog/kira-odemesi-havale-mi-elden-mi-kayit-ve-ispat) yazımızda ele aldık."
+      ]
+    },
+    {
+      "h2": "Hangi yolla gönderilmeli?",
+      "paragraphs": [
+        "Gönderim yolu, bildirimin önemine göre seçilir. Gündelik bilgilendirmeler ile hukuki sonuç doğurabilecek bildirimler aynı şekilde ele alınmaz.",
+        "Genel bir yol haritası:",
+        "Hangi yolu seçerseniz seçin, aynı konudaki bildirimleri hep aynı kanaldan yapmaya özen gösterin. Bir değişikliği WhatsApp’tan, bir sonrakini e-postayla, başka birini kâğıtla bildirmek, kiracının neyin güncel olduğunu takip etmesini zorlaştırır. Kiracıyla baştan hangi kanalı kullanacağınızı konuşmak, ileride yaşanabilecek karışıklıkları önler."
+      ],
+      "list": [
+        "**Gündelik bilgilendirme** (bakım tarihi, kısa hatırlatma): WhatsApp, SMS veya e-posta çoğu zaman yeterlidir.",
+        "**Kirayı veya şartları etkileyen değişiklik** (artış, hesap, ödeme günü): yazılı mesaj gönderin ve kiracıdan okundu/onay yanıtı isteyin; mümkünse iki tarafın imzaladığı kısa bir yazı da hazırlayın.",
+        "**Hukuki sonuç doğurabilecek bildirim** (ödeme ihtarı, tahliye, sözleşmenin sona erdirilmesi): genellikle noter kanalıyla yapılır; içerik ve gönderim yolu için bir avukata danışın."
+      ]
+    },
+    {
+      "h2": "Bildirimleri kayıt altında tutmak",
+      "paragraphs": [
+        "Gönderdiğiniz bildirimin bir kopyasını saklamak, bildirimi göndermek kadar önemlidir. Mesaj yazışmaları telefon değişince kaybolabilir; ekran görüntüsü alıp kiracı veya daire adına göre ayrılmış bir klasörde tutmak basit ama etkili bir yöntemdir.",
+        "Bildirimle birlikte kira kayıtlarınızı da güncelleyin. Kira artışı bildirdiyseniz yeni tutarı ve geçerlilik tarihini kayıtlarınıza işleyin; aksi hâlde bir sonraki ay eski tutar üzerinden takip yapıp kiracıdan eksik ya da fazla tahsilat bekleyebilirsiniz. Kira Asistan gibi bir kira takip uygulamasında sözleşme uzatma ve kira artışını kaydettiğinizde, sonraki aylardaki tahsilatlar yeni tutar üzerinden izlenir.",
+        "Kiracıya hızlı bir bilgilendirme göndermek istediğinizde, Kira Asistan'daki hazır WhatsApp mesajlarından yararlanabilirsiniz. Mesajı uygulama hazırlar, siz kontrol edip kendiniz gönderirsiniz; uygulama kiracıya otomatik mesaj göndermez. Hatırlatma metni örnekleri için [kira hatırlatma mesajı örnekleri](/blog/kira-hatirlatma-mesaji-ornekleri) yazımıza göz atabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Sık yapılan hatalar",
+      "paragraphs": [
+        "Yazılı bildirim basit görünse de bazı küçük hatalar sonradan sorun çıkarabilir. Göndermeden önce şu noktaları kontrol edin:",
+        "Bildirimi gönderdikten sonra birkaç gün içinde kiracıdan yanıt gelmediyse, kısa ve nazik bir hatırlatma yapın. Amaç kiracıyı sıkıştırmak değil, bilginin gerçekten ulaştığından emin olmaktır. Sakin ve açık bir iletişim, kiracıyla uzun vadeli ilişkinizi de korur."
+      ],
+      "list": [
+        "Değişikliği yalnızca telefonda söyleyip yazıya dökmemek",
+        "Geçerlilik tarihini yazmamak ya da belirsiz bırakmak (\"önümüzdeki aylarda\" gibi)",
+        "Yeni tutarı yazıp eski tutarı belirtmemek; karşılaştırma yapılamaz",
+        "Kızgın ya da suçlayıcı bir dil kullanmak",
+        "Kiracının bildirimi aldığını teyit etmemek",
+        "Bildirimin kopyasını saklamamak ve kira kayıtlarını güncellememek"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kiracıya WhatsApp üzerinden yapılan bildirim geçerli mi?",
+      "a": "Gündelik bilgilendirmeler için WhatsApp pratik bir yoldur ve yazışma bir kayıt oluşturur. Ancak hukuki sonuç doğurabilecek bildirimlerde (ödeme ihtarı, tahliye, sözleşmenin sona erdirilmesi gibi) hangi yolun uygun olduğu duruma göre değişir; bu tür bildirimler genellikle noter kanalıyla yapılır. Emin değilseniz bir avukata danışın."
+    },
+    {
+      "q": "Kira artışını kiracıya ne zaman bildirmeliyim?",
+      "a": "Yeni tutar uygulanmaya başlamadan önce, kiracının ödemesini planlayabileceği kadar erken bildirmek iyi bir uygulamadır. Sözleşmenizde bu konuda bir hüküm varsa ona göre hareket edin. Doğru tutar için kira artış hesaplama sayfasını kullanabilirsiniz."
+    },
+    {
+      "q": "Kiracı bildirimi aldığını kabul etmezse ne yapmalıyım?",
+      "a": "Gündelik konularda kiracıyı arayıp mesajı gördüğünü sözlü olarak teyit edebilir, ardından bunu yazılı olarak not edebilirsiniz. Konu önemliyse ya da anlaşmazlık ihtimali varsa, ispatı daha güçlü bir gönderim yolu gerekebilir; bunun için bir avukattan görüş alın."
+    },
+    {
+      "q": "Banka hesabım değiştiğinde kiracıya nasıl haber vermeliyim?",
+      "a": "Yeni IBAN'ı ve alıcı adını yazılı olarak bildirin, hangi aydan itibaren geçerli olduğunu belirtin ve kiracıdan onay isteyin. Geçiş ayından sonraki ilk ödemenin doğru hesaba geldiğini mutlaka kontrol edin."
+    },
+    {
+      "q": "Bildirimlerin kopyasını ne kadar süre saklamalıyım?",
+      "a": "Kesin bir süre vermek yerine, en azından kiracılık ilişkisi devam ettiği sürece ve kapanış işlemleri tamamlanana kadar saklamanızı öneririz. Belirli bir belge için yasal saklama süresi merak ediyorsanız bir avukata veya mali müşavire danışın."
+    },
+    {
+      "q": "Birden fazla konuyu tek bildirimde yazabilir miyim?",
+      "a": "Yazabilirsiniz, ancak her konu için ayrı bir bildirim daha anlaşılır olur. Böylece kiracı hiçbir ayrıntıyı gözden kaçırmaz, siz de ileride belirli bir değişikliği ararken doğru mesajı kolayca bulursunuz."
+    }
+  ],
+  "legal": true
+}
