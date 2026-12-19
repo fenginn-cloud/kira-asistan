@@ -11,7 +11,7 @@ import { useAllPayments } from '@/features/payments/hooks';
 import { useBuildingUnits } from '@/features/stats/buildingUnitsHooks';
 import { useUnits } from '@/features/units/hooks';
 import { vacancyLabel } from '@/features/units/vacancy';
-import { mergeUnitsWithContracts } from '@/features/units/occupancy';
+import { buildingKey, computeInventoryStats, mergeUnitsWithContracts } from '@/features/units/occupancy';
 import { getContractBalance, formatCurrencyTRY, type LedgerStatus } from '@/lib/ledger/ledger';
 import { buildingName, foldSearch } from '@/lib/utils/property';
 import { blockKey, normalizeBlock } from '@/lib/utils/block';
@@ -87,8 +87,13 @@ export default function BuildingDetailScreen() {
     }
     const mine = contracts.filter((c) => foldSearch(buildingName(c.propertyName)) === key);
     const active = mine.filter((c) => c.status === 'active');
-    const totalOverride = overrides.find((o) => foldSearch(o.building) === key)?.total ?? null;
-    const occupied = active.length;
+    // Envanter varsa Mülkler listesiyle AYNI hesap (tek doğruluk kaynağı);
+    // yoksa elle girilen daire sayısı + aktif sözleşme sayısı.
+    const inv = computeInventoryStats(allUnits, contracts).byKey.get(buildingKey(building));
+    const totalOverride = inv
+      ? inv.total
+      : overrides.find((o) => foldSearch(o.building) === key)?.total ?? null;
+    const occupied = inv ? inv.occupied : active.length;
     const total = totalOverride ?? occupied;
     const vacant = Math.max(0, total - occupied);
 
@@ -132,7 +137,7 @@ export default function BuildingDetailScreen() {
       statusByContract,
       hasTotal: totalOverride != null && totalOverride > 0,
     };
-  }, [contracts, payments, overrides, building]);
+  }, [contracts, payments, overrides, building, allUnits]);
 
   return (
     <SafeAreaView className="flex-1 bg-background" edges={['top']}>
