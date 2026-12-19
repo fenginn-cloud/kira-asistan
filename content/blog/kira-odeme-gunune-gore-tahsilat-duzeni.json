@@ -1,0 +1,96 @@
+{
+  "slug": "kira-odeme-gunune-gore-tahsilat-duzeni",
+  "date": "2026-12-19",
+  "title": "Kira Ödeme Gününe Göre Tahsilat Düzeni Nasıl Kurulur?",
+  "description": "Kira ödeme günü kiracıdan kiracıya değişiyorsa tahsilatı nasıl düzenlersiniz? Ay başı, ay ortası ve farklı ödeme günleri için pratik bir takip planı.",
+  "h1": "Kira Ödeme Gününe Göre Tahsilat Düzeni",
+  "intro": "Tek bir daireniz varsa kiranın hangi gün geleceğini akılda tutmak kolaydır. Daire sayısı arttıkça iş değişir: bir kiracı ayın 1'inde, bir başkası 15'inde, bir diğeri maaş gününe göre 25'inde öder. Bu farklı günler tek bir \"kira günü\" varmış gibi takip edildiğinde ya geciken bir ödeme gözden kaçar ya da henüz vadesi gelmemiş bir kiracıya erken hatırlatma gider. Bu rehberde **kira ödeme gününe göre tahsilat düzenini** nasıl kurabileceğinizi, ay başı ve ay ortası ödemelerini nasıl gruplayacağınızı ve her ay uygulayabileceğiniz basit bir kontrol akışını anlatıyoruz.",
+  "sections": [
+    {
+      "h2": "Ödeme günü neden tahsilat düzeninin merkezinde olmalı?",
+      "paragraphs": [
+        "Kira takibinde asıl soru \"Bu ay kim ödedi?\" değil, \"Bugün itibarıyla kimin ödemesi gelmiş olmalıydı?\" sorusudur. Ayın 10'unda baktığınızda, ödeme günü 15 olan bir kiracı henüz borçlu değildir; ödeme günü 1 olan ve hâlâ ödemeyen kiracı ise gecikmededir.",
+        "Ödeme gününü hesaba katmadan yapılan takip iki tür hataya yol açar. Birincisi, vadesi gelmemiş kiracıyı geç ödeyen gibi görmek ve gereksiz yere rahatsız etmektir. İkincisi daha maliyetlidir: gerçekten geciken bir ödemeyi \"ay daha bitmedi\" diye haftalarca fark etmemek.",
+        "Bu yüzden her kiracı için ödeme gününü sözleşmeden alıp kayıtlarınıza net biçimde yazmanız, düzenin ilk adımıdır. Sözleşmede gün açıkça yazmıyorsa ya da sonradan sözlü bir değişiklik yapıldıysa, bunu kiracıyla yazılı olarak teyit edin. Bunun nasıl yapılacağını [kiracıya yazılı bildirim](/blog/kiraciya-yazili-bildirim-nasil-yapilir) yazımızda anlattık."
+      ]
+    },
+    {
+      "h2": "Kiracıları ödeme gününe göre gruplamak",
+      "paragraphs": [
+        "Her kiracıyı ayrı ayrı takip etmek yerine, ödeme günlerini birkaç gruba ayırmak işi kolaylaştırır. Grupların sayısı portföyünüze göre değişir, ama çoğu ev sahibi için üç grup yeterlidir.",
+        "Örnek bir gruplama:"
+      ],
+      "list": [
+        "**Ay başı grubu:** ödeme günü ayın 1'i ile 5'i arasında olan kiracılar",
+        "**Ay ortası grubu:** ödeme günü ayın 10'u ile 20'si arasında olan kiracılar",
+        "**Ay sonu grubu:** ödeme günü ayın 20'sinden sonra olan kiracılar (genellikle maaş gününe göre ödeyenler)",
+        "Grup dışında kalan özel durumlar (ör. üç aylık peşin ödeme yapan kiracı) için ayrı bir not"
+      ]
+    },
+    {
+      "h2": "Her grup için kontrol günü belirlemek",
+      "paragraphs": [
+        "Gruplar belli olduktan sonra her biri için sabit bir kontrol günü seçin. Kontrol günü, o gruptaki ödeme günlerinin bir iki gün sonrası olabilir; böylece banka havalesinin hesaba geçmesine de zaman tanımış olursunuz.",
+        "Örneğin ay başı grubunu ayın 6'sında, ay ortası grubunu ayın 21'inde, ay sonu grubunu da bir sonraki ayın ilk günlerinde kontrol edebilirsiniz. Bu günleri telefonunuzun takvimine tekrarlayan bir hatırlatma olarak eklemek, kontrolü alışkanlığa dönüştürür.",
+        "Kontrol gününde yapılacaklar kısadır:"
+      ],
+      "list": [
+        "O gruptaki kiracıların ödemelerini banka hareketleriyle karşılaştırın",
+        "Gelen her ödemeyi tarihiyle birlikte kaydedin; eksik geldiyse kalan tutarı ayrıca not edin",
+        "Ödemesi gelmeyen kiracıları bir listeye alın",
+        "Bu kiracılara nazik bir hatırlatma gönderin ve hatırlatma tarihini not edin",
+        "Bir sonraki kontrol gününde listedekilerin durumuna yeniden bakın"
+      ]
+    },
+    {
+      "h2": "Farklı ödeme günleriyle çalışırken dikkat edilecekler",
+      "paragraphs": [
+        "Ayın 29, 30 ya da 31'i gibi günler her ay bulunmaz. Ödeme günü bu tarihlerden biriyse, kısa aylarda hangi günün esas alınacağını kiracıyla baştan konuşun ve kayıtlarınıza yazın. Belirsiz bırakılan bu küçük ayrıntı, şubat ayında gereksiz bir \"gecikti mi\" tartışmasına dönüşebilir.",
+        "Ödeme gününün hafta sonuna ya da resmî tatile denk geldiği aylarda havale bir sonraki iş gününe kalabilir. Bu durumda birkaç günlük farkı gecikme saymamak, kiracıyla ilişkinizi korur. Yine de bu esnekliği bir kural hâline getirecekseniz, kiracıya açıkça söyleyin ki iki taraf da aynı şeyi beklesin.",
+        "Kiracı ödeme gününün değiştirilmesini istediğinde, değişikliğin hangi aydan itibaren geçerli olacağını netleştirin. Geçiş ayında eski ve yeni gün arasındaki süre kısa ya da uzun kalabilir; bu ay için nasıl bir düzen uygulanacağını yazılı olarak kararlaştırmak, sonradan çıkabilecek borç karışıklığını önler."
+      ]
+    },
+    {
+      "h2": "Gecikmeyi erken fark etmek",
+      "paragraphs": [
+        "Ödeme gününe göre düzen kurmanın en büyük faydası, gecikmeyi ilk günlerinde görmenizdir. Erken fark edilen bir gecikme çoğu zaman kısa bir hatırlatmayla çözülür. Birkaç ay biriktikten sonra fark edilen borç ise hem kiracı hem sizin için çok daha zor bir konuşma demektir.",
+        "Gecikme fark edildiğinde ilk adım genellikle nazik bir hatırlatmadır. Hazır metinler için [kira hatırlatma mesajı örnekleri](/blog/kira-hatirlatma-mesaji-ornekleri) yazımıza bakabilirsiniz. Gecikme sürerse izleyebileceğiniz adımları [kiracı kirayı geç ödüyor](/blog/kiraci-kirayi-gec-oduyor-ne-yapmali) yazısında ayrıntılı olarak ele aldık.",
+        "Kiracı kiranın bir kısmını ödediyse, ödemeyi \"geldi\" diye işaretleyip geçmeyin. Kalan tutarı ayrı not edin ve bir sonraki kontrol gününde mutlaka takip edin. Bu konuyu [kısmi kira ödemesi ve kalan borç takibi](/blog/kismi-kira-odemesi-kalan-borc-takibi) yazımızda anlattık."
+      ]
+    },
+    {
+      "h2": "Düzeni bir araçla kolaylaştırmak",
+      "paragraphs": [
+        "Az sayıda dairede bu düzeni bir tablo ve takvim hatırlatmalarıyla yürütmek mümkündür. Tabloya her kiracı için ödeme gününü, kira tutarını ve her ay gelen ödemeyi yazdığınızda temel bir takip sisteminiz olur. Tablonun bir sütununda ödeme gününü, diğer sütunlarda ayları tutmak, kimin hangi ay eksik kaldığını tek bakışta gösterir.",
+        "Daire sayısı arttıkça tablo, her kontrol gününde elle tarama gerektirmeye başlar. Kira Asistan gibi bir kira takip uygulaması, yaklaşan ve geciken ödemeleri bir listede gösterir; kısmi ödemeleri ve kalan borcu da cari hesapta tutar. Gecikmede olan kiracıya göndermek için hazır WhatsApp mesajı oluşturabilirsiniz; mesajı siz kontrol edip kendiniz gönderirsiniz, uygulama otomatik mesaj göndermez.",
+        "Hangi aracı kullanırsanız kullanın, düzenin işlemesi için gereken şey aynıdır: her kiracının ödeme gününün net olarak kayıtlı olması ve kontrol günlerinin aksatılmaması. Genel takip yöntemleri için [kira takibi nasıl yapılır](/blog/kira-takibi-nasil-yapilir) yazımıza da göz atabilirsiniz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tüm kiracılardan aynı gün kira almak daha mı kolay?",
+      "a": "Takip açısından tek bir gün daha basittir, ancak kiracıların maaş günleri farklı olduğu için bu her zaman gerçekçi değildir. Kiracının ödeme yapabileceği bir gün seçmek, düzenli ödeme alma ihtimalini artırabilir. Farklı günleri birkaç gruba ayırarak takip etmek iyi bir orta yoldur."
+    },
+    {
+      "q": "Ödeme günü ayın 31'i olan kiracı kısa aylarda ne zaman öder?",
+      "a": "Bu, sözleşmenize ve kiracıyla yaptığınız anlaşmaya bağlıdır. Belirsizlik olmaması için kısa aylarda ayın son gününün mü yoksa bir sonraki ayın ilk gününün mü esas alınacağını baştan konuşup yazılı olarak kaydetmenizi öneririz."
+    },
+    {
+      "q": "Ödeme günü hafta sonuna denk gelirse kira gecikmiş sayılır mı?",
+      "a": "Bunun hukuki sonucu sözleşme hükümlerine ve somut duruma göre değişebilir; emin değilseniz bir avukata danışın. Günlük takipte ise birkaç günlük banka gecikmesini gecikme saymamak ve bu esnekliği kiracıya açıkça söylemek pratik bir yaklaşımdır."
+    },
+    {
+      "q": "Kiracı ödeme gününü değiştirmek isterse ne yapmalıyım?",
+      "a": "Yeni günü ve hangi aydan itibaren geçerli olacağını kiracıyla netleştirin, geçiş ayında nasıl bir düzen uygulanacağını kararlaştırın ve bunu yazılı olarak teyit edin. Ardından kayıtlarınızdaki ödeme gününü güncelleyin."
+    },
+    {
+      "q": "Kontrol gününü ödeme gününden ne kadar sonra yapmalıyım?",
+      "a": "Banka havalesinin hesaba geçmesine zaman tanımak için ödeme gününden bir iki gün sonrası çoğu durumda uygundur. Önemli olan bu günü sabitlemek ve her ay aynı düzende kontrol etmektir."
+    },
+    {
+      "q": "Kısmi ödeme yapan kiracıyı hangi grupta takip etmeliyim?",
+      "a": "Kiracı kendi ödeme günü grubunda kalır, ancak kalan borcu ayrıca not edilir. Bir sonraki kontrol gününde hem yeni ayın kirası hem de önceki aydan kalan tutar birlikte kontrol edilir."
+    }
+  ]
+}
