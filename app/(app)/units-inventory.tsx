@@ -589,6 +589,24 @@ export default function UnitsInventoryScreen() {
                 ? 'Aktif sözleşmeli — durum otomatik.'
                 : `${vacancyLabel(selected.vacantSince)} — sözleşme yapılınca otomatik dolu olur.`}
             </Text>
+            {selected.contractId ? (
+              <Pressable
+                onPress={() => {
+                  const id = selected.contractId;
+                  setSelected(null);
+                  router.push(`/(app)/contracts/${id}`);
+                }}
+                className="mt-2 flex-row items-center justify-between rounded-2xl bg-primary-50 px-3 py-2.5"
+              >
+                <Text className="flex-1 text-sm text-foreground" numberOfLines={1}>
+                  Kiracı:{' '}
+                  <Text className="font-bold">
+                    {contracts.find((c) => c.id === selected.contractId)?.tenantName || 'Bilinmiyor'}
+                  </Text>
+                </Text>
+                <Text className="text-sm font-semibold text-primary-700">Sözleşmeyi aç ›</Text>
+              </Pressable>
+            ) : null}
 
             <ScrollView showsVerticalScrollIndicator={false} className="mt-3" keyboardShouldPersistTaps="handled">
               {/* m² + oda tipi */}

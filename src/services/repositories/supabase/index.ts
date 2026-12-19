@@ -649,8 +649,9 @@ export const supabaseRepositories: Repositories = {
       if (error) throw error;
     },
     async remove(id) {
-      const { error } = await db().from('units').delete().eq('id', id);
+      const { data, error } = await db().from('units').delete().eq('id', id).select('id');
       if (error) throw error;
+      if (!data || data.length === 0) throw new Error('Daire silinemedi (yönetici yetkisi gerekiyor).');
     },
   },
 
