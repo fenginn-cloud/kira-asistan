@@ -161,17 +161,24 @@ export function hasUnitIdentity(
  */
 export function mergeUnitsWithContracts(units: Unit[], contracts: Contract[]): EffectiveUnit[] {
   // Önce KALICI bağ (contract.unitId), yoksa yazıma duyarsız metin eşleşmesi.
+  // Aynı daireye düşen İKİNCİ aktif sözleşme eskiden haritada eziliyor ve
+  // doluluktan düşüyordu (Mülkler'de eksik "dolu"). Artık her aktif sözleşme
+  // sayılır: çakışan sözleşme ayrı satır olarak listelenir.
   const contractByUnitId = new Map<string, Contract>();
   const contractByKey = new Map<string, Contract>();
+  const extra: Contract[] = [];
+  const unitIds = new Set(units.map((u) => u.id));
+  const addByKey = (c: Contract) => {
+    const k = contractId(c);
+    if (contractByKey.has(k)) extra.push(c);
+    else contractByKey.set(k, c);
+  };
   for (const c of contracts) {
     if (c.status !== 'active') continue;
-    if (c.unitId) contractByUnitId.set(c.unitId, c);
-    else contractByKey.set(contractId(c), c);
-  }
-  const unitIds = new Set(units.map((u) => u.id));
-  // Bağlı olduğu daire envanterden silinmişse metin eşleşmesine düş.
-  for (const [uid, c] of contractByUnitId) {
-    if (!unitIds.has(uid)) contractByKey.set(contractId(c), c);
+    if (c.unitId && unitIds.has(c.unitId)) {
+      if (contractByUnitId.has(c.unitId)) extra.push(c);
+      else contractByUnitId.set(c.unitId, c);
+    } else addByKey(c); // bağlı daire silinmişse metin eşleşmesine düş
   }
 
   const out: EffectiveUnit[] = [];
@@ -202,9 +209,9 @@ export function mergeUnitsWithContracts(units: Unit[], contracts: Contract[]): E
     });
   }
 
-  // 2) Envanterde eşleşmeyen aktif sözleşmeler → otomatik listelenir.
-  for (const [k, c] of contractByKey) {
-    if (usedKeys.has(k)) continue;
+  // 2) Envanterde eşleşmeyen (ve çakışan) aktif sözleşmeler → otomatik listelenir.
+  const leftovers = [...contractByKey].filter(([k]) => !usedKeys.has(k)).map(([, c]) => c);
+  for (const c of [...leftovers, ...extra]) {
     const unit = (c.unit ?? '').trim() || unitLabelFromName(c.propertyName);
     out.push({
       id: `contract:${c.id}`,
