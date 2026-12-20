@@ -31,8 +31,8 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kira takibini Excel'den bir uygulamaya taşımak: adım adım geçiş (kira-takibini-excelden-uygulamaya-tasimak)
 - [x] Kiracıya yazılı bildirim nasıl yapılır: kira artışı, ödeme günü ve diğer değişiklikler (kiraciya-yazili-bildirim-nasil-yapilir)
 - [x] Kira tahsilatında ödeme gününe göre düzen: ay başı, ay ortası ve farklı ödeme günleri (kira-odeme-gunune-gore-tahsilat-duzeni)
-- [ ] Emlak ofislerinde portföy büyürken kira takibini düzenli tutmak
-- [ ] Kiracı sözleşme bitmeden çıkmak istediğinde: bildirim, son ay kirası ve depozito kaydı
+- [x] Emlak ofislerinde portföy büyürken kira takibini düzenli tutmak (emlak-ofisi-kira-tahsilat-takibi)
+- [x] Kiracı sözleşme bitmeden çıkmak istediğinde: bildirim, son ay kirası ve depozito kaydı (kiraci-sozlesme-bitmeden-cikmak-istiyor)
 - [ ] Eşyalı daire kiralarken demirbaş listesi ve teslim kaydı
 - [ ] Ortak mülkiyetli dairelerde kira gelirinin paylaşımı ve takibi
 - [ ] Kiracıya ödeme teyidi vermek: makbuz, mesaj ve kayıt düzeni
