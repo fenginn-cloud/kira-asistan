@@ -33,8 +33,12 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kira tahsilatında ödeme gününe göre düzen: ay başı, ay ortası ve farklı ödeme günleri (kira-odeme-gunune-gore-tahsilat-duzeni)
 - [x] Emlak ofislerinde portföy büyürken kira takibini düzenli tutmak (emlak-ofisi-kira-tahsilat-takibi)
 - [x] Kiracı sözleşme bitmeden çıkmak istediğinde: bildirim, son ay kirası ve depozito kaydı (kiraci-sozlesme-bitmeden-cikmak-istiyor)
-- [ ] Eşyalı daire kiralarken demirbaş listesi ve teslim kaydı
+- [x] Eşyalı daire kiralarken demirbaş listesi ve teslim kaydı (esyali-daire-demirbas-listesi-ve-teslim-kaydi)
 - [ ] Ortak mülkiyetli dairelerde kira gelirinin paylaşımı ve takibi
 - [ ] Kiracıya ödeme teyidi vermek: makbuz, mesaj ve kayıt düzeni
 - [ ] Kiracıdan alınan ödeme dekontlarını düzenli arşivlemek
 - [ ] Daire bazında gelir-gider takibi: kira, aidat, bakım ve vergi kalemleri
+- [ ] Kiracı vefat ettiğinde ya da iletişim kesildiğinde ev sahibinin kayıt düzeni
+- [ ] Kira tahsilatında ay sonu kapanışı: tahsil edilen, bekleyen ve geciken ödemeler
+- [ ] Aynı binada birden fazla daire: daire bazında doluluk ve tahsilat takibi
+- [ ] Kiracıyla yapılan sözlü anlaşmaları yazıya dökmek: neden ve nasıl
