@@ -34,7 +34,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Emlak ofislerinde portföy büyürken kira takibini düzenli tutmak (emlak-ofisi-kira-tahsilat-takibi)
 - [x] Kiracı sözleşme bitmeden çıkmak istediğinde: bildirim, son ay kirası ve depozito kaydı (kiraci-sozlesme-bitmeden-cikmak-istiyor)
 - [x] Eşyalı daire kiralarken demirbaş listesi ve teslim kaydı (esyali-daire-demirbas-listesi-ve-teslim-kaydi)
-- [ ] Ortak mülkiyetli dairelerde kira gelirinin paylaşımı ve takibi
+- [x] Ortak mülkiyetli dairelerde kira gelirinin paylaşımı ve takibi (ortak-mulkiyetli-dairede-kira-geliri-paylasimi)
 - [ ] Kiracıya ödeme teyidi vermek: makbuz, mesaj ve kayıt düzeni
 - [ ] Kiracıdan alınan ödeme dekontlarını düzenli arşivlemek
 - [ ] Daire bazında gelir-gider takibi: kira, aidat, bakım ve vergi kalemleri
