@@ -1,0 +1,114 @@
+{
+  "slug": "ortak-mulkiyetli-dairede-kira-geliri-paylasimi",
+  "date": "2026-12-22",
+  "title": "Ortak Mülkiyetli Dairede Kira Geliri Nasıl Paylaşılır?",
+  "description": "Hisseli dairede kira geliri nasıl paylaşılır? Pay oranı, ortak giderler, eksik ödeme ve ortaklara aylık döküm için örnek hesaplı pratik rehber.",
+  "h1": "Ortak Mülkiyetli Dairelerde Kira Gelirinin Paylaşımı ve Takibi",
+  "intro": "Kardeşlere miras kalan bir daire, eşlerin birlikte aldığı bir ev ya da iki arkadaşın ortak yatırımı: kiracı tek, ama kira birden fazla kişiye ait. Bu durumda her ay iki ayrı soru doğar. Kiracı kirayı ödedi mi ve her ortak kendi payını aldı mı? Bu rehberde **ortak mülkiyetli dairede kira geliri paylaşımını** nasıl hesaplayacağınızı, giderleri nasıl düşeceğinizi ve ortaklar arasında tartışma çıkmasını önleyecek kayıt düzenini anlatıyoruz. Hukuki ve vergisel kısımlar genel bilgidir; kendi durumunuz için bir avukata ve mali müşavire danışın.",
+  "sections": [
+    {
+      "h2": "Önce pay oranlarını netleştirin",
+      "paragraphs": [
+        "Paylaşımın başlangıç noktası tapu kaydıdır. Tapuda her ortağın payı ayrı ayrı yazıyorsa, kira gelirinin bu paylara göre bölünmesi olağan yoldur. \"Hepimiz eşit alıyoruz\" varsayımıyla başlamak yerine kayda bakın; paylar sandığınızdan farklı olabilir.",
+        "Miras kalan taşınmazlarda durum değişebilir. Mirasçılar arasında paylaşma yapılmamışsa tapuda ayrı paylar yerine birlikte mülkiyet görünebilir ve daireyle ilgili kararların nasıl alınacağı da buna göre farklılaşır. Böyle bir durumda kiraya vermeden ya da geliri bölmeden önce bir avukattan görüş alın.",
+        "Ortaklar geliri tapudaki paylardan farklı bölmek istiyorsa, örneğin daireyle ilgilenen kişi biraz daha fazla alacaksa, bunu sözlü bırakmayın. Hukuki ve vergisel sonuçları olabileceği için önce danışın, sonra yazıya dökün."
+      ]
+    },
+    {
+      "h2": "Ortaklar arasında yazılı bir düzen kurun",
+      "paragraphs": [
+        "Ortaklar çoğunlukla aileden ya da yakın çevreden olduğu için yazılı bir metin gereksiz, hatta kırıcı bulunabilir. Oysa anlaşmazlıkların çoğu kötü niyetten değil, herkesin aynı konuşmayı farklı hatırlamasından çıkar. Bir sayfalık sade bir metin çoğu ortaklık için iyi bir başlangıçtır.",
+        "Metinde şu konular yer alsın:"
+      ],
+      "list": [
+        "**Paylar:** Her ortağın adı ve gelirden alacağı pay.",
+        "**Tahsilat sorumlusu:** Kiracıyla kimin görüşeceği ve kiranın hangi hesaba yatacağı.",
+        "**Dağıtım günü:** Kira geldikten sonra payların en geç ne zaman aktarılacağı.",
+        "**Giderler:** Hangi harcamaların ortak sayılacağı ve belgelerin nerede toplanacağı.",
+        "**Onay sınırı:** Hangi tutarın üzerindeki harcamalar için herkesin onayının alınacağı.",
+        "**Ortak kararlar:** Yeni kiracı, kira artışı ve sözleşme yenileme gibi konularda nasıl karar verileceği."
+      ]
+    },
+    {
+      "h2": "Kira tek hesaba mı, ortaklara ayrı ayrı mı yatsın?",
+      "paragraphs": [
+        "Kiranın tek bir hesaba yatması takibi kolaylaştırır. Kiracı ayda tek ödeme yapar, siz de tek harekete bakarak kiranın tam gelip gelmediğini görürsünüz. Karşılığında, parayı alan ortağın payları zamanında ve açıklamalı biçimde aktarması gerekir.",
+        "Kiracının her ortağa ayrı ödeme yapması ise aktarma işini ortadan kaldırır, ama takibi zorlaştırır. Bir ortağa ödeme gelmiş, diğerine gelmemiş olabilir. Bu yolu seçerseniz ortaklardan biri tüm ödemeleri tek listede toplamalı; yoksa eksik ödeme ancak biri sorunca fark edilir.",
+        "Hangi yolu seçerseniz seçin, ödemenin kime ve hangi hesaba yapılacağı kira sözleşmesinde açıkça yazsın. Sözleşmede kiraya veren olarak kimlerin yer alacağını ve gerekiyorsa kimin kimi temsil ettiğini de baştan netleştirin. Taslak için [kira sözleşmesi örneğine](/sablonlar/kira-sozlesmesi-ornegi) bakabilirsiniz. Hesap sonradan değişirse kiracıya [yazılı bildirim](/blog/kiraciya-yazili-bildirim-nasil-yapilir) yapın."
+      ]
+    },
+    {
+      "h2": "Ortak giderleri paylaşımdan önce düşün",
+      "paragraphs": [
+        "En çok karışan kısım giderlerdir. Bir ortak tamirciye kendi cebinden ödeme yapar, bir başkası sigortayı yatırır, ay sonunda kimin ne kadar alacaklı olduğu belirsizleşir. Çözüm, ortak giderleri kiradan düşüp kalanı paylaştırmak ve harcamayı yapan kişiye parasını ayrı bir satırda geri vermektir.",
+        "Tamamen varsayımsal bir örnek üzerinden gidelim. Aylık kira 30.000 TL, paylar Ayşe için yarım, Mehmet ve Zeynep için dörtte bir olsun. O ay Mehmet, dairenin tamiri için cebinden 3.000 TL ödemiş olsun:"
+      ],
+      "list": [
+        "Tahsil edilen kira: 30.000 TL.",
+        "Ortak gider: 3.000 TL. Paylaştırılacak tutar: 27.000 TL.",
+        "Ayşe'nin payı: 13.500 TL.",
+        "Zeynep'in payı: 6.750 TL.",
+        "Mehmet'in payı: 6.750 TL. Buna cebinden ödediği 3.000 TL eklenir ve kendisine 9.750 TL aktarılır.",
+        "Sağlama: 13.500 + 6.750 + 9.750 = 30.000 TL."
+      ]
+    },
+    {
+      "h2": "Kira eksik ya da geç geldiğinde ne yapılır?",
+      "paragraphs": [
+        "Kiracı kiranın bir kısmını gönderdiğinde, tahsil edilen tutarı aynı pay oranlarıyla bölmek en anlaşılır yoldur. Aynı örnekte giderin olmadığı bir ayda 20.000 TL gelirse Ayşe'ye 10.000 TL, Mehmet ve Zeynep'e 5.000'er TL düşer. Kalan 10.000 TL kiracının borcu olarak açık kalır ve ödendiğinde aynı oranlarla paylaştırılır.",
+        "Burada iki borcu birbirinden ayırın: kiracının ortaklara olan kira borcu ile parayı toplayan ortağın diğerlerine aktarması gereken tutar. Kiracı ödediği halde pay aktarılmadıysa sorun kiracıda değildir; kiracıya hatırlatma göndermek de doğru olmaz.",
+        "Gecikmede kiracıyla tek kişi konuşsun. Üç ortağın ayrı ayrı yazması hem kiracıyı yorar hem de birbiriyle çelişen sözler verilmesine yol açar. Kalan tutarın takibi için [kısmi kira ödemesi rehberimizden](/blog/kismi-kira-odemesi-kalan-borc-takibi) yararlanabilirsiniz. İş ihtarname aşamasına gelirse, işlemin hangi ortaklar adına yapılacağını avukatınıza sorun."
+      ]
+    },
+    {
+      "h2": "Her ay ortaklara kısa bir döküm gönderin",
+      "paragraphs": [
+        "Güveni korumanın en kolay yolu, kimse sormadan bilgi vermektir. Tahsilatı yürüten ortak ayda bir kez aynı biçimde kısa bir döküm paylaşsın. Uzun bir rapor gerekmez; birkaç satır yeterlidir.",
+        "Kayıtları iki parçaya ayırmak işi sadeleştirir. İlki kiracı tarafıdır: beklenen kira, gelen ödeme, kalan borç. Bunu bir defterde, tabloda ya da Kira Asistan gibi bir kira takip uygulamasında tutabilirsiniz. İkincisi ortaklar tarafıdır: giderler, paylar ve aktarımlar. Bunun için ortakların hepsinin görebildiği basit bir tablo iş görür.",
+        "Aylık dökümde şunlar bulunsun:"
+      ],
+      "list": [
+        "Kiranın ait olduğu ay, beklenen ve tahsil edilen tutar.",
+        "Kiracının varsa kalan borcu.",
+        "Ortak giderler, kimin ödediği ve belgesi.",
+        "Her ortağın payı ve aktarım tarihi.",
+        "Yaklaşan işler: sözleşme yenileme, kira artışı, planlanan bakım."
+      ]
+    },
+    {
+      "h2": "Depozito, kira artışı ve vergi kayıtları",
+      "paragraphs": [
+        "**Depozitoyu gelir gibi paylaştırmayın.** Depozito, koşulları oluştuğunda kiracıya geri verilecek bir paradır. Ortaklar arasında bölünüp harcanırsa çıkışta herkesten geri toplamak gerekir. Nerede durduğunu, tutarını ve teslim tarihini yazılı tutun; ayrıntılar için [depozito iadesi rehberine](/blog/depozito-iadesi-nasil-yapilir) bakın.",
+        "**Kira artışını tek ağızdan bildirin.** Ortaklar önce kendi aralarında anlaşsın, sonra kiracıya tek bir tutar iletilsin. Hesabı [Kira Artış Hesaplama](/kira-artis-hesaplama) sayfasında yapıp sonucu ortaklarla paylaşmak, konuşmayı aynı rakam üzerinden yürütmenizi sağlar.",
+        "**Vergi tarafında her ortak kendi kaydını saklasın.** Genel olarak ortakların kendi payına düşen kira gelirini ayrı ayrı değerlendirmesi gerekir; kiranın tek hesaba yatması bunu tek başına değiştirmez. Giderlerin nasıl dikkate alınacağını ve beyan gerekip gerekmediğini mali müşavirinize sorun. Hangi belgeleri saklayacağınızı [kira geliri için kayıt tutma yazımızda](/blog/kira-geliri-vergi-beyani-icin-kayit-tutma) bulabilirsiniz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Hisseli dairede kira geliri neye göre paylaşılır?",
+      "a": "Olağan yol, tapudaki pay oranlarını esas almaktır. Ortaklar farklı bir paylaşım istiyorsa bunu yazıya dökmeli ve hukuki ile vergisel sonuçları için önceden danışmalıdır."
+    },
+    {
+      "q": "Kiracı kirayı tek bir ortağa ödeyebilir mi?",
+      "a": "Ortaklar bu konuda anlaştıysa ve ödeme hesabı sözleşmede açıkça yazıyorsa uygulamada bu düzen kullanılır ve takibi kolaylaştırır. Ortaklar arasında anlaşmazlık varsa ödemenin kime yapılacağı için bir avukata danışılmalıdır."
+    },
+    {
+      "q": "Ortaklardan biri daireyi tek başına kiraya verebilir mi?",
+      "a": "Bu, mülkiyetin türüne, paylara ve verilen yetkiye göre değişir. En güvenli yol, sözleşmeden önce tüm ortakların yazılı onayını almak ve tereddüt varsa bir avukata danışmaktır."
+    },
+    {
+      "q": "Bir ortağın cebinden yaptığı tamir masrafı nasıl hesaplanır?",
+      "a": "Ortak gider olarak kabul edilen masraf, tahsil edilen kiradan düşülür ve kalan tutar paylara göre bölünür. Masrafı ödeyen ortağa kendi payına ek olarak harcadığı tutar geri verilir. Fatura ya da fişin saklanması gerekir."
+    },
+    {
+      "q": "Ortak payını alamadığını söylüyorsa ne yapılmalı?",
+      "a": "Önce kiracının ödemesi ile ortaklar arasındaki aktarımı ayrı ayrı kontrol edin. Kiracı ödemişse aktarım dekontlarına ve aylık dökümlere bakın. Kayıtlarla çözülemeyen bir anlaşmazlıkta avukat desteği alın."
+    },
+    {
+      "q": "Depozito ortaklar arasında bölünmeli mi?",
+      "a": "Bölünüp harcanması önerilmez, çünkü koşulları oluştuğunda kiracıya iade edilecektir. Depozitonun nerede tutulduğunu tüm ortakların bilmesi ve bunun yazılı olması çıkışta sorun yaşanmasını önler."
+    }
+  ],
+  "legal": true
+}
