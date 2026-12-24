@@ -1,0 +1,134 @@
+{
+  "slug": "kira-dekontlari-nasil-arsivlenir",
+  "date": "2026-12-24",
+  "title": "Kira Dekontları Nasıl Saklanır? Düzenli Arşiv Rehberi",
+  "description": "Kira dekontlarını telefonda kaybetmeden saklamanın yolu: klasör düzeni, dosya adı örnekleri, dekont kontrolü, yedekleme ve aylık kontrol listesi.",
+  "h1": "Kira Dekontları Nasıl Saklanır? Adım Adım Arşiv Düzeni",
+  "intro": "Kiracınız her ay dekontu WhatsApp'tan gönderiyor, siz de görüp geçiyorsunuz. Sekiz ay sonra \"mart kirasını ne zaman yatırmıştı?\" diye baktığınızda sohbetin içinde yüzlerce mesaj arasında kayboluyorsunuz. Kira dekontlarını saklamak için pahalı bir sisteme gerek yok; sabit bir klasör düzeni, anlaşılır dosya adları ve ayda bir kez yapılan kısa bir kontrol yeter. Aşağıda bu düzeni sıfırdan nasıl kuracağınızı bulacaksınız.",
+  "sections": [
+    {
+      "h2": "Dekontu sohbette bırakmak neden yetmez?",
+      "paragraphs": [
+        "Mesajlaşma uygulaması bir arşiv değildir. Telefon değişir, sohbet silinir, eski bir dosya artık açılmayabilir. Dekont orada dursa bile aradığınız ayı bulmak için uzun bir yazışmayı baştan sona kaydırmanız gerekir.",
+        "Ekran görüntüleri de aynı sorunu taşır. Galeride tatil fotoğraflarının arasına karışan bir görüntünün hangi daireye, hangi aya ait olduğu dosya adından anlaşılmaz.",
+        "Dekonta en çok bir hesap karışıklığında, kiracı çıkarken ya da yıllık kayıtlarınızı toplarken ihtiyaç duyarsınız. Bu anların hepsinde aradığınız belgeyi hızlı bulmak, belgenin var olması kadar önemlidir."
+      ]
+    },
+    {
+      "h2": "Arşive koymadan önce dekontta neye bakmalı?",
+      "paragraphs": [
+        "Kiracının gönderdiği dekont, işlemin yapıldığını bildiren bir belgedir; paranın hesabınıza geçtiğini ise kendi hesap hareketlerinizden görürsünüz. İleri tarihli bir talimat, iptal edilen bir işlem veya yanlış yazılmış bir hesap numarası dekonta bakınca ilk anda fark edilmeyebilir.",
+        "Bu nedenle sırayı değiştirmeyin: Önce hesabı kontrol edin, sonra ödemeyi kaydedin, en son dekontu arşive koyun. Dekontla hesap hareketi uyuşmuyorsa kiracıyı suçlamadan durumu sorun ve gerekirse bankanızla görüşün."
+      ],
+      "list": [
+        "**İşlem tarihi:** Ödeme günüyle karşılaştırın.",
+        "**Tutar:** Beklenen kiradan eksik veya fazla mı?",
+        "**Gönderen:** Kiracının kendisi mi, onun adına ödeyen başka biri mi?",
+        "**Alıcı hesap:** Sizin hesabınız mı?",
+        "**Açıklama:** Ay ve daire bilgisi yazıyor mu?",
+        "**İşlem durumu:** Gerçekleşmiş mi, yoksa ileri tarihli bir talimat mı?"
+      ]
+    },
+    {
+      "h2": "Klasör düzeni: daire, kiracı, yıl",
+      "paragraphs": [
+        "En kullanışlı düzen, belgeyi ararken aklınıza gelen sırayı izler. Çoğu ev sahibi önce daireyi, sonra kiracıyı, sonra yılı düşünür. Klasörleri de bu sırayla açın: \"Çınar Apt Daire 4 / Kiracı adı / 2026\".",
+        "Kiracı klasörünü ayrı tutmanın faydası, kiracı değiştiğinde ortaya çıkar. Eski kiracının belgeleri yeni kiracınınkilerle karışmaz, eski klasör olduğu gibi kapanır.",
+        "Tek daireniz varsa daire basamağını atlayabilirsiniz. Emlak ofisleri ise en üste mülk sahibi basamağı ekleyebilir; böylece bir mal sahibi belge istediğinde yalnızca kendi klasörü paylaşılır."
+      ],
+      "list": [
+        "**Dekontlar:** Yıllara ayrılmış banka dekontları",
+        "**Makbuzlar:** Elden ödemelerin imzalı makbuzları, taranmış veya fotoğraflanmış halde",
+        "**Sözleşme ve tutanaklar:** Kira sözleşmesi, teslim tutanağı ve depozito belgeleri",
+        "**Yazışmalar:** Ödeme planı, kira artışı gibi konularda saklamak istediğiniz mesajlar"
+      ]
+    },
+    {
+      "h2": "Dosya adını nasıl yazmalı?",
+      "paragraphs": [
+        "Bankadan inen dosyaların adı genellikle anlamsız harf ve rakamlardan oluşur. Dosyayı kaydederken adını değiştirmek kısa bir iştir ve sonradan her dosyayı tek tek açmanızı önler.",
+        "Ada önce yılı, sonra ayı yazarsanız dosyalar klasörde kendiliğinden tarih sırasına dizilir. Baştaki tarih, ödemenin yapıldığı gün değil, kiranın ait olduğu ay olsun. Ocak kirası aralık sonunda yatırılmış olabilir; siz onu ocak olarak ararsınız.",
+        "Hangi kalıbı seçerseniz seçin, bütün dairelerde aynısını kullanın."
+      ],
+      "list": [
+        "**Tam ödeme:** 2026-03_daire4_kira.pdf",
+        "**İki parça halinde ödeme:** 2026-03_daire4_kira_1.pdf ve 2026-03_daire4_kira_2.pdf",
+        "**Aidat:** 2026-03_daire4_aidat.pdf",
+        "**Elden ödeme makbuzu:** 2026-03_daire4_kira_makbuz.jpg",
+        "**Depozito:** 2026-03_daire4_depozito.pdf"
+      ]
+    },
+    {
+      "h2": "Tek dekontta birkaç ay veya eksik tutar varsa",
+      "paragraphs": [
+        "Kiracı iki ayın kirasını tek seferde gönderdiyse dosya adına iki ayı da yazın: \"2026-03_2026-04_daire4_kira.pdf\". Aynı dosyayı iki kez kopyalamak, sonradan iki ayrı ödeme varmış gibi görünmesine yol açabilir.",
+        "Eksik gelen ödemede dekont tek başına yeterli bilgi vermez, çünkü kalan borcu göstermez. Kalan tutarı ödeme kaydınızda tutun; ayrıntısını [kısmi kira ödemesinde kalan borç takibi](/blog/kismi-kira-odemesi-kalan-borc-takibi) yazımızda anlattık.",
+        "Açıklaması boş bir dekont geldiyse kiracıya hangi ay için olduğunu yazılı sorun ve cevabını da saklayın. Bu yazışma için hazır metinleri [kira makbuzu ve ödeme teyidi örneklerinde](/blog/kiraciya-odeme-teyidi-makbuz-ve-mesaj) bulabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Arşiv ile ödeme kaydı birbirini tamamlar",
+      "paragraphs": [
+        "Klasördeki dekontlar \"ne geldi?\" sorusunu cevaplar, \"ne gelmedi?\" sorusunu cevaplamaz. Gelmeyen bir kiranın dekontu da olmaz. Bu yüzden dekont arşivinin yanında her ayın beklenen ve ödenen tutarını gösteren bir kayıt gerekir.",
+        "Bu kaydı bir tabloda ya da Kira Asistan gibi bir kira takip uygulamasında tutabilirsiniz. Uygulamada geciken ödemeleri ve kiracının cari hesabını görür, kapanmış görünen her ay için klasörde bir belge olup olmadığına bakarsınız."
+      ]
+    },
+    {
+      "h2": "Kiracı çıktığında klasörü nasıl kapatmalı?",
+      "paragraphs": [
+        "Kiracı daireden ayrıldığında klasörü silmeyin, kapatın. Son ayın dekontunu, depozito iadesinin belgesini ve teslim tutanağını ekledikten sonra klasör adının sonuna çıkış ayını yazabilirsiniz. Depozito için [depozito teslim ve iade tutanağı](/sablonlar/depozito-teslim-iade-tutanagi) örneğini kullanabilirsiniz.",
+        "Kapatmadan önce ilk aydan son aya kadar bütün dönemleri sırayla gözden geçirin. Belgesi olmayan bir ay varsa kiracıyla iletişiminiz sürerken sorun; taşındıktan sonra ulaşmak zorlaşabilir. Açık bir borç veya anlaşmazlık varsa belgeleri olduğu gibi koruyun ve atacağınız adımlar için bir avukata danışın."
+      ]
+    },
+    {
+      "h2": "Yedekleme ve gizlilik",
+      "paragraphs": [
+        "Arşivin tek kopyası telefonunuzdaysa arşiviniz telefonun ömrü kadardır. Bir kopyayı bilgisayarda veya güvendiğiniz bir bulut hesabında, bir kopyayı da harici bir diskte tutabilirsiniz. Arada bir eski bir dosyayı açıp yedeğin gerçekten çalıştığını kontrol edin.",
+        "Dekontlarda ad, hesap numarası ve tutar gibi kişisel bilgiler bulunur. Klasörü herkese açık bir bağlantıyla paylaşmayın, bulut hesabınızda güçlü bir parola kullanın. Ofiste çalışıyorsanız klasöre yalnızca işi gereği ihtiyacı olan kişiler erişsin.",
+        "Bankanızın eski işlemleri her zaman aynı kolaylıkla göstereceğini de varsaymayın. Hesap kapanabilir ya da banka değişebilir. Dekontu veya hesap dökümünü zamanında indirmek daha güvenlidir."
+      ]
+    },
+    {
+      "h2": "Ayda bir kez yapılacak kontrol",
+      "paragraphs": [
+        "Dekontları geldikçe kaydedin, kontrolü ise ayda bir kez topluca yapın. Eksik bir belgeyi aynı ay içinde kiracıdan istemek, bir yıl sonra istemekten çok daha kolaydır.",
+        "Geçmiş aylar dağınıksa hepsini bir günde toplamaya çalışmayın. Bu aydan itibaren yeni düzeni uygulayın, eski ayları geriye doğru parça parça tamamlayın. Yıl kapanırken yapılacak daha geniş kontrol için [yıl sonu tahsilat kontrolü](/blog/kira-tahsilatinda-yil-sonu-kontrolu) yazımıza bakabilirsiniz."
+      ],
+      "list": [
+        "Ay içinde gelen her ödemeyi hesap hareketlerinden doğrulayın.",
+        "Her ödeme için klasörde bir dekont veya makbuz olduğunu kontrol edin.",
+        "Sohbette veya galeride kalan belgeleri doğru klasöre taşıyın.",
+        "Dosya adlarını kalıba göre düzeltin.",
+        "Eksik belge varsa kiracıdan isteyin veya bankanızdan indirin.",
+        "Yedek kopyayı güncelleyin."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kira dekontları kaç yıl saklanmalı?",
+      "a": "Süre, belgenin vergi için mi yoksa olası bir uyuşmazlık için mi saklandığına göre değişebilir. Kiracı çıktı diye belgeleri hemen silmeyin. Kendi durumunuzdaki süre için bir mali müşavire ve avukata danışın."
+    },
+    {
+      "q": "Dekontun ekran görüntüsü yeterli olur mu?",
+      "a": "Ekran görüntüsü hiç belge olmamasından iyidir, ancak bankadan indirilen PDF daha okunaklı ve eksiksizdir. Mümkünse kiracıdan PDF isteyin, ayrıca kendi hesap hareketlerinizi de saklayın."
+    },
+    {
+      "q": "Kiracı dekont göndermezse ne yapabilirim?",
+      "a": "Para hesabınıza geçtiyse işlemi kendi banka hareketlerinizden görebilir ve hesap dökümünü arşivleyebilirsiniz. Ödemenin hangi aya ait olduğu belli değilse kiracıya kısa bir mesajla sorup cevabını saklayın."
+    },
+    {
+      "q": "Dekont geldi ama para hesabımda görünmüyor, ne yapmalıyım?",
+      "a": "Dekonttaki tarihi, alıcı hesabı ve işlem durumunu kontrol edin. İşlem ileri tarihli olabilir ya da henüz tamamlanmamış olabilir. Para hesaba geçmeden ödemeyi alındı olarak kaydetmeyin; durum netleşmezse bankanızla görüşün."
+    },
+    {
+      "q": "Kağıt makbuzları tarayınca asıllarını atabilir miyim?",
+      "a": "Atmamanızı öneririz. Taranmış kopya aramayı kolaylaştırır, ancak imzalı bir belgenin aslı bir uyuşmazlıkta önem taşıyabilir. Asılları tarih sırasıyla bir dosyada tutun."
+    },
+    {
+      "q": "Kiracı da dekontlarını saklamalı mı?",
+      "a": "Evet, ödemeyi yaptığını göstermek bakımından kiracının da kendi arşivini tutması yararlıdır. İki tarafın kaydı da düzenli olduğunda bir karışıklık belgeler karşılaştırılarak daha kolay çözülür."
+    }
+  ],
+  "legal": true
+}
