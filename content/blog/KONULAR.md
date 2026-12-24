@@ -36,7 +36,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Eşyalı daire kiralarken demirbaş listesi ve teslim kaydı (esyali-daire-demirbas-listesi-ve-teslim-kaydi)
 - [x] Ortak mülkiyetli dairelerde kira gelirinin paylaşımı ve takibi (ortak-mulkiyetli-dairede-kira-geliri-paylasimi)
 - [x] Kiracıya ödeme teyidi vermek: makbuz, mesaj ve kayıt düzeni (kiraciya-odeme-teyidi-makbuz-ve-mesaj)
-- [ ] Kiracıdan alınan ödeme dekontlarını düzenli arşivlemek
+- [x] Kiracıdan alınan ödeme dekontlarını düzenli arşivlemek (kira-dekontlari-nasil-arsivlenir)
 - [ ] Daire bazında gelir-gider takibi: kira, aidat, bakım ve vergi kalemleri
 - [ ] Kiracı vefat ettiğinde ya da iletişim kesildiğinde ev sahibinin kayıt düzeni
 - [ ] Kira tahsilatında ay sonu kapanışı: tahsil edilen, bekleyen ve geciken ödemeler
