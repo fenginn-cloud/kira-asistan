@@ -1,0 +1,122 @@
+{
+  "slug": "daire-bazinda-gelir-gider-takibi",
+  "date": "2026-12-25",
+  "title": "Daire Bazında Gelir Gider Takibi: Kalemler ve Örnek",
+  "description": "Kiralık dairede gelir gider takibi nasıl yapılır? Kira, aidat, bakım ve vergi kalemlerini ayırma, basit tablo düzeni ve iki daireli örnek hesap.",
+  "h1": "Daire Bazında Gelir Gider Takibi: Kira, Aidat, Bakım ve Vergi Kalemleri",
+  "intro": "Kirası daha yüksek olan daire, size her zaman daha çok para bırakmaz. Bir ay boş kalan, boyası yenilenen ve kombisi bakım isteyen bir daire, yıl sonunda daha düşük kiralı komşusunun gerisine düşebilir. Bunu görmek için **daire bazında gelir gider takibi** yapmanız, yani her dairenin tahsilatını ve masrafını kendi hesabında toplamanız gerekir. Aşağıda hangi kalemleri ayıracağınızı, tabloyu nasıl kuracağınızı ve sonucu nasıl okuyacağınızı bir örnekle bulacaksınız.",
+  "sections": [
+    {
+      "h2": "Gelir tarafına ne yazılır, ne yazılmaz?",
+      "paragraphs": [
+        "Gelir satırına sözleşmedeki kirayı değil, o ay gerçekten tahsil ettiğiniz tutarı yazın. Kiracı 20.000 TL yerine 15.000 TL gönderdiyse o ayın geliri 15.000 TL'dir; kalan 5.000 TL açık borç olarak ayrı durur. Kalan kısmın takibini [kısmi kira ödemesi yazımızda](/blog/kismi-kira-odemesi-kalan-borc-takibi) anlattık.",
+        "Hesabınıza giren her para gelir değildir. En çok karışan iki kalem depozito ve aidattır. Depozito, koşulları oluştuğunda kiracıya geri verilecek bir güvencedir; gelir sütununa yazarsanız dairenin yılı olduğundan iyi görünür.",
+        "Aidatta ise paranın yoluna bakın. Kiracı aidatı doğrudan yönetime ödüyorsa sizin tablonuza girmez. Size ödüyor, siz yönetime aktarıyorsanız hem girişi hem çıkışı yazın ki ikisi birbirini götürsün. Ayrıntılı düzen için [aidat ve kirayı ayrı takip etme](/blog/aidat-ve-kira-ayri-ayri-nasil-takip-edilir) rehberine bakabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Gider kalemlerini beş başlıkta toplayın",
+      "paragraphs": [
+        "Çok ayrıntılı bir kategori listesi birkaç ay sonra doldurulmaz hale gelir. Çoğu ev sahibi için şu beş başlık yeterlidir:"
+      ],
+      "list": [
+        "**Aidat ve ortak giderler:** Daire boşken ödediğiniz aidat ve yönetimin mal sahibinden istediği ödemeler.",
+        "**Bakım ve onarım:** Kombi bakımı, tesisat, batarya değişimi, usta ücreti.",
+        "**Yenileme:** Boya, parke, mutfak dolabı gibi seyrek yapılan büyük işler.",
+        "**Vergi ve sigorta:** Emlak vergisi, zorunlu deprem sigortası, varsa konut sigortası.",
+        "**Kiralama ve diğer:** İlan, emlakçı ücreti, temizlik, boş dönemde gelen faturalar."
+      ]
+    },
+    {
+      "h2": "Kimin ödeyeceği belli olmayan masraflar",
+      "paragraphs": [
+        "Bir masrafın size mi kiracıya mı ait olduğu; sözleşmeye, masrafın türüne ve kullanım durumuna göre değişebilir. Tabloda pratik kural şudur: gideri, parası sizin cebinizden çıktığında yazın. Kiracı bir işi yaptırıp tutarını kiradan düştüyse, kirayı tam tahsil edilmiş, düşülen tutarı da gider olarak gösterin. Böylece kira eksik ödenmiş gibi görünmez.",
+        "Bu tür mahsupları yazılı bir mesajla teyit edin ve faturasını isteyin. [Arıza ve tamir taleplerini kayıt altına alma](/blog/kiraci-ariza-ve-tamir-taleplerini-kayit-altina-almak) yazısındaki düzen burada işinizi görür. Masrafın kime ait olduğu konusunda anlaşamıyorsanız bir avukata danışın."
+      ]
+    },
+    {
+      "h2": "Tabloyu kurmak: her harcama bir satır",
+      "paragraphs": [
+        "Her daire için ayrı dosya açmak yerine tek bir liste tutun ve daire adını bir sütuna yazın. Sonradan daireye, aya ya da kaleme göre süzmek kolay olur. Bir satırda şu bilgiler bulunsun:"
+      ],
+      "list": [
+        "Tarih",
+        "Daire (her seferinde aynı yazımla, ör. “Çınar Apt. D:6”)",
+        "Tür: gelir ya da gider",
+        "Kalem: kira, aidat, bakım, yenileme, vergi ve sigorta, diğer",
+        "Tutar",
+        "Kısa açıklama (ör. “banyo bataryası değişti”)",
+        "Belge: fatura, dekont ya da makbuzun dosya adı"
+      ]
+    },
+    {
+      "h2": "Birden fazla daireyi ilgilendiren giderleri bölmek",
+      "paragraphs": [
+        "Usta aynı gün iki dairenizin kombisine baktı ve tek fatura kesti. Böyle bir gideri tek daireye yazarsanız o daire haksız yere pahalı görünür. İşler birbirine benziyorsa tutarı eşit bölün; biri belirgin biçimde büyükse ustadan iki işin fiyatını ayrı yazmasını isteyin.",
+        "Hangi yöntemi seçerseniz seçin, açıklamaya bir not düşün: “4.000 TL fatura, D:6 ve D:9 arasında eşit bölündü” gibi. Seneye aynı faturayı aynı şekilde bölmezseniz iki yılı karşılaştıramazsınız."
+      ]
+    },
+    {
+      "h2": "Örnek: iki dairenin bir yılı",
+      "paragraphs": [
+        "Aşağıdaki tutarlar yalnızca hesabı göstermek için seçilmiş varsayımsal rakamlardır. A dairesinin aylık kirası 20.000 TL, B dairesininki 18.000 TL olsun. A dairesi yıl içinde kiracı değiştirdi ve bir ay boş kaldı; B dairesinde aynı kiracı on iki ay oturdu.",
+        "Kirası aylık 2.000 TL daha düşük olan B dairesi, bu yıl 24.000 TL daha fazla bırakmış oldu. Tek yıla bakıp A dairesinin kötü bir yatırım olduğu sonucuna varmayın: giderinin 18.000 TL'si her yıl tekrarlanmayan boya işidir. Yenilemeyi ayrı bir başlıkta tutmanın faydası da burada ortaya çıkar."
+      ],
+      "list": [
+        "**A dairesi, gelir:** 11 ay × 20.000 TL = 220.000 TL.",
+        "**A dairesi, gider:** Boş ayın aidatı 1.500 TL, bakım ve onarım 5.500 TL, boya 18.000 TL, vergi ve sigorta 9.000 TL. Toplam 34.000 TL.",
+        "**A dairesi, kalan:** 186.000 TL; on iki aya bölünce ayda 15.500 TL.",
+        "**B dairesi, gelir:** 12 ay × 18.000 TL = 216.000 TL.",
+        "**B dairesi, gider:** Bakım 1.000 TL, vergi ve sigorta 5.000 TL. Toplam 6.000 TL.",
+        "**B dairesi, kalan:** 210.000 TL; on iki aya bölünce ayda 17.500 TL."
+      ]
+    },
+    {
+      "h2": "Vergi kalemlerini karıştırmayın",
+      "paragraphs": [
+        "Emlak vergisi belirli bir taşınmaz için ödenir, bu yüzden ilgili dairenin giderine yazılabilir. Kira geliriniz için ödediğiniz gelir vergisi ise sizin genel durumunuza göre hesaplanır. Onu tek bir daireye yüklemek yerine tablonun altında ayrı bir satırda tutmak daha sağlıklıdır.",
+        "Buradaki tablo dairenin size ne bıraktığını gösterir; vergi hesabı değildir. Yazdığınız her giderin beyanda dikkate alınacağını varsaymayın. Bunu mali müşavirinizle değerlendirin, hazırlık için de [vergi beyanı için kayıt tutma](/blog/kira-geliri-vergi-beyani-icin-kayit-tutma) yazımıza göz atın."
+      ]
+    },
+    {
+      "h2": "Ayda bir işleyin, yılda bir karar verin",
+      "paragraphs": [
+        "Harcamayı yaptığınız gün satırı girin, ay sonunda banka hareketleriyle karşılaştırın. Tek bir aya bakarak karar vermeyin; sigorta ya da boya gibi giderler o ayı olduğundan kötü gösterir. Asıl okuma on iki ayın toplamında yapılır.",
+        "Kira tarafını elle tutmak istemiyorsanız Kira Asistan'da tahsilatları, kısmi ödemeleri ve kalan borçları takip edebilirsiniz. Uygulamada ayrı bir gider defteri yoktur; bakım, vergi ve sigorta satırlarını kendi tablonuzda tutmanız gerekir. Yıl sonunda iki toplamı daire adına göre yan yana getirin ve şu sorulara bakın:"
+      ],
+      "list": [
+        "Aynı arıza için birden fazla kez para ödediniz mi? Tamir yerine değişim daha ucuza gelebilir.",
+        "Giderin büyük kısmı boş kalan aylardan mı geliyor? Öyleyse [boş daire süresini kısaltmanın yollarına](/blog/bos-daire-suresini-kisaltmanin-yollari) bakın.",
+        "Gelecek yıl bilinen büyük bir iş var mı? Her ay bir miktar ayırmaya şimdiden başlayın.",
+        "Belgesi eksik satır kaldı mı? Faturayı ustadan yıl bitmeden istemek daha kolaydır."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kiralık dairenin net geliri nasıl hesaplanır?",
+      "a": "Yıl içinde gerçekten tahsil ettiğiniz kiraları toplayın, aynı dönemde o daire için cebinizden çıkan giderleri düşün. Aylık ortalama için sonucu, boş aylar dahil on ikiye bölün. Bu hesap kendi takibiniz içindir, vergi hesabı yerine geçmez."
+    },
+    {
+      "q": "Depozito gelir olarak yazılır mı?",
+      "a": "Kendi takip tablonuzda depozitoyu kira gelirinden ayrı tutun, çünkü koşulları oluştuğunda kiracıya iade edilir. Çıkışta kesinti yaparsanız tutarını ve nedenini belgesiyle ayrıca kaydedin."
+    },
+    {
+      "q": "Kiracının ödediği aidatı gider tablosuna yazmalı mıyım?",
+      "a": "Kiracı doğrudan yönetime ödüyorsa yazmanız gerekmez. Aidat önce size geliyor, siz yönetime aktarıyorsanız hem girişi hem çıkışı yazın. Daire boşken kendi ödediğiniz aidat ise giderdir."
+    },
+    {
+      "q": "Kiracı tamir masrafını kiradan düştüyse nasıl kaydederim?",
+      "a": "O ayın kirasını tam gelir, düşülen tutarı da bakım gideri olarak iki ayrı satırda yazın. Faturayı saklayın ve mahsubu kiracıyla yazılı olarak teyit edin."
+    },
+    {
+      "q": "Büyük tadilatı tek ayın gideri olarak mı yazmalıyım?",
+      "a": "Ödemeyi yapıldığı tarihe yazın, ama bakım yerine yenileme başlığında tutun. Böylece yılları karşılaştırırken her yıl tekrarlanan giderlerle bir defalık işleri ayırabilirsiniz."
+    },
+    {
+      "q": "Kira Asistan'da gider takibi yapabilir miyim?",
+      "a": "Uygulamada ayrı bir gider defteri yoktur. Kira tahsilatını, kısmi ödemeleri, kalan borcu ve depozito kaydını takip edebilirsiniz; bakım, vergi ve sigorta gibi giderleri ayrı bir tabloda tutmanız gerekir."
+    }
+  ],
+  "legal": true
+}
