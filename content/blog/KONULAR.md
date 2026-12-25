@@ -37,8 +37,13 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Ortak mülkiyetli dairelerde kira gelirinin paylaşımı ve takibi (ortak-mulkiyetli-dairede-kira-geliri-paylasimi)
 - [x] Kiracıya ödeme teyidi vermek: makbuz, mesaj ve kayıt düzeni (kiraciya-odeme-teyidi-makbuz-ve-mesaj)
 - [x] Kiracıdan alınan ödeme dekontlarını düzenli arşivlemek (kira-dekontlari-nasil-arsivlenir)
-- [ ] Daire bazında gelir-gider takibi: kira, aidat, bakım ve vergi kalemleri
+- [x] Daire bazında gelir-gider takibi: kira, aidat, bakım ve vergi kalemleri (daire-bazinda-gelir-gider-takibi)
 - [ ] Kiracı vefat ettiğinde ya da iletişim kesildiğinde ev sahibinin kayıt düzeni
 - [ ] Kira tahsilatında ay sonu kapanışı: tahsil edilen, bekleyen ve geciken ödemeler
 - [ ] Aynı binada birden fazla daire: daire bazında doluluk ve tahsilat takibi
 - [ ] Kiracıyla yapılan sözlü anlaşmaları yazıya dökmek: neden ve nasıl
+- [ ] Kira sözleşmesine ek protokol nasıl hazırlanır: ödeme günü, kiracı ya da tutar değişikliği
+- [ ] Uzaktan ev sahipliği: başka şehirdeki kiralık daireyi takip etmek
+- [ ] Kiralık dairede abonelik devri: elektrik, su, doğalgaz ve sayaç kaydı
+- [ ] İşyeri kiralarında takip: konuttan farklı olarak kayda geçirilecek bilgiler
+- [ ] Kiralık dairenin yıllık bakım takvimi: hangi iş ne zaman planlanmalı
