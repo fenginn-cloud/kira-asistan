@@ -38,7 +38,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kiracıya ödeme teyidi vermek: makbuz, mesaj ve kayıt düzeni (kiraciya-odeme-teyidi-makbuz-ve-mesaj)
 - [x] Kiracıdan alınan ödeme dekontlarını düzenli arşivlemek (kira-dekontlari-nasil-arsivlenir)
 - [x] Daire bazında gelir-gider takibi: kira, aidat, bakım ve vergi kalemleri (daire-bazinda-gelir-gider-takibi)
-- [ ] Kiracı vefat ettiğinde ya da iletişim kesildiğinde ev sahibinin kayıt düzeni
+- [x] Kiracı vefat ettiğinde ya da iletişim kesildiğinde ev sahibinin kayıt düzeni (kiraci-vefat-ettiginde-veya-ulasilamadiginda)
 - [ ] Kira tahsilatında ay sonu kapanışı: tahsil edilen, bekleyen ve geciken ödemeler
 - [ ] Aynı binada birden fazla daire: daire bazında doluluk ve tahsilat takibi
 - [ ] Kiracıyla yapılan sözlü anlaşmaları yazıya dökmek: neden ve nasıl
