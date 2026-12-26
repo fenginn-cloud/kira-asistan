@@ -1,6 +1,7 @@
 {
   "_aciklama": "Anahtar = kira YENİLEME ayı (YYYY-AA). Değer = TÜFE 12 aylık ortalamalara göre değişim (%), yenileme ayından BİR ÖNCEKİ ayın verisi. Yeni aylar .github/workflows/kira-orani.yml ile her ay otomatik eklenir (scripts/seo/update-rates.js).",
   "oranlar": {
-    "2026-11": 31.23
+    "2026-11": 31.23,
+    "2026-12": 31.13
   }
 }
