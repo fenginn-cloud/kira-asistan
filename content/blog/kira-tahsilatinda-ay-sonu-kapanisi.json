@@ -1,0 +1,132 @@
+{
+  "slug": "kira-tahsilatinda-ay-sonu-kapanisi",
+  "date": "2026-12-27",
+  "title": "Kira Tahsilatında Ay Sonu Kapanışı Nasıl Yapılır?",
+  "description": "Kira tahsilatında ay sonu kapanışı nasıl yapılır? Tahsil edilen, bekleyen ve geciken ödemeleri ayırma, devreden borcu bulma ve örnek hesap.",
+  "h1": "Kira Tahsilatında Ay Sonu Kapanışı: Tahsil Edilen, Bekleyen ve Geciken Ödemeler",
+  "intro": "Ayın son günü banka hesabınıza baktınız ve 57.000 TL kira geldiğini gördünüz. Peki bu tutarın ne kadarı bu ayın kirası, ne kadarı eski borç? Kalan para gecikti mi, yoksa günü mü gelmedi? **Kira tahsilatında ay sonu kapanışı** bu soruların cevabını yazıp ayı kapatmaktır. Aşağıda kapanışı adım adım, beş dairelik bir örnek ve kendi kendini doğrulayan basit bir hesapla anlatıyoruz.",
+  "sections": [
+    {
+      "h2": "Kapanıştan önce üç durumu tanımlayın",
+      "paragraphs": [
+        "Kapanışta her kira tutarı üç durumdan birine girer. Aynı dairenin kirası ikiye de bölünebilir: yarısı tahsil edilmiş, yarısı gecikmiş olabilir. Bu yüzden daireleri değil, tutarları sınıflandırın."
+      ],
+      "list": [
+        "**Tahsil edilen:** Hesabınıza geçmiş ya da elden aldığınız tutar. Kiracının “gönderdim” demesi yetmez, parayı görmeniz gerekir.",
+        "**Bekleyen:** Henüz ödenmemiş ama ödeme günü de geçmemiş tutar.",
+        "**Geciken:** Ödeme günü geçtiği halde gelmemiş tutar. Kısmi ödemeden kalan kısım da buraya girer."
+      ]
+    },
+    {
+      "h2": "Adım 1: Kapanış gününü sabitleyin",
+      "paragraphs": [
+        "Kapanışı her ay aynı günde yapın; ayın son akşamı ya da yeni ayın ilk günü uygundur. Hangisini seçerseniz seçin, tabloya yalnızca ayın son gününe kadar gelen ödemeleri alın. Ayın 2'sinde gelen para önceki aya ait olsa bile yeni ayın tahsilatıdır; eski borcu yeni ayda kapatır.",
+        "Bu kural küçük görünür ama iki ayı karşılaştırabilmenizi sağlar. Kesim tarihi her ay kayarsa aynı ödeme iki aya birden yazılabilir ya da hiçbirine yazılmaz.",
+        "Ödeme günleri aya yayılmışsa ay içindeki kontrolleri kapanışa bırakmayın. Bunun için [ödeme gününe göre tahsilat düzeni](/blog/kira-odeme-gunune-gore-tahsilat-duzeni) yazımızdaki gruplamayı kullanabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Adım 2: Beklenen kirayı yazın",
+      "paragraphs": [
+        "Her dolu daire için o ay ödenmesi gereken kirayı listeleyin ve toplayın. Kira artışı o ay başladıysa yeni tutarı yazın. Boş daireyi sıfır tutarla listede bırakın; böylece unutulmuş bir satır mı, boş daire mi olduğu belli olur.",
+        "Önceki aydan kalan borçları bu toplama katmayın. Onlar ayrı bir “devreden borç” sütununda dursun. İkisini karıştırırsanız bu ayın tahsilatının iyi mi kötü mü gittiğini anlayamazsınız."
+      ]
+    },
+    {
+      "h2": "Adım 3: Gelen her parayı ait olduğu yere dağıtın",
+      "paragraphs": [
+        "Banka hareketlerini ve elden alınan ödemeleri tek tek geçin. Her girişin yanına hangi daireye ve hangi aya ait olduğunu yazın. Kiracı açıklama yazmadıysa ve eski borcu da varsa tahmin yürütmeyin; hangi ay için ödediğini kısa bir mesajla sorun, cevabı saklayın.",
+        "Kira dışı girişleri de ayırın. Depozito ve sizin aracılığınızla yönetime giden aidat, kira tahsilatı değildir. Gelecek ayın peşin ödenen kirasını ise ayrıca not edin ve o aya sayın."
+      ]
+    },
+    {
+      "h2": "Kapanış tablosunda hangi sütunlar olmalı?",
+      "paragraphs": [
+        "Tabloda her daire bir satır olsun. Aşağıdaki sütunlar, hem ayın sonucunu görmeye hem de gelecek ayı doğru yerden başlatmaya yeter. Her ay aynı sütun sırasını koruyun; geçen ayın son sütunu, yeni ayın ilk tutar sütununa olduğu gibi taşınır."
+      ],
+      "list": [
+        "Daire, kiracı ve ödeme günü",
+        "Önceki aydan devreden borç",
+        "Bu ayın kirası",
+        "Bu ayın kirasına sayılan ödeme",
+        "Eski borca sayılan ödeme",
+        "Bekleyen tutar",
+        "Geciken tutar",
+        "Gelecek aya devreden toplam",
+        "Not: konuşulan tarih, kiracının açıklaması ya da yapılacak iş"
+      ]
+    },
+    {
+      "h2": "Örnek: beş dairelik bir ay sonu kapanışı",
+      "paragraphs": [
+        "Aşağıdaki tutarlar yalnızca hesabı göstermek için seçilmiş varsayımsal rakamlardır. Kapanış ayın 30'unda, son gün akşamı yapılıyor. Önceki aydan devreden tek borç, D:5'in 9.000 TL'si.",
+        "Bu ayın beklenen kirası 100.000 TL. Tahsil edilen 51.000 TL, geciken 30.000 TL, bekleyen 19.000 TL; üçünün toplamı yine 100.000 TL. Hesaba giren kira parası ise 57.000 TL, çünkü 6.000 TL'si eski borca ait."
+      ],
+      "list": [
+        "**D:1:** Kira 20.000 TL, tamamı geldi. Tahsil edilen 20.000 TL.",
+        "**D:2:** Kira 18.000 TL, ödeme günü ayın 5'i, 10.000 TL geldi. Tahsil edilen 10.000 TL, geciken 8.000 TL.",
+        "**D:3:** Kira 22.000 TL, ödeme günü ayın 25'i, ödeme yok. Geciken 22.000 TL.",
+        "**D:4:** Kira 19.000 TL, ödeme günü ayın 30'u, henüz gelmedi. Bekleyen 19.000 TL.",
+        "**D:5:** Kira 21.000 TL, tamamı geldi; ayrıca eski borcun 6.000 TL'si ödendi. Eski borçtan 3.000 TL kaldı."
+      ]
+    },
+    {
+      "h2": "Adım 4: Kapanışı tek bir hesapla doğrulayın",
+      "paragraphs": [
+        "Kapanışın tuttuğunu anlamak için şu eşitliğe bakın: **önceki aydan devreden borç + bu ayın kirası − bu ay gelen kira parası = gelecek aya devreden tutar**. Peşin ödemeleri bu hesabın dışında, ayrı bir satırda tutun.",
+        "Örnekte 9.000 + 100.000 − 57.000 = 52.000 TL çıkar. Daire daire topladığınızda da aynı sonucu bulmalısınız: 30.000 TL geciken, 19.000 TL bekleyen ve 3.000 TL eski borç, toplam 52.000 TL.",
+        "İki sonuç farklıysa ayı kapatmayın ve önce şu olasılıklara bakın:"
+      ],
+      "list": [
+        "Bir ödeme iki kez ya da yanlış daireye işlenmiştir.",
+        "Depozito veya aidat, kira gibi yazılmıştır.",
+        "Artış başlamış ama beklenen kira eski tutarda kalmıştır.",
+        "Eski borca sayılan ödeme, bu ayın kirasından da düşülmüştür.",
+        "Elden alınan bir ödeme listeye hiç girmemiştir."
+      ]
+    },
+    {
+      "h2": "Adım 5: Açık kalan her tutara bir sonraki adımı yazın",
+      "paragraphs": [
+        "Kapanış, borç listesini çıkarınca bitmez. Her açık tutarın yanında yapılacak iş ve tarih bulunsun. Örnekteki D:4 için bir iki gün sonra hesaba bakmak yeterli olabilir. D:2'ye kalan tutarı, D:3'e ise ödemenin tamamını soran bir mesaj gerekir.",
+        "Mesajda toplam borcu tek rakam olarak vermek yerine ayları ayrı yazın: “Kasım kirasından 8.000 TL kaldı” gibi. Hazır metinler için [kira hatırlatma mesajı örneklerine](/blog/kira-hatirlatma-mesaji-ornekleri) bakabilirsiniz.",
+        "Aynı kiracı art arda birkaç kapanışta geciken listesindeyse mesajı yinelemek yerine [kiracı kirayı geç ödüyorsa ne yapmalı](/blog/kiraci-kirayi-gec-oduyor-ne-yapmali) yazımızdaki adımlara geçin. Hukuki bir yola başvurmadan önce bir avukata danışın."
+      ]
+    },
+    {
+      "h2": "Adım 6: Ayı kapatın ve geriye dönük değiştirmeyin",
+      "paragraphs": [
+        "Hesap tuttuğunda tablonun o günkü halini tarihiyle saklayın. Sonradan gelen ödemeyi eski ayın tahsilat toplamına eklemeyin; geldiği tarihle kaydedip ait olduğu borçtan düşün. Eski bir kayıt hatası bulursanız düzeltin, yanına ne zaman ve neden düzelttiğinizi not edin.",
+        "Bu işi elle yapmak istemiyorsanız Kira Asistan'da tahsilatları, kısmi ödemeleri, geciken ve yaklaşan ödemeleri takip edebilir, yanlış işlenen bir tahsilatı geri alabilirsiniz. Banka hareketleriyle karşılaştırmayı yine sizin yapmanız gerekir.",
+        "Emlak ofisiyseniz kapanış tablosu, [mülk sahibine aylık kira raporunun](/blog/mulk-sahibine-aylik-kira-raporu-nasil-hazirlanir) da kaynağıdır. Raporu kapanıştan sonra hazırlayın ki mülk sahibine giden rakam ertesi gün değişmesin. On iki ayı bu şekilde kapattığınızda [yıl sonu kontrolü](/blog/kira-tahsilatinda-yil-sonu-kontrolu) de çok daha kısa sürer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kira tahsilatında ay sonu kapanışı ne demek?",
+      "a": "O ay beklenen kirayı, gelen ödemeleri ve açık kalan tutarları karşılaştırıp gelecek aya devreden borcu kesinleştirmektir. Amaç her tutarın tahsil edilen, bekleyen ya da geciken olarak yerini bulmasıdır."
+    },
+    {
+      "q": "Bekleyen ödeme ile geciken ödeme arasındaki fark nedir?",
+      "a": "Bekleyen ödemenin günü henüz geçmemiştir, geciken ödemenin günü geçmiştir. Bu ayrım kendi takibiniz içindir; gecikmenin hukuki sonuçları sözleşmenize ve somut duruma göre değişebilir, bu konuda bir avukata danışın."
+    },
+    {
+      "q": "Yeni ayın ilk günlerinde gelen kira hangi aya yazılır?",
+      "a": "Ödemenin ait olduğu ay ile geldiği tarihi ayrı ayrı kaydedin. Para yeni ayın tahsilatında görünür, ama önceki ayın borcunu kapatır. Böylece kapattığınız ayın toplamı değişmez."
+    },
+    {
+      "q": "Kiracı hangi ay için ödediğini yazmadıysa ne yapmalıyım?",
+      "a": "Birden fazla açık ay varsa kiracıya yazılı olarak sorun ve cevabını saklayın. Anlaşmazlık çıkarsa ödemenin hangi borca sayılacağı hukuki bir konudur; bir avukattan görüş alın."
+    },
+    {
+      "q": "Depozito ay sonu tahsilatına dahil edilir mi?",
+      "a": "Hayır. Depozito kira değildir, ayrı kaydedilmelidir. Kira toplamına eklerseniz o ayın tahsilatı olduğundan yüksek görünür ve kapanış hesabı tutmaz."
+    },
+    {
+      "q": "Tek dairem var, yine de ay sonu kapanışı yapmalı mıyım?",
+      "a": "Kısa bir kontrol yeterlidir: beklenen kira, gelen tutar, varsa kalan borç ve ödeme tarihi. Bu dört bilgiyi her ay yazmak, aylar sonra çıkabilecek bir borç tartışmasında işinizi kolaylaştırır."
+    }
+  ],
+  "legal": true
+}
