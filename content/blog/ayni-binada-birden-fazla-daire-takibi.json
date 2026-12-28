@@ -1,0 +1,130 @@
+{
+  "slug": "ayni-binada-birden-fazla-daire-takibi",
+  "date": "2026-12-28",
+  "title": "Aynı Binada Birden Fazla Daire: Doluluk ve Tahsilat Takibi",
+  "description": "Aynı binadaki kiralık dairelerin doluluk ve tahsilat takibi nasıl yapılır? Daire listesi, karışan havaleler ve sekiz dairelik bir örnek hesap.",
+  "h1": "Aynı Binada Birden Fazla Dairenin Doluluk ve Tahsilat Takibi",
+  "intro": "Bir apartmanın tamamı ya da birkaç dairesi sizinse adresler aynıdır, kiralar birbirine yakındır, kiracılar da birbirini tanır. Takibi zorlaştıran da bu benzerliktir: 20.000 TL'lik bir havale geldiğinde üç daireden hangisine ait olduğunu anlamak zaman alabilir. Aşağıda bina için sağlam bir daire listesi kurmayı, doluluk ile tahsilatı ayrı ayrı ölçmeyi ve aynı binaya özgü karışıklıkları önlemeyi örnekle anlatıyoruz.",
+  "sections": [
+    {
+      "h2": "Binanın daire listesini bir kez, doğru çıkarın",
+      "paragraphs": [
+        "Listeye yalnızca kiradaki daireleri değil, binada size ait olan her bölümü yazın. Kendi oturduğunuz daire, boş duran zemin kat ya da kiraya verdiğiniz depo listede yoksa doluluk hesabı baştan yanlış çıkar.",
+        "Daire adlarında tek bir yazım seçin. Aynı yer bir kayıtta “D:3”, diğerinde “2. kat sağ”, bir başkasında “Ayşe Hanım'ın dairesi” diye geçiyorsa kayıtları birleştiremezsiniz. Kiracı değişir, daire numarası kalır; bu yüzden ana kayıt numara üzerinden yürüsün.",
+        "Kapıdaki numara ile resmi kayıtlardaki numara farklı olabilir. Böyle bir fark varsa ikisini de not edin ve sözleşmede hangisinin yazdığını belirtin. Her daire için şu bilgiler yeterlidir:"
+      ],
+      "list": [
+        "Blok (varsa), kat ve daire numarası",
+        "Durum: dolu, boş ya da kiraya kapalı (kendi kullanımınız, tadilat gibi)",
+        "Durumun başladığı tarih",
+        "Kiracı, aylık kira ve ödeme günü",
+        "Sözleşmenin başlangıç ve bitiş tarihi",
+        "Daireye bağlı ek alanlar: depo, otopark yeri, bahçe"
+      ]
+    },
+    {
+      "h2": "Dolulukla tahsilatı ayrı ölçün",
+      "paragraphs": [
+        "Binadan bu ay beklediğinizden az para geldiyse iki farklı neden olabilir: daire boştur ya da daire doludur ama kira eksik gelmiştir. Birincisinin çözümü ilan ve gösterimdir, ikincisinin çözümü kiracıyla görüşmektir. Tek bir toplam rakama bakarsanız ikisini ayıramazsınız.",
+        "Bunun için iki basit oran kullanın. Kiraya kapalı daireleri doluluk hesabına katmayın, boş daireleri de tahsilat hesabına eklemeyin."
+      ],
+      "list": [
+        "**Doluluk oranı:** dolu daire sayısı ÷ kiraya verilebilir daire sayısı",
+        "**Tahsilat oranı:** bu ayın kirası için gelen ödeme ÷ dolu dairelerin toplam kirası"
+      ]
+    },
+    {
+      "h2": "Örnek: sekiz dairelik bir binanın bir ayı",
+      "paragraphs": [
+        "Aşağıdaki tutarlar yalnızca hesabı göstermek için seçilmiş varsayımsal rakamlardır. Sekiz dairenin tamamı aynı kişiye ait. Mülk sahibi D:1'de oturduğu için kiraya verilebilir daire sayısı yedidir.",
+        "Yedi dairenin altısı dolu, yani doluluk yaklaşık %86. Dolu dairelerin toplam kirası 120.000 TL, gelen ödeme 110.000 TL, yani tahsilat yaklaşık %92. Bina tam dolu olsa ve herkes ödese 140.000 TL gelecekti. Aradaki 30.000 TL'nin 20.000 TL'si boş daireden, 10.000 TL'si eksik ödemeden kaynaklanıyor.",
+        "Bu ayrımı yaptığınızda öncelik de belli olur: D:5 için bir mesaj, D:6 için ise ilan gerekiyor."
+      ],
+      "list": [
+        "**D:1:** Mülk sahibi oturuyor, hesaba katılmıyor.",
+        "**D:2:** Kira 20.000 TL, tamamı geldi.",
+        "**D:3:** Kira 20.000 TL, tamamı geldi.",
+        "**D:4:** Kira 21.000 TL, tamamı geldi.",
+        "**D:5:** Kira 19.000 TL, 9.000 TL geldi, 10.000 TL eksik.",
+        "**D:6:** Boş, istenen kira 20.000 TL.",
+        "**D:7:** Kira 22.000 TL, tamamı geldi.",
+        "**D:8:** Kira 18.000 TL, tamamı geldi."
+      ]
+    },
+    {
+      "h2": "Benzer tutarlı havaleleri karıştırmayın",
+      "paragraphs": [
+        "Örnekteki D:2 ve D:3 aynı kirayı ödüyor. Hesaba yalnızca “kira” açıklamasıyla 20.000 TL gelirse, üstelik gönderen kiracının eşi ya da kardeşiyse, ödemeyi yanlış daireye işlemek çok kolaydır. Sonuçta borcu olmayan kiracıya hatırlatma gider, borcu olan fark edilmez.",
+        "Kiracılardan havale açıklamasına daire numarasını ve ayı yazmalarını isteyin: “D:3 Aralık 2026 kira” gibi. Emin olmadığınız ödemeyi tahminle işlemeyin; dekontu isteyin ya da gönderene sorun. Dekontları daireye göre saklamak için [kira dekontları nasıl arşivlenir](/blog/kira-dekontlari-nasil-arsivlenir) yazımızdaki klasör düzenini kullanabilirsiniz."
+      ],
+      "list": [
+        "Ödemeyi kiracı adıyla değil, önce daire numarasıyla eşleştirin.",
+        "Kiracı adına başkası ödüyorsa o kişinin adını daire kaydına not edin.",
+        "Yanlış daireye işlenen ödemeyi iki dairede birden düzeltin."
+      ]
+    },
+    {
+      "h2": "Aynı binada sık görülen özel durumlar",
+      "paragraphs": [
+        "**Kiracı başka daireye geçiyor.** D:4'teki kiracı D:6'ya taşınmak istiyorsa bunu numara değişikliği gibi kaydetmeyin. Eski dairede bir çıkış, yeni dairede bir giriş vardır: iki teslim, iki sayaç kaydı ve ayrıca konuşulması gereken bir depozito. Teslimleri [daire teslim tutanağı](/sablonlar/daire-teslim-tutanagi) ile belgeleyin; sözleşmenin nasıl düzenleneceği konusunda bir avukata danışın.",
+        "**Bir kiracı iki yer kiralıyor.** Kiracı daireyle birlikte depoyu da tutuyorsa iki tutarı ayrı yazın. Depoyu bıraktığında hangi rakamın düşeceği böylece tartışma konusu olmaz.",
+        "**Bir arıza birden fazla daireyi ilgilendiriyor.** Üst kattaki kaçak alt dairenin tavanına zarar verdiyse olayı iki dairenin kaydına da yazın. Ortak bir faturayı dairelere bölme yöntemini [daire bazında gelir gider takibi](/blog/daire-bazinda-gelir-gider-takibi) yazımızda anlattık."
+      ]
+    },
+    {
+      "h2": "Komşu kiracılarla iletişimde ölçüyü koruyun",
+      "paragraphs": [
+        "Aynı binadaki kiracılar kirayı, artışı ve tanınan kolaylıkları birbirleriyle konuşabilir. Farklı kira tutarlarının sebebi çoğu zaman basittir: sözleşme başka bir tarihte başlamıştır ya da daire yenilenmiştir. Bu sebebi daire kaydına yazarsanız soru geldiğinde tutarlı bir cevap verirsiniz.",
+        "Bir kiracının borcunu, gecikmesini ya da ödeme planını başka bir kiracıyla paylaşmayın. Bina için ortak bir mesaj grubu varsa orada su kesintisi veya asansör bakımı gibi konular kalsın; kira hatırlatmasını her kiracıya ayrı gönderin. Metin gerekiyorsa [kira hatırlatma mesajı örnekleri](/blog/kira-hatirlatma-mesaji-ornekleri) işinize yarar."
+      ]
+    },
+    {
+      "h2": "Sözleşme bitişlerini bina olarak görün",
+      "paragraphs": [
+        "Bütün sözleşmeler aynı ay başladıysa yenileme görüşmeleri, artış hesapları ve olası çıkışlar da aynı haftalara yığılır. İki üç dairenin birlikte boşalması hem geliri düşürür hem de kendi dairelerinizi ilanda birbirine rakip eder.",
+        "Daireleri sözleşme bitiş ayına göre sıralayıp yığılmayı önceden görün. Yeni kiracıyla sözleşme yaparken başlangıç tarihini buna göre konuşabilirsiniz. Artış tutarlarını her daire için kendi yenileme ayına göre [Kira Artış Hesaplama](/kira-artis-hesaplama) sayfasında hesaplayın; bir dairenin oranını bütün binaya uygulamayın."
+      ]
+    },
+    {
+      "h2": "Ayda bir bina kontrolü yapın",
+      "paragraphs": [
+        "Listeyi güncel tutmak için her taşınmayı olduğu gün, her ödemeyi geldiği gün işleyin. Ayda bir de binaya bütün olarak bakın. Tek aylık oran yanıltıcı olabileceği için yıl sonunda boş geçen ayları da sayın: kiraya verilebilir yedi daire yılda 84 daire-ay eder. Toplam dört ay boşluk yaşandıysa yıllık doluluk 80 ÷ 84, yani yaklaşık %95'tir.",
+        "Bu tabloyu elle tutmak istemiyorsanız Kira Asistan'da bina ve daire doluluğunu, geciken ve kısmi ödemeleri, her kiracının cari hesabını birlikte izleyebilirsiniz. Hangi aracı kullanırsanız kullanın, ay sonunda şu sorulara cevap verebilmelisiniz:"
+      ],
+      "list": [
+        "Hangi daireler boş ve ne zamandan beri?",
+        "Dolu dairelerden hangisinin kirası eksik ya da gecikmiş?",
+        "Hangi daireye ait olduğu belirsiz bir ödeme kaldı mı?",
+        "Önümüzdeki aylarda hangi sözleşmeler bitiyor?",
+        "Çıkacağını bildiren kiracı var mı, daire için hazırlık başladı mı?"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Binanın doluluk oranı nasıl hesaplanır?",
+      "a": "Dolu daire sayısını kiraya verilebilir daire sayısına bölün. Kendi oturduğunuz ya da kiraya kapattığınız daireleri hesaba katmayın. Örneğin kiraya verilebilir yedi dairenin altısı doluysa doluluk yaklaşık %86'dır."
+    },
+    {
+      "q": "Doluluk yüksekken kira geliri neden düşük kalır?",
+      "a": "Daire dolu olsa da kira eksik ya da geç gelmiş olabilir. Bu yüzden doluluk oranının yanında tahsilat oranına da bakın: bu ayın kirası için gelen ödemeyi dolu dairelerin toplam kirasına bölün."
+    },
+    {
+      "q": "Aynı tutarda gelen iki kiranın hangi daireye ait olduğunu nasıl anlarım?",
+      "a": "Kiracılardan havale açıklamasına daire numarasını ve ayı yazmalarını isteyin. Açıklama yoksa tahminle işlemeyin; gönderenin adına bakın, gerekirse dekontu isteyip teyit alın."
+    },
+    {
+      "q": "Kiracı aynı binada başka bir daireye geçerse ne yapmalıyım?",
+      "a": "Eski daire için çıkış, yeni daire için giriş kaydı açın. İki daireyi ayrı tutanakla teslim edin, sayaçları not edin ve depozitonun ne olacağını yazılı olarak netleştirin. Sözleşmenin düzenlenmesi için bir avukata danışın."
+    },
+    {
+      "q": "Aynı binadaki dairelerin kirası farklı olabilir mi?",
+      "a": "Uygulamada farklı olabilir; sözleşme tarihi, dairenin katı ve durumu tutarı etkileyebilir. Farkın nedenini daire kaydına yazın. Kira tutarı ya da artışı konusunda anlaşmazlık çıkarsa bir avukattan görüş alın."
+    },
+    {
+      "q": "Tadilattaki daire boş mu sayılmalı?",
+      "a": "Kiracı aramadığınız sürece onu kiraya kapalı olarak ayrı gösterebilirsiniz. Yine de tadilatın başladığı ve bittiği tarihi yazın; dairenin gelir getirmediği süre yıl sonu değerlendirmesinde görünsün."
+    }
+  ],
+  "legal": true
+}

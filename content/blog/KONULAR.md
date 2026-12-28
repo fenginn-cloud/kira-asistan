@@ -40,7 +40,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Daire bazında gelir-gider takibi: kira, aidat, bakım ve vergi kalemleri (daire-bazinda-gelir-gider-takibi)
 - [x] Kiracı vefat ettiğinde ya da iletişim kesildiğinde ev sahibinin kayıt düzeni (kiraci-vefat-ettiginde-veya-ulasilamadiginda)
 - [x] Kira tahsilatında ay sonu kapanışı: tahsil edilen, bekleyen ve geciken ödemeler (kira-tahsilatinda-ay-sonu-kapanisi)
-- [ ] Aynı binada birden fazla daire: daire bazında doluluk ve tahsilat takibi
+- [x] Aynı binada birden fazla daire: daire bazında doluluk ve tahsilat takibi (ayni-binada-birden-fazla-daire-takibi)
 - [ ] Kiracıyla yapılan sözlü anlaşmaları yazıya dökmek: neden ve nasıl
 - [ ] Kira sözleşmesine ek protokol nasıl hazırlanır: ödeme günü, kiracı ya da tutar değişikliği
 - [ ] Uzaktan ev sahipliği: başka şehirdeki kiralık daireyi takip etmek
