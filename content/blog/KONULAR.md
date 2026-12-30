@@ -42,8 +42,13 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kira tahsilatında ay sonu kapanışı: tahsil edilen, bekleyen ve geciken ödemeler (kira-tahsilatinda-ay-sonu-kapanisi)
 - [x] Aynı binada birden fazla daire: daire bazında doluluk ve tahsilat takibi (ayni-binada-birden-fazla-daire-takibi)
 - [x] Kiracıyla yapılan sözlü anlaşmaları yazıya dökmek: neden ve nasıl (kiraciyla-sozlu-anlasmayi-yaziya-dokmek)
-- [ ] Kira sözleşmesine ek protokol nasıl hazırlanır: ödeme günü, kiracı ya da tutar değişikliği
+- [x] Kira sözleşmesine ek protokol nasıl hazırlanır: ödeme günü, kiracı ya da tutar değişikliği (kira-sozlesmesi-ek-protokol-nasil-hazirlanir)
 - [ ] Uzaktan ev sahipliği: başka şehirdeki kiralık daireyi takip etmek
 - [ ] Kiralık dairede abonelik devri: elektrik, su, doğalgaz ve sayaç kaydı
 - [ ] İşyeri kiralarında takip: konuttan farklı olarak kayda geçirilecek bilgiler
 - [ ] Kiralık dairenin yıllık bakım takvimi: hangi iş ne zaman planlanmalı
+- [ ] Kiralık daire ilanı nasıl yazılır: bilgiler, fotoğraflar ve sık yapılan hatalar
+- [ ] Kiracılı daire satın alırken: sözleşme, depozito ve kira kayıtlarının devri
+- [ ] Kiracının fazla ya da mükerrer kira ödemesi: mahsup, iade ve kayıt
+- [ ] Kiralık daire anahtarlarının takibi: teslim, yedek anahtar ve kayıp durumu
+- [ ] Emlak ofisinde yeni danışmana kira takibini öğretmek: ilk hafta planı
