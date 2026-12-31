@@ -43,7 +43,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Aynı binada birden fazla daire: daire bazında doluluk ve tahsilat takibi (ayni-binada-birden-fazla-daire-takibi)
 - [x] Kiracıyla yapılan sözlü anlaşmaları yazıya dökmek: neden ve nasıl (kiraciyla-sozlu-anlasmayi-yaziya-dokmek)
 - [x] Kira sözleşmesine ek protokol nasıl hazırlanır: ödeme günü, kiracı ya da tutar değişikliği (kira-sozlesmesi-ek-protokol-nasil-hazirlanir)
-- [ ] Uzaktan ev sahipliği: başka şehirdeki kiralık daireyi takip etmek
+- [x] Uzaktan ev sahipliği: başka şehirdeki kiralık daireyi takip etmek (baska-sehirdeki-kiralik-daire-takibi)
 - [ ] Kiralık dairede abonelik devri: elektrik, su, doğalgaz ve sayaç kaydı
 - [ ] İşyeri kiralarında takip: konuttan farklı olarak kayda geçirilecek bilgiler
 - [ ] Kiralık dairenin yıllık bakım takvimi: hangi iş ne zaman planlanmalı
