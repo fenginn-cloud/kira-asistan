@@ -1,0 +1,121 @@
+{
+  "slug": "kiralik-dairede-abonelik-devri",
+  "date": "2027-01-01",
+  "title": "Kiralık Dairede Abonelik Devri Nasıl Yapılır?",
+  "description": "Kiralık dairede elektrik, su ve doğalgaz abonelik devri: kiracı girişinde ve çıkışında yapılacaklar, sayaç kaydı, son fatura ve boş dönem düzeni.",
+  "h1": "Kiralık Dairede Abonelik Devri: Elektrik, Su, Doğalgaz ve Sayaç Kaydı",
+  "intro": "Eski kiracı ayın 28'inde çıktı, yenisi 3'ünde girdi. İki hafta sonra bir elektrik faturası geldi ve iki kiracı da \"bu benim değil\" diyor. Teslim günü sayaçların fotoğrafı çekilmiş olsaydı konu birkaç dakikada kapanırdı. Kiralık dairede abonelik devri zor bir iş değildir; sorun genellikle kimin, neyi, hangi gün yapacağının konuşulmamasından çıkar.",
+  "sections": [
+    {
+      "h2": "Abonelik kimin adına olmalı?",
+      "paragraphs": [
+        "Uygulamada en temiz düzen, kiracının oturduğu sürece elektrik, su ve doğalgaz aboneliklerinin kendi adına olmasıdır. Faturayı tüketen kişi görür, öder ve itirazı varsa kendisi yapar.",
+        "Abonelik sizin adınızda kalırsa şirketin karşısındaki kişi de siz olursunuz. Ödenmeyen bir fatura size bildirilebilir; kiracıdan istemek ise ayrı bir iş hâline gelir. Önceki abonenin borcundan kimin sorumlu olduğu aboneliğin türüne ve olayın ayrıntısına göre değişebilir. Böyle bir borçla karşılaşırsanız ödemeden önce ilgili kuruma sorun, anlaşmazlık varsa bir avukata danışın.",
+        "Abonelik bilerek sizde kalacaksa, örneğin kısa süreli bir kiralamada, faturaların nasıl paylaşılacağını sözleşmeye yazın. Hangi faturanın dahil olduğu, ödemenin hangi gün yapılacağı ve dekontun nereye gönderileceği belli olsun."
+      ]
+    },
+    {
+      "h2": "Her daire için bir abonelik kartı hazırlayın",
+      "paragraphs": [
+        "Başvurularda çoğu zaman tesisat ya da abone numarası sorulur. Bu numara eski bir faturanın üzerindedir ve fatura genellikle eski kiracıda kalmıştır. Bilgileri bir kez toplayıp daire dosyasına koyarsanız her kiracı değişiminde yeniden aramazsınız.",
+        "Kartta şunlar bulunsun:"
+      ],
+      "list": [
+        "Elektrik, su ve doğalgaz için hizmet veren kurumun ya da şirketin adı",
+        "Her abonelik için faturada yazan tesisat veya sözleşme hesap numarası",
+        "Sayaçların seri numarası ve yeri (daire içi, kat boşluğu, bodrum)",
+        "Su ve doğalgaz vanalarının, elektrik sigortasının yeri",
+        "Aboneliğin şu an kimin adına olduğu ve başlangıç tarihi",
+        "Zorunlu deprem sigortası (DASK) poliçesinin numarası ve bitiş tarihi"
+      ]
+    },
+    {
+      "h2": "Kiracı çıkarken: önce sayaç, sonra kapatma",
+      "paragraphs": [
+        "Çıkış günü daireyi birlikte gezerken sayaçları da okuyun. Her sayacın fotoğrafında hem endeks hem seri numarası görünsün. Değerleri [daire teslim tutanağı](/sablonlar/daire-teslim-tutanagi) üzerine yazın ve iki taraf imzalasın.",
+        "Kiracı kendi adına olan aboneliği kendisi sonlandırır. Başvuru yolu, güvence bedelinin iadesi ve son faturanın ne zaman kesileceği kuruma göre değişir; kiracı bunu doğrudan kurumdan öğrenmelidir. Siz ondan iki şey isteyin: kapatma başvurusunun kaydı ve son faturanın ödendiğini gösteren belge.",
+        "Kapatma gününü teslimle uyumlu seçin. Elektrik teslimden önce kesilirse daireyi karanlıkta gezersiniz, kombiyi ve prizleri deneyemezsiniz. Sırayı şöyle kurabilirsiniz:"
+      ],
+      "list": [
+        "Teslim gününden önce kiracıya abonelikleri kapatması gerektiğini yazın.",
+        "Teslim günü kombi, musluk ve aydınlatmayı çalıştırarak kontrol edin.",
+        "Sayaçları okuyun, fotoğraflayın ve tutanağa yazın.",
+        "Kiracı, teslimden sonra kapatma başvurusunu yapsın ve kaydını size iletsin.",
+        "Son faturalar gelince ödeme belgelerini daire dosyasına ekleyin."
+      ]
+    },
+    {
+      "h2": "Son faturayı sayaç değeriyle paylaştırın",
+      "paragraphs": [
+        "Abonelik kiracı değişiminde kapatılmadıysa tek bir fatura iki kiracının tüketimini birden içerebilir. Burada gün sayısına göre bölmek yerine teslim günündeki endeksi kullanmak daha doğru sonuç verir.",
+        "Örnek: Su faturasının ilk endeksi 400, son endeksi 420 olsun. Eski kiracı çıkarken sayaç 412'yi gösteriyorsa 20 metreküplük tüketimin 12'si eski, 8'i yeni kiracıya aittir. Tutarı da yaklaşık olarak 12'ye 8 oranında paylaştırabilirsiniz. Faturada tüketime bağlı olmayan ya da kademeli hesaplanan kalemler varsa bunların nasıl bölüneceğini ayrıca konuşun.",
+        "Son fatura gelmeden depozitonun tamamını iade edip etmeyeceğiniz sözleşmenize ve duruma bağlıdır. Ödenmemiş fatura gerekçesiyle kesinti düşünüyorsanız belgesini saklayın ve tahmini rakamla hareket etmeyin. Genel çerçeveyi [depozito iadesi](/blog/depozito-iadesi-nasil-yapilir) yazımızda, kira ve diğer kalemlerin kapanışını [kiracı değişiminde cari hesap](/blog/kiraci-degisiminde-cari-hesap-ve-borc-kapanisi) yazımızda anlattık."
+      ]
+    },
+    {
+      "h2": "Daire boşken abonelik ne olacak?",
+      "paragraphs": [
+        "Yeni kiracı hemen girmiyorsa iki yol var: abonelikleri kapalı bırakmak ya da geçici olarak kendi adınıza açtırmak. Birkaç gün sonra yeni kiracı gelecekse kapalı kalması çoğu zaman sorun olmaz. Boya, tamirat ya da sık gösterim yapılacaksa elektrik ve suya ihtiyacınız olur.",
+        "Kendi adınıza açtırdığınızda boş dönemin faturası size aittir. Bu tutarı daire gideri olarak kaydedin; [daire bazında gelir gider takibi](/blog/daire-bazinda-gelir-gider-takibi) yapıyorsanız boş kalmanın gerçek maliyeti de görünür.",
+        "Suyu kullanmayacağınız günlerde daire vanasını kapatın. Kışın ısıtılmayan dairede tesisatın donma riskini de hesaba katın; bölgeniz soğuksa nasıl bir önlem alacağınızı bir tesisatçıya sorun."
+      ]
+    },
+    {
+      "h2": "Yeni kiracı girerken izlenecek sıra",
+      "paragraphs": [
+        "Yeni kiracının başvuru yapabilmesi için sizden bazı bilgilere ihtiyacı olur. Kurumlar genellikle kimlik, kira sözleşmesi, tesisat numarası ve DASK poliçesi bilgisi ister; güncel belge listesi için ilgili kurumun kendi kanalına bakılması gerekir. Sözleşmedeki adresin ve daire numarasının eksiksiz olması başvuruda işinizi kolaylaştırır. Hazır bir metne ihtiyacınız varsa [kira sözleşmesi örneği](/sablonlar/kira-sozlesmesi-ornegi) sayfasından başlayabilirsiniz.",
+        "Doğalgazı ayrıca düşünün. Gaz açılışı için randevu ve dairede birinin bulunması gerekebilir; tesisatta ya da cihazda bir eksik görülürse açılış gecikebilir. Kışın taşınan bir kiracı için bu, birkaç gün soğuk ev demektir. Başvurunun anahtar tesliminden önce yapılıp yapılamayacağını kiracıyla birlikte kuruma sorun."
+      ],
+      "list": [
+        "Abonelik kartındaki numaraları ve DASK bilgisini kiracıya yazılı gönderin.",
+        "DASK poliçesinin süresi dolduysa başvurudan önce yenileyin.",
+        "Anahtar tesliminde sayaçları yeniden okuyun ve tutanağa yazın.",
+        "Başvuru için makul bir tarih belirleyin ve bunu yazılı olarak teyit edin.",
+        "Kiracıdan yeni aboneliklerin başladığını gösteren birer belge isteyin.",
+        "Daire kartındaki abone adını ve başlangıç tarihini güncelleyin."
+      ]
+    },
+    {
+      "h2": "Kiracı aboneliği üzerine almıyorsa",
+      "paragraphs": [
+        "Bazen eski kiracının aboneliği açık kalır, yeni kiracı da faturayı onun adına ödemeye devam eder. Bir süre kimse şikâyet etmez. Ardından bir fatura atlanır ya da eski kiracı aboneliği kapatır ve daire bir sabah elektriksiz kalır.",
+        "Böyle bir durumda kiracıya kısa ve tarihli bir mesaj gönderin: \"Merhaba, elektrik ve su abonelikleri hâlâ önceki kiracının adına görünüyor. Bu hafta içinde kendi adınıza başvurup kaydını bana iletebilir misiniz? Tesisat numaraları aşağıda.\" Yanıtı ve tarihi daire dosyasına ekleyin.",
+        "Hizmeti kendiniz kestirmeye çalışmayın; kiracının oturduğu dairede bu adım hukuki sorun doğurabilir. Kiracı uzun süre işlem yapmıyorsa [yazılı bildirim](/blog/kiraciya-yazili-bildirim-nasil-yapilir) yapın ve sonraki adım için bir avukata danışın."
+      ]
+    },
+    {
+      "h2": "Abonelik, aidat ve kirayı birbirine karıştırmayın",
+      "paragraphs": [
+        "Kiracının kendi aboneliğine ödediği fatura sizin tahsilatınız değildir; kira hesabına yazılmaz. Merkezi ısıtmalı ya da ortak sayaçlı binalarda ise tüketim payı yönetim üzerinden gelebilir. Bu durumda payı [aidat ve kira takibi](/blog/aidat-ve-kira-ayri-ayri-nasil-takip-edilir) yazımızdaki gibi kiradan ayrı izleyin.",
+        "Kiracının girişini, çıkışını ve depozitosunu Kira Asistan gibi bir kira takip uygulamasında kaydedebilirsiniz. Sayaç fotoğraflarını, tutanakları ve fatura belgelerini de daire adıyla açtığınız bir klasörde saklayın. Sonraki kiracı değişiminde açacağınız ilk yer o klasör olur."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kiralık dairede elektrik, su ve doğalgaz aboneliğini kim açtırır?",
+      "a": "Yaygın uygulama, kiracının abonelikleri kendi adına açtırmasıdır. Ev sahibi tesisat numaralarını ve gereken DASK bilgisini paylaşarak süreci kolaylaştırır. Farklı bir düzen istiyorsanız bunu sözleşmeye yazın."
+    },
+    {
+      "q": "Abonelik devri için hangi belgeler gerekir?",
+      "a": "Genellikle kimlik, kira sözleşmesi, tesisat numarası ve DASK poliçesi bilgisi istenir. Liste kuruma ve şehre göre değişebileceği için başvurudan önce ilgili elektrik, su ya da doğalgaz kurumundan güncel bilgiyi alın."
+    },
+    {
+      "q": "Eski kiracının ödenmemiş faturası varsa ne yapmalıyım?",
+      "a": "Önce borcun hangi aboneliğe ve hangi döneme ait olduğunu belgeyle netleştirin, ardından ilgili kuruma yeni abonelik için ne istendiğini sorun. Sorumluluk olayın ayrıntısına göre değişebilir; anlaşmazlık varsa bir avukata danışın."
+    },
+    {
+      "q": "Sayaç değerleri ne zaman kaydedilmeli?",
+      "a": "Hem çıkışta hem girişte, anahtarın el değiştirdiği gün. Endeksi ve seri numarasını aynı fotoğrafta gösterin, değerleri teslim tutanağına yazın ve iki tarafın imzasını alın."
+    },
+    {
+      "q": "Daire boşken abonelikleri açık tutmalı mıyım?",
+      "a": "Tadilat ya da gösterim yapacaksanız elektrik ve suyu geçici olarak kendi adınıza açtırmak işinizi kolaylaştırır. Yeni kiracı birkaç gün içinde girecekse kapalı bırakmak yeterli olabilir. Açık tutarsanız bu dönemin faturasını daire gideri olarak kaydedin."
+    },
+    {
+      "q": "Yeni kiracı aboneliği üzerine almazsa ne olur?",
+      "a": "Faturalar eski abonenin adına gelmeye devam eder, borcun kime ait olduğu karışır ve eski abone hizmeti kapattırabilir. Kiracıdan belirli bir tarihe kadar başvuru yapmasını yazılı olarak isteyin ve başvuru kaydını saklayın."
+    }
+  ],
+  "legal": true
+}
