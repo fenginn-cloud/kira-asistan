@@ -45,7 +45,7 @@ Liste azalınca (5 konudan az kalınca) aynı alanda yeni konular ekler. Konular
 - [x] Kira sözleşmesine ek protokol nasıl hazırlanır: ödeme günü, kiracı ya da tutar değişikliği (kira-sozlesmesi-ek-protokol-nasil-hazirlanir)
 - [x] Uzaktan ev sahipliği: başka şehirdeki kiralık daireyi takip etmek (baska-sehirdeki-kiralik-daire-takibi)
 - [x] Kiralık dairede abonelik devri: elektrik, su, doğalgaz ve sayaç kaydı (kiralik-dairede-abonelik-devri)
-- [ ] İşyeri kiralarında takip: konuttan farklı olarak kayda geçirilecek bilgiler
+- [x] İşyeri kiralarında takip: konuttan farklı olarak kayda geçirilecek bilgiler (isyeri-kirasi-takibi)
 - [ ] Kiralık dairenin yıllık bakım takvimi: hangi iş ne zaman planlanmalı
 - [ ] Kiralık daire ilanı nasıl yazılır: bilgiler, fotoğraflar ve sık yapılan hatalar
 - [ ] Kiracılı daire satın alırken: sözleşme, depozito ve kira kayıtlarının devri
