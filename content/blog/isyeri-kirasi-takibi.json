@@ -1,0 +1,122 @@
+{
+  "slug": "isyeri-kirasi-takibi",
+  "date": "2027-01-02",
+  "title": "İşyeri Kirası Takibi: Konuttan Farklı Ne Kaydedilir?",
+  "description": "İşyeri kirası takibi nasıl yapılır? Brüt ve net kira, stopaj, KDV, ruhsat, tadilat ve ortak gider için kayda geçirilecek bilgiler ve kontrol listesi.",
+  "h1": "İşyeri Kirası Takibi: Konuttan Farklı Olarak Kayda Geçirilecek Bilgiler",
+  "intro": "Yıllarca daire kiraladınız, bu kez zemin kattaki dükkânı bir şirkete verdiniz. İlk ay hesabınıza sözleşmedeki kiradan daha düşük bir tutar geldi. Kiracı \"stopajı kestik\" diyor, siz ise eksik ödeme yapıldığını düşünüyorsunuz. İşyeri kirası takibi, konuttaki düzenin üzerine birkaç ek bilgi koymayı gerektirir. Bu bilgiler baştan yazılırsa her ay aynı konuşma tekrarlanmaz.",
+  "sections": [
+    {
+      "h2": "Kiracının kim olduğunu netleştirin",
+      "paragraphs": [
+        "Konutta kiracı çoğu zaman dairede oturan kişidir. İşyerinde ise sözleşmenin tarafı şahıs işletmesi sahibi, bir şirket ya da dernek olabilir. Dükkânda her gün gördüğünüz kişi yalnızca çalışan veya ortaklardan biri de olabilir.",
+        "Bu ayrım, borcu kimden isteyeceğinizi ve bildirimi kime göndereceğinizi etkiler. Sözleşmeyi şirket adına imzalayan kişinin buna yetkisi olduğunu gösteren belgeyi isteyin. Bir yöneticinin ya da ortağın borçtan şahsen sorumlu olmasını bekliyorsanız bunun ayrıca düzenlenmesi gerekebilir; kefaletin geçerliliği şekil şartlarına bağlı olduğundan metni bir avukata hazırlatın.",
+        "Kiracı kartına şunları yazın:"
+      ],
+      "list": [
+        "Ticaret unvanı ya da işletme sahibinin adı, tabeladaki ad farklıysa o da",
+        "Vergi dairesi ve vergi numarası",
+        "İmza yetkilisinin adı ve yetkiyi gösteren belgenin tarihi",
+        "Tebligat için resmi adres; dükkân adresinden farklıysa ikisi birden",
+        "Ödemeyi yapan kişi ya da muhasebe sorumlusunun telefonu",
+        "Varsa kefilin bilgileri ve kefalet belgesinin bulunduğu yer"
+      ]
+    },
+    {
+      "h2": "Brüt ve net kirayı ayrı ayrı yazın",
+      "paragraphs": [
+        "İşyeri kiralarında kiracının vergi durumuna göre kiradan gelir vergisi kesintisi yapılması gerekebilir. Uygulamada buna stopaj denir: kiracı kesintiyi sizin adınıza vergi dairesine yatırır, kalan tutarı size öder. Kesintinin gerekip gerekmediği ve oranı hem kiracının hem sizin durumunuza bağlıdır; güncel bilgiyi bir mali müşavirden alın.",
+        "Anlaşmazlıkların çoğu, sözleşmede yazan kiranın brüt mü net mi olduğunun belirtilmemesinden çıkar. Siz hesabınıza geçecek tutarı, kiracı ise kesinti öncesi tutarı konuşuyor olabilir. Pazarlık sırasında \"Bu rakam brüt mü, elime geçecek net tutar mı?\" diye sorun ve cevabı sözleşmeye yazdırın.",
+        "Takipte ise her ay hesabınıza geçmesi gereken tutarı ayrıca not edin. Böylece net tutarı eksiksiz yatıran kiracıyı borçlu görmezsiniz, gerçekten eksik yatan tutarı da kaçırmazsınız. Kira gerçekten parça parça ödeniyorsa [kısmi kira ödemesi](/blog/kismi-kira-odemesi-kalan-borc-takibi) yazımızdaki yöntemi kullanabilirsiniz."
+      ]
+    },
+    {
+      "h2": "Vergi belgelerini ay ay saklayın",
+      "paragraphs": [
+        "Kiracı kesinti yapıyorsa kesilen tutarın beyan edilip yatırıldığını gösteren bir belge ya da yazılı döküm isteyin. Bunu yıl sonuna bırakmayın. Dükkân bu arada boşaltılırsa eski kiracının muhasebecisine ulaşmak zorlaşabilir.",
+        "Mülk bir şirkete ya da işletmenin varlıklarına aitse KDV ve fatura konusu da gündeme gelebilir. Sözleşmede kiraya KDV'nin dahil olup olmadığı açıkça yazmalıdır. Hangi belgenin düzenleneceğini mali müşavirinize sorun; internette gördüğünüz bir örneğe göre karar vermeyin.",
+        "Yıl içinde tuttuğunuz kayıt, beyan döneminde işinizi kolaylaştırır. Genel düzeni [kira geliri vergi beyanı için kayıt tutma](/blog/kira-geliri-vergi-beyani-icin-kayit-tutma) yazımızda anlattık. İşyeri dosyasında her ay için şu dört bilgi yan yana dursun:"
+      ],
+      "list": [
+        "Brüt kira",
+        "Varsa kesilen vergi",
+        "Hesaba geçen net tutar ve ödeme tarihi",
+        "Kesintiye ya da faturaya ait belgenin dosyadaki yeri"
+      ]
+    },
+    {
+      "h2": "Kullanım amacı, ruhsat ve tabela",
+      "paragraphs": [
+        "Dairede kullanım amacı bellidir. Dükkânda ise kırtasiye ile lokanta arasında koku, gürültü, baca ve elektrik gücü bakımından büyük fark vardır. Sözleşmeye yalnızca \"işyeri\" yazmak yerine yapılacak faaliyeti açıkça tarif edin.",
+        "Kiracı, faaliyeti için belediyeden ya da başka bir kurumdan izin almak zorunda olabilir. Başvurmadan önce yerin bu işe uygun olup olmadığını kuruma sormasını isteyin. Tapudaki nitelik ve binanın yönetim planı da bazı faaliyetlere engel çıkarabilir. Başvuruyu kimin yapacağını, izin çıkmazsa ne olacağını ve kiranın hangi tarihte başlayacağını sözleşmede konuşun.",
+        "Tabela, klima dış ünitesi ve baca gibi dış cepheyi ilgilendiren işler için yönetimin ya da diğer maliklerin onayı gerekebilir. Aldığınız onayların bir kopyasını dosyada tutun. Faaliyet sonradan değişirse bunu [ek protokol](/blog/kira-sozlesmesi-ek-protokol-nasil-hazirlanir) ile yazılı hâle getirin."
+      ]
+    },
+    {
+      "h2": "Tadilatı başlamadan önce kaydedin",
+      "paragraphs": [
+        "İşyeri kiracısı çoğu zaman içeriyi kendi işine göre düzenler: bölme duvarı, asma tavan, raf, yeni zemin. Çıkış günü iki soru birden gelir. Bunlar sökülecek mi? Kiracı yaptığı masrafı isteyebilir mi? Cevabı baştan yazmak, sonradan hatırlamaya çalışmaktan kolaydır.",
+        "Anahtarı vermeden önce mekânın boş hâlini fotoğraflayın ve [teslim tutanağı](/sablonlar/daire-teslim-tutanagi) örneğini işyerine göre uyarlayın. Kepenk, vitrin camı, elektrik panosu, tuvalet ve varsa depo ayrı satırlarda yer alsın. Taşıyıcı duvar, kolon ve kirişlere dokunan hiçbir işe teknik inceleme ve gerekli izin olmadan onay vermeyin.",
+        "Kiracının tadilat talebini yazılı alın. Onayınızda şunlar bulunsun:"
+      ],
+      "list": [
+        "Yapılacak işlerin listesi ve varsa çizimi",
+        "Masrafı kimin karşılayacağı",
+        "İşin başlangıç ve bitiş tarihi",
+        "Gerekli izinleri kimin alacağı",
+        "Çıkışta nelerin kalacağı, nelerin eski hâline getirileceği",
+        "Tadilat süresinde kiranın ödenip ödenmeyeceği"
+      ]
+    },
+    {
+      "h2": "Ortak gider, depozito ve artış tarihi",
+      "paragraphs": [
+        "Çarşı, iş hanı ya da site içindeki dükkânlarda kiraya ek olarak ortak gider payı çıkabilir. Güvenlik, temizlik, ısıtma ve ortak elektrik gibi kalemlerin kira içinde olup olmadığını yazın. Payı yönetime kiracı doğrudan ödüyorsa ödeme belgesini düzenli isteyin ve bu tutarı [kiradan ayrı takip edin](/blog/aidat-ve-kira-ayri-ayri-nasil-takip-edilir).",
+        "Depozitonun tutarını, hangi biçimde alındığını ve nerede durduğunu kaydedin. Nakit yerine banka teminat mektubu verildiyse mektubun süresini de takviminize ekleyin; süresi dolan bir mektup beklediğiniz güvenceyi sağlamayabilir. Güvence bedeline ilişkin kanuni sınırlar olduğu için tutarı belirlemeden önce hukuki bilgi alın.",
+        "Kira artışında sözleşmedeki hükmü, yenileme tarihini ve uygulanacak sınırı birlikte değerlendirmek gerekir. TÜFE ortalamasına göre hesap yapacaksanız [kira artış hesaplama](/kira-artis-hesaplama) sayfasını kullanabilirsiniz. Kiracının şirket olması ya da sözleşmenin uzun süreli olması değerlendirmeyi değiştirebilir; tereddüt ettiğinizde bir avukata danışın."
+      ]
+    },
+    {
+      "h2": "Aylık takip için kısa bir düzen kurun",
+      "paragraphs": [
+        "Şirketlerde ödemeler çoğu zaman muhasebe üzerinden ve belirli günlerde yapılır. Sözleşmedeki ödeme günü ile şirketin ödeme günü uyuşmuyorsa her ay birkaç günlük gecikme yaşarsınız. Bunu ilk ay konuşun; gün değişecekse yazılı olarak değiştirin.",
+        "Hatırlatmayı dükkândaki çalışana değil, ödemeyi yapan kişiye gönderin. Örnek bir metin: \"Merhaba, Çarşı Caddesi 12 numaralı dükkânın ocak ayı kirası henüz hesabımıza geçmedi. Ödeme tarihini ve yapıldığında dekontu iletebilir misiniz?\"",
+        "Vade günlerini, gelen ödemeleri ve kalan borcu bir defterde, tabloda ya da Kira Asistan gibi bir kira takip uygulamasında izleyebilirsiniz. Vergi belgelerini, izinleri ve tadilat onaylarını ise aynı adı taşıyan bir klasörde saklayın. Her ay şu sırayı izlemek yeterli olur:"
+      ],
+      "list": [
+        "Hesaba geçen tutarı beklenen net tutarla karşılaştırın.",
+        "Fark varsa önce kesintiden mi, eksik ödemeden mi kaynaklandığını sorun.",
+        "Dekontu ve vergi belgesini ayın klasörüne koyun.",
+        "Ortak gider payının ödendiğini kontrol edin.",
+        "Yaklaşan sözleşme yenilemesi, teminat mektubu ve sigorta tarihlerine bakın."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "İşyeri kirası takibi konut kirasından nasıl ayrılır?",
+      "a": "Vade, ödeme ve kalan borç takibi aynıdır. İşyerinde bunlara brüt ve net kira, vergi kesintisi, KDV durumu, şirket yetkilisi, kullanım amacı, izinler ve tadilat onayları eklenir."
+    },
+    {
+      "q": "Kiracı stopajı kesip kalanı yatırırsa eksik ödeme sayılır mı?",
+      "a": "Kesinti gerçekten gerekiyorsa ve sözleşmedeki tutar brüt yazıldıysa hesabınıza daha düşük bir tutar geçmesi beklenir. Sözleşmede net tutar kararlaştırıldıysa durum farklı olabilir. Sözleşmeyi kontrol edin ve mali müşavirinize danışın."
+    },
+    {
+      "q": "İşyeri sözleşmesine kira brüt mü net mi yazılmalı?",
+      "a": "Hangisinde anlaştıysanız o yazılabilir; önemli olan rakamın yanında brüt ya da net olduğunun açıkça belirtilmesidir. KDV gündeme geliyorsa tutara dahil olup olmadığını da ekleyin."
+    },
+    {
+      "q": "Şirkete dükkân kiralarken hangi belgeleri istemeliyim?",
+      "a": "Genellikle vergi bilgileri, şirketin güncel kayıt bilgileri ve imzalayan kişinin yetkisini gösteren belge istenir. İhtiyaç kiracının türüne göre değişebilir; yüksek tutarlı ya da uzun süreli sözleşmelerde bir avukata danışın."
+    },
+    {
+      "q": "Kiracının dükkâna yaptığı tadilat çıkışta kime kalır?",
+      "a": "Sözleşmeye, verdiğiniz onaya ve yapılan işin niteliğine göre değişir. Nelerin kalacağını, nelerin söküleceğini ve masrafın istenip istenemeyeceğini tadilat başlamadan yazılı olarak kararlaştırın."
+    },
+    {
+      "q": "İşyeri kirasında artış oranı nasıl belirlenir?",
+      "a": "Sözleşmedeki artış hükmü, yenileme tarihi ve kanuni sınır birlikte değerlendirilir. TÜFE ortalamasına göre hesap için Kira Artış Hesaplama sayfasını kullanabilir, sözleşmenize nasıl uygulanacağını bir avukata sorabilirsiniz."
+    }
+  ],
+  "legal": true
+}
